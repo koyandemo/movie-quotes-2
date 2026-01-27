@@ -85,7 +85,7 @@ export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCar
 
   return (
     <div 
-      className="group relative overflow-hidden rounded-lg bg-card border border-border p-6 hover:border-primary/50 transition-all duration-300 cursor-pointer"
+      className="group relative overflow-hidden aspect-[4/5] rounded-lg bg-card border border-border p-6 hover:border-primary/50 transition-all duration-300 cursor-pointer"
       onClick={openReels}
     >
       {/* Play indicator on hover */}

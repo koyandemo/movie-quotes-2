@@ -1,7 +1,8 @@
 "use client"
 
-import { Film, Search } from "lucide-react"
+import { Film, Search, ChevronDown, Check } from "lucide-react"
 import { useState } from "react"
+import * as DropdownMenu from "@radix-ui/react-dropdown-menu"
 
 interface HeaderProps {
   onSearch: (query: string) => void
@@ -17,14 +18,19 @@ export function Header({ onSearch, onCategoryChange, activeCategory }: HeaderPro
   return (
     <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-4 py-4">
-        <div className="flex items-center justify-between mb-4">
+        <div className="flex items-center justify-between">
+          {/* Logo */}
           <div className="flex items-center gap-2">
             <Film className="w-8 h-8 text-primary" />
             <h1 className="font-serif text-2xl md:text-3xl text-foreground">
               Cine<span className="text-primary">Quotes</span>
             </h1>
           </div>
-          <div className="flex items-center gap-4">
+
+          {/* Controls: Search & Category Dropdown */}
+          <div className="flex items-center gap-2 md:gap-4">
+            
+            {/* Search Bar */}
             <div className={`relative transition-all duration-300 ${searchOpen ? 'w-64' : 'w-10'}`}>
               {searchOpen ? (
                 <input
@@ -44,23 +50,40 @@ export function Header({ onSearch, onCategoryChange, activeCategory }: HeaderPro
                 </button>
               )}
             </div>
+
+            {/* Category Dropdown */}
+            <DropdownMenu.Root>
+              <DropdownMenu.Trigger asChild>
+                <button className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 gap-2">
+                  {activeCategory}
+                  <ChevronDown className="h-4 w-4 opacity-50" />
+                </button>
+              </DropdownMenu.Trigger>
+
+              <DropdownMenu.Portal>
+                <DropdownMenu.Content
+                  align="end"
+                  sideOffset={4}
+                  className="z-50 min-w-[8rem] overflow-hidden rounded-md border bg-popover p-1 text-popover-foreground shadow-md data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2"
+                >
+                  {categories.map((category) => (
+                    <DropdownMenu.Item
+                      key={category}
+                      onSelect={() => onCategoryChange(category)}
+                      className="relative flex cursor-default select-none items-center rounded-sm px-2 py-1.5 text-sm outline-none transition-colors focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50"
+                    >
+                      <span className="flex-1">{category}</span>
+                      {activeCategory === category && (
+                        <Check className="h-4 w-4 text-primary" />
+                      )}
+                    </DropdownMenu.Item>
+                  ))}
+                </DropdownMenu.Content>
+              </DropdownMenu.Portal>
+            </DropdownMenu.Root>
+
           </div>
         </div>
-        <nav className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-hide">
-          {categories.map((category) => (
-            <button
-              key={category}
-              onClick={() => onCategoryChange(category)}
-              className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all ${
-                activeCategory === category
-                  ? "bg-primary text-primary-foreground"
-                  : "bg-secondary text-secondary-foreground hover:bg-secondary/80"
-              }`}
-            >
-              {category}
-            </button>
-          ))}
-        </nav>
       </div>
     </header>
   )
