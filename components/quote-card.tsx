@@ -89,6 +89,7 @@ export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCar
       onClick={openReels}
     >
       {/* Play indicator on hover */}
+      {/* <div className="absolute inset-0 flex flex-col justify-end p-6"> */}
       <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
         <div className="p-2 rounded-full bg-primary/90">
           <Play className="w-4 h-4 text-primary-foreground fill-primary-foreground" />
@@ -126,5 +127,6 @@ export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCar
         </div>
       </div>
     </div>
+    // </div>
   )
 }

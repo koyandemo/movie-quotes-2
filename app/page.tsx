@@ -121,7 +121,8 @@ export default function Home() {
                   movie={quote.movie}
                   year={quote.year}
                   character={quote.character}
-                  image={quote.image}
+                  // image={quote.image}
+                  image={""}
                 />
               ))}
             </div>
