@@ -6,4 +6,5 @@ interface QuoteT {
     character: string,
     category: string,
     image?:string;
+    audioClip?:string;
   }

@@ -1,4 +1,6 @@
-export const QUOTES = [
+import { shuffleArray } from "@/lib/utils";
+
+export const D_QUOTES = [
   {
     id: 1,
     quote: "Here's looking at you, kid.",
@@ -8,6 +10,8 @@ export const QUOTES = [
     category: "Classic",
     image:
       "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&q=80",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/cvibes%2FAntonio%20Vivaldi%2FA.%20Vivaldi_%20Mottetto%20%C2%ABIn%20furore%20iustissimae%20irae%C2%BB%20RV%20626%20(64%20kbps).mp3?alt=media",
   },
   {
     id: 2,
@@ -3448,3 +3452,5 @@ export const QUOTES = [
     image: "https://upload.wikimedia.org/wikipedia/en/c/cd/Trumanshow.jpg",
   },
 ];
+
+export const QUOTES = shuffleArray(D_QUOTES);
