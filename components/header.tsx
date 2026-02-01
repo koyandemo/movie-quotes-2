@@ -4,6 +4,7 @@ import { Film, Search, ChevronDown, Check, Heart } from "lucide-react"
 import { useState } from "react"
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu"
 import Link from "next/link"
+import Image from "next/image"
 
 interface HeaderProps {
   onSearch: (query: string) => void
@@ -21,7 +22,8 @@ export function Header({ onSearch, onCategoryChange, activeCategory }: HeaderPro
       <div className="max-w-7xl mx-auto px-4 py-4">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2">
-            <Film className="w-8 h-8 text-primary" />
+           <Image alt="logo" width={50} height={50} src={"/logo_white.png"} />
+            {/* <Film className="w-8 h-8 text-primary" /> */}
             <h1 className="font-serif text-2xl md:text-3xl text-foreground">
               Cine<span className="text-primary">Quotes</span>
             </h1>
