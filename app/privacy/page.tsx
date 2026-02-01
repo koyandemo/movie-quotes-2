@@ -1,5 +1,5 @@
-import Link from "next/link";
 import PrivacyClient from "./client";
+
 
 export async function generateMetadata() {
   return {

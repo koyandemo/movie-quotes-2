@@ -13,20 +13,35 @@ interface ReelsPageClientProps {
 export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
   const router = useRouter();
   const containerRef = useRef<HTMLDivElement>(null);
+  const isInitialScrollRef = useRef(true);
+  
   const [activeIndex, setActiveIndex] = useState(0);
+  
+  // Store the quotes array locally to ensure consistency
+  const quotesRef = useRef([...QUOTES]);
 
   // Find starting index
   useEffect(() => {
-    const idx = QUOTES.findIndex(q => q.id === startId);
+    const idx = quotesRef.current.findIndex(q => q.id === startId);
     if (idx !== -1) {
+      // Update active index
       setActiveIndex(idx);
-      // Scroll to the correct position
-      if (containerRef.current) {
-        containerRef.current.scrollTo({
-          top: idx * window.innerHeight,
-          behavior: "instant"
-        })
-      }
+      
+      // Wait for the state update to propagate before scrolling
+      setTimeout(() => {
+        if (containerRef.current) {
+          // Temporarily disable scroll handling during initial positioning
+          isInitialScrollRef.current = true;
+          containerRef.current.scrollTo({
+            top: idx * window.innerHeight,
+            behavior: "instant"
+          });
+          // Reset the initial scroll flag after a brief moment
+          setTimeout(() => {
+            isInitialScrollRef.current = false;
+          }, 100);
+        }
+      }, 50);
     }
   }, [startId])
 
@@ -36,19 +51,35 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
     if (!container) return;
 
     const handleScroll = () => {
+      // Skip updating URL during initial scroll positioning
+      if (isInitialScrollRef.current) {
+        return;
+      }
+      
       const scrollTop = container.scrollTop;
       const height = window.innerHeight;
       const newIndex = Math.round(scrollTop / height);
-      if (newIndex !== activeIndex && newIndex >= 0 && newIndex < QUOTES.length) {
+      if (newIndex !== activeIndex && newIndex >= 0 && newIndex < quotesRef.current.length) {
         setActiveIndex(newIndex);
         // Update URL without navigation
-        window.history.replaceState(null, '', `/reels/${QUOTES[newIndex].id}`);
+        window.history.replaceState(null, '', `/reels/${quotesRef.current[newIndex].id}`);
       }
     };
 
     container.addEventListener("scroll", handleScroll, { passive: true });
     return () => container.removeEventListener("scroll", handleScroll);
   }, [activeIndex]);
+
+  const navigateToIndex = useCallback((index: number) => {
+    if (index < 0 || index >= quotesRef.current.length) return;
+    setActiveIndex(index);
+    containerRef.current?.scrollTo({
+      top: index * window.innerHeight,
+      behavior: "smooth"
+    });
+    // Update URL when navigating programmatically
+    window.history.replaceState(null, '', `/reels/${quotesRef.current[index].id}`);
+  }, []);
 
   // Keyboard navigation
   useEffect(() => {
@@ -66,16 +97,7 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [activeIndex, router]);
-
-  const navigateToIndex = useCallback((index: number) => {
-    if (index < 0 || index >= QUOTES.length) return;
-    setActiveIndex(index);
-    containerRef.current?.scrollTo({
-      top: index * window.innerHeight,
-      behavior: "smooth"
-    });
-  }, []);
+  }, [activeIndex, router, navigateToIndex]);
 
   return (
     <div className="fixed inset-0 bg-background z-50">
@@ -105,7 +127,7 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
         </button>
         <button
           onClick={() => navigateToIndex(activeIndex + 1)}
-          disabled={activeIndex === QUOTES.length - 1}
+          disabled={activeIndex === quotesRef.current.length - 1}
           className="p-2 rounded-full bg-background/50 backdrop-blur-sm hover:bg-background/70 transition-colors disabled:opacity-30 disabled:cursor-not-allowed"
         >
           <ChevronDown className="w-5 h-5 text-foreground" />
@@ -118,7 +140,7 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
         className="h-screen overflow-y-scroll snap-y snap-mandatory scrollbar-hide"
         style={{ scrollSnapType: "y mandatory" }}
       >
-        {QUOTES.map((quote, index) => (
+        {quotesRef.current.map((quote, index) => (
           <div key={quote.id} className="h-screen w-full">
             <ReelCard
               quote={quote}

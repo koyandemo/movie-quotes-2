@@ -2,36 +2,54 @@ import { notFound } from "next/navigation";
 import { QUOTES } from "@/database/dbQuotes";
 import ReelsPageClient from "./client";
 
-export async function generateMetadata({ params }: { params: { id: string } }) {
-  const id = parseInt(params.id);
-  const quote = QUOTES.find(q => q.id === id);
-  
+export async function generateMetadata(
+  { params }: { params: Promise<{ id: string }> }
+) {
+  const { id } = await params;
+  const idNum = Number(id);
+
+  const quote = QUOTES.find(q => q.id === idNum);
+
   if (!quote) {
     return {
-      title: 'Movie Quote Not Found - CineQuotes',
-      description: 'The requested movie quote could not be found.',
+      title: "Movie Quote Not Found - CineQuotes",
+      description: "The requested movie quote could not be found.",
     };
   }
-  
+
   return {
     title: `${quote.quote} - ${quote.movie} (${quote.year}) | CineQuotes`,
     description: `View this iconic quote from ${quote.movie} (${quote.year}): "${quote.quote}". Discover more memorable movie quotes at CineQuotes.`,
     openGraph: {
       title: `${quote.quote} - ${quote.movie} (${quote.year})`,
       description: `Iconic quote from ${quote.movie}: "${quote.quote}"`,
-      type: 'video.other', // Using video.other as it's a movie quote
+      type: "video.other",
       url: `https://www.cinequotes.com/reels/${quote.id}`,
     },
     twitter: {
-      card: 'summary',
+      card: "summary",
       title: `${quote.quote} - ${quote.movie} (${quote.year})`,
       description: `Iconic quote from ${quote.movie}: "${quote.quote}"`,
     },
   };
 }
 
-export default function ReelsPage({ params }: { params: { id: string } }) {
-  const startId = Number(params.id) || 1;
- 
-  return <ReelsPageClient startId={startId} />
+// ✅ FIX 2 — Page must be async too
+export default async function ReelsPage(
+  { params }: { params: Promise<{ id: string }> }
+) {
+  const { id } = await params;
+  const idNum = Number(id);
+
+  if (isNaN(idNum)) {
+    notFound();
+  }
+
+  const quoteExists = QUOTES.some(q => q.id === idNum);
+
+  if (!quoteExists) {
+    notFound();
+  }
+
+  return <ReelsPageClient startId={idNum} />;
 }

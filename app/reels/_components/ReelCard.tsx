@@ -4,7 +4,7 @@ import { useState, useRef, useEffect } from "react"
 import { cn } from "@/lib/utils"
 import { Quote, Share2, Play, Pause, Volume2 } from "lucide-react"
 import { BookmarkButton } from "@/components/bookmark-button"
-import { QUOTES } from "@/database/dbQuotes"
+
 import { QuoteT } from "@/types/quote.type"
 
 const WaveformVisualizer = ({ isPlaying }: { isPlaying: boolean }) => {
@@ -178,17 +178,7 @@ function ReelCard({
         </button> */}
       </div>
 
-      <div className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 flex flex-col gap-1.5">
-        {QUOTES.slice(0,10).map((_, idx) => (
-          <div
-            key={idx}
-            className={cn(
-              "w-1 rounded-full transition-all duration-300",
-              idx === QUOTES.findIndex(q => q.id === quote.id) % 10 ? "h-8 bg-primary" : "h-2 bg-foreground/30"
-            )}
-          />
-        ))}
-      </div>
+
       
       <style jsx global>{`
         @keyframes pulse-wave {

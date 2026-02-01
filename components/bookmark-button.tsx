@@ -31,7 +31,6 @@ export function BookmarkButton({ quote, size = 'md' }: BookmarkButtonProps) {
   return (
     <button
       onClick={(e) => {
-        console.log("34")
         e.stopPropagation();
         handleBookmark();
       }}
