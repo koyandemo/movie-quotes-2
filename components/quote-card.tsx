@@ -4,6 +4,8 @@ import { useState } from "react"
 import { useRouter } from "next/navigation"
 import { Quote, Heart, Share2, Play } from "lucide-react"
 import { cn } from "@/lib/utils"
+import { BookmarkButton } from "@/components/bookmark-button"
+import { QuoteT } from "@/types/quote.type";
 
 interface QuoteCardProps {
   id: number
@@ -16,13 +18,17 @@ interface QuoteCardProps {
 
 export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCardProps) {
   const router = useRouter()
-  const [liked, setLiked] = useState(false)
-  const [likes, setLikes] = useState(Math.floor(Math.random() * 500) + 100)
-
-  const handleLike = () => {
-    setLiked(!liked)
-    setLikes(prev => liked ? prev - 1 : prev + 1)
-  }
+  
+  // Get the full quote object to pass to bookmark button
+  const fullQuote = {
+    id,
+    quote,
+    movie,
+    year,
+    character: character || '',
+    category: 'General', // Default category
+    image
+  } as QuoteT;
 
   const openReels = () => {
     router.push(`/reels/${id}`)
@@ -61,18 +67,7 @@ export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCar
               </p>
             </div>
             <div className="flex items-center gap-3">
-              <button
-                onClick={handleLike}
-                className="flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors"
-              >
-                <Heart
-                  className={cn(
-                    "w-5 h-5 transition-all",
-                    liked && "fill-primary text-primary scale-110"
-                  )}
-                />
-                <span className="text-sm">{likes}</span>
-              </button>
+              <BookmarkButton quote={fullQuote} />
               <button className="text-muted-foreground hover:text-primary transition-colors">
                 <Share2 className="w-5 h-5" />
               </button>
@@ -109,18 +104,7 @@ export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCar
           </p>
         </div>
         <div className="flex items-center gap-3">
-          <button
-            onClick={handleLike}
-            className="flex items-center gap-1.5 text-muted-foreground hover:text-primary transition-colors"
-          >
-            <Heart
-              className={cn(
-                "w-5 h-5 transition-all",
-                liked && "fill-primary text-primary scale-110"
-              )}
-            />
-            <span className="text-sm">{likes}</span>
-          </button>
+          <BookmarkButton quote={fullQuote} />
           <button className="text-muted-foreground hover:text-primary transition-colors">
             <Share2 className="w-5 h-5" />
           </button>

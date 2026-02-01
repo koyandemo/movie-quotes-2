@@ -2,8 +2,10 @@
 
 import { useState, useRef, useEffect } from "react"
 import { cn } from "@/lib/utils"
-import { Heart, Quote, Share2, Play, Pause, Volume2 } from "lucide-react"
+import { Quote, Share2, Play, Pause, Volume2 } from "lucide-react"
+import { BookmarkButton } from "@/components/bookmark-button"
 import { QUOTES } from "@/database/dbQuotes"
+import { QuoteT } from "@/types/quote.type"
 
 const WaveformVisualizer = ({ isPlaying }: { isPlaying: boolean }) => {
   if (!isPlaying) return null
@@ -33,14 +35,10 @@ const WaveformVisualizer = ({ isPlaying }: { isPlaying: boolean }) => {
 function ReelCard({
   quote,
   isActive,
-  likeState,
-  onLike,
   audioClip="https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/cvibes%2FAntonio%20Vivaldi%2FA.%20Vivaldi_%20Mottetto%20%C2%ABIn%20furore%20iustissimae%20irae%C2%BB%20RV%20626%20(64%20kbps).mp3?alt=media", // Pass the MP3 URL here
 }: {
   quote: QuoteT
   isActive: boolean
-  likeState: { liked: boolean; likes: number }
-  onLike: () => void
   audioClip?: string
 }) {
   // const hasImage = !!quote.image
@@ -162,38 +160,24 @@ function ReelCard({
             </div>
           )}
         </div>
-      )}
+      )} 
       </div>
 
       <div className={cn(
-        "absolute right-4 md:right-8 bottom-32 md:bottom-40 flex flex-col items-center gap-6 transition-all duration-500",
+        "absolute right-4 z-[1000] md:right-8 bottom-32 md:bottom-40 flex flex-col items-center gap-6 transition-all duration-500",
         isActive ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"
       )}>
-        <button
-          onClick={onLike}
-          className="flex flex-col items-center gap-1 group"
-        >
-          <div className="p-3 rounded-full bg-background/50 backdrop-blur-sm group-hover:bg-background/70 transition-colors">
-            <Heart
-              className={cn(
-                "w-7 h-7 transition-all",
-                likeState.liked ? "fill-primary text-primary scale-110" : "text-foreground"
-              )}
-            />
-          </div>
-          <span className="text-foreground text-sm font-medium">{likeState.likes}</span>
-        </button>
-        <button className="flex flex-col items-center gap-1 group">
+        <div className="flex flex-col items-center gap-1 group">
+          <BookmarkButton quote={quote} size="lg" />
+        </div>
+        {/* <button className="flex flex-col items-center gap-1 group">
           <div className="p-3 rounded-full bg-background/50 backdrop-blur-sm group-hover:bg-background/70 transition-colors">
             <Share2 className="w-7 h-7 text-foreground" />
           </div>
           <span className="text-foreground text-sm font-medium">Share</span>
-        </button>
+        </button> */}
       </div>
 
-      
-
-      {/* Progress indicator */}
       <div className="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 flex flex-col gap-1.5">
         {QUOTES.slice(0,10).map((_, idx) => (
           <div

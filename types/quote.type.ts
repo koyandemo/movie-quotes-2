@@ -1,4 +1,4 @@
-interface QuoteT {
+export interface QuoteT {
     id: number,
     quote: string,
     movie: string,
