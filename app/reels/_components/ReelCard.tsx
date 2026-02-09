@@ -35,13 +35,12 @@ const WaveformVisualizer = ({ isPlaying }: { isPlaying: boolean }) => {
 function ReelCard({
   quote,
   isActive,
-  audioClip="https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/cvibes%2FAntonio%20Vivaldi%2FA.%20Vivaldi_%20Mottetto%20%C2%ABIn%20furore%20iustissimae%20irae%C2%BB%20RV%20626%20(64%20kbps).mp3?alt=media", // Pass the MP3 URL here
+  audioClip=""
 }: {
   quote: QuoteT
   isActive: boolean
   audioClip?: string
 }) {
-  // const hasImage = !!quote.image
   const hasImage = false
   
   const [isPlaying, setIsPlaying] = useState(false)
