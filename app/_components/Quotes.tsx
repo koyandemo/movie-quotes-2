@@ -99,7 +99,6 @@ export default function Quotes({filteredQuotes}: {filteredQuotes: QuoteT[]}) {
                   movie={quote.movie}
                   year={quote.year}
                   character={quote.character}
-                  // image={quote.image}
                   image={""}
                 />
               ))}

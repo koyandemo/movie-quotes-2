@@ -2,11 +2,12 @@ import { MovieT } from "@/types/movie.type";
 
 export const MOVIES:MovieT[] = [
   {
-    id:10,
+    id:1,
     name: "The Godfather",
     slug: "the-godfather-1972",
     year: 1972,
     categories: ["Crime", "Drama"],
+    active:true,
     description:
       "The aging patriarch of an organized crime dynasty transfers control of his clandestine empire to his reluctant son.",
     director: "Francis Ford Coppola",
@@ -15,11 +16,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://m.media-amazon.com/images/M/MV5BNGEwYjgwOGQtYjg5ZS00Njc1LTk2ZGEtM2QwZWQ2NjdhZTE5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
-    id:10,
+    id:2,
     name: "Citizen Kane",
     slug: "citizen-kane-1941",
     year: 1941,
     categories: ["Drama", "Mystery"],
+    active:true,
     description:
       "Following the death of publishing tycoon Charles Foster Kane, reporters scramble to uncover the meaning of his final utterance: 'Rosebud'.",
     director: "Orson Welles",
@@ -28,11 +30,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://m.media-amazon.com/images/M/MV5BYjk1ZDJlMmUtOWQ0Zi00MDM5LTk1OGYtODczNjFmMGYwZGVkXkEyXkFqcGc@._V1_.jpg",
   },
   {
-    id:10,
+    id:3,
     name: "Schindler's List",
     slug: "schindlers-list-1993",
     year: 1993,
     categories: ["Biography", "Drama", "History"],
+    active:true,
     description:
       "In German-occupied Poland during World War II, industrialist Oskar Schindler gradually becomes concerned for his Jewish workforce after witnessing their persecution.",
     director: "Steven Spielberg",
@@ -41,11 +44,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://m.media-amazon.com/images/M/MV5BNjM1ZDQxYWUtMzQyZS00MTE1LWJmZGYtNGUyNTdlYjM3ZmVmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
-    id:10,
+    id:4,
     name: "12 Angry Men",
     slug: "12-angry-men-1957",
     year: 1957,
     categories: ["Crime", "Drama"],
+    active:true,
     description:
       "The jury in a New York City murder trial is frustrated by a single member whose skeptical caution forces them to more carefully consider the evidence.",
     director: "Sidney Lumet",
@@ -54,11 +58,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/12_Angry_Men_%281957_film_poster%29.jpg/960px-12_Angry_Men_%281957_film_poster%29.jpg",
   },
   {
-    id:10,
+    id:5,
     name: "Seven Samurai",
     slug: "seven-samurai-1954",
     year: 1954,
     categories: ["Action", "Drama"],
+    active:false,
     description:
       "Farmers in a village exploited by bandits hire seven unemployed samurai to help them defend themselves.",
     director: "Akira Kurosawa",
@@ -67,11 +72,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://i.ebayimg.com/00/s/MTYwMFgxMDI1/z/vdsAAMXQlgtS6ZRE/$_57.JPG?set_id=880000500F",
   },
   {
-    id:10,
+    id:6,
     name: "2001: A Space Odyssey",
     slug: "2001-space-odyssey-1968",
     year: 1968,
     categories: ["Adventure", "Sci-Fi"],
+    active:true,
     description:
       "After uncovering a mysterious artifact buried beneath the Lunar surface, mankind sets off on a quest to find its origins with the help of intelligent supercomputer H.A.L. 9000.",
     director: "Stanley Kubrick",
@@ -80,11 +86,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://image.tmdb.org/t/p/original/ve72VxNqjGM69Uky4WTo2bK6rfq.jpg",
   },
   {
-    id:10,
+    id:7,
     name: "Casablanca",
     slug: "casablanca-1942",
     year: 1942,
     categories: ["Drama", "Romance", "War"],
+    active:true,
     description:
       "A cynical American expatriate struggles to decide whether or not he should help his former lover and her fugitive husband escape French Morocco.",
     director: "Michael Curtiz",
@@ -93,11 +100,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://images.photowall.com/products/49579/movie-poster-casablanca.jpg?h=699&q=85",
   },
   {
-    id:10,
+    id:8,
     name: "The Lord of the Rings: The Return of the King",
     slug: "lotr-return-of-the-king-2003",
     year: 2003,
     categories: ["Action", "Adventure", "Drama"],
+    active:true,
     description:
       "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
     director: "Peter Jackson",
@@ -106,11 +114,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://m.media-amazon.com/images/I/71TZ8BmoZqL._AC_UF894,1000_QL80_.jpg",
   },
   {
-    id:10,
+    id:9,
     name: "Psycho",
     slug: "psycho-1960",
     year: 1960,
     categories: ["Horror", "Mystery", "Thriller"],
+    active:true,
     description:
       "A Phoenix secretary embezzles $40,000 from her employer's client, goes on the run, and checks into a remote motel run by a young man under the domination of his mother.",
     director: "Alfred Hitchcock",
@@ -124,6 +133,7 @@ export const MOVIES:MovieT[] = [
     slug: "city-lights-1931",
     year: 1931,
     categories: ["Comedy", "Drama", "Romance"],
+    active:true,
     description:
       "With the aid of a wealthy erratic tippler, a dewy-eyed tramp who has fallen in love with a sightless flower girl accumulates money to be able to help her medically.",
     director: "Charles Chaplin",
@@ -132,11 +142,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=City+Lights",
   },
   {
-    id:10,
+    id:11,
     name: "The Silence of the Lambs",
     slug: "silence-of-the-lambs-1991",
     year: 1991,
     categories: ["Crime", "Drama", "Thriller"],
+    active:true,
     description:
       "A young F.B.I. cadet must receive the help of an incarcerated and manipulative cannibal killer to help catch another serial killer.",
     director: "Jonathan Demme",
@@ -145,11 +156,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Silence+of+Lambs",
   },
   {
-    id:10,
+    id:12,
     name: "Saving Private Ryan",
     slug: "saving-private-ryan-1998",
     year: 1998,
     categories: ["Drama", "War"],
+    active:true,
     description:
       "Following the Normandy Landings, a group of U.S. soldiers go behind enemy lines to retrieve a paratrooper whose brothers have been killed in action.",
     director: "Steven Spielberg",
@@ -158,11 +170,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Saving+Private+Ryan",
   },
   {
-    id:10,
+    id:13,
     name: "Star Wars: Episode V - The Empire Strikes Back",
     slug: "empire-strikes-back-1980",
     year: 1980,
     categories: ["Action", "Adventure", "Fantasy"],
+    active:true,
     description:
       "After the Rebels are brutally overpowered by the Empire on the ice planet Hoth, Luke Skywalker begins Jedi training with Yoda.",
     director: "Irvin Kershner",
@@ -171,11 +184,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Empire+Strikes+Back",
   },
   {
-    id:10,
+    id:14,
     name: "The Apartment",
     slug: "the-apartment-1960",
     year: 1960,
     categories: ["Comedy", "Drama", "Romance"],
+    active:true,
     description:
       "A man tries to rise in his company by letting its executives use his apartment for trysts, but complications and a romance of his own ensue.",
     director: "Billy Wilder",
@@ -184,11 +198,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Apartment",
   },
   {
-    id:10,
+    id:15,
     name: "Apocalypse Now",
     slug: "apocalypse-now-1979",
     year: 1979,
     categories: ["Drama", "Mystery", "War"],
+    active:true,
     description:
       "A U.S. Army officer serving in Vietnam is tasked with assassinating a renegade Special Forces Colonel who sees himself as a god.",
     director: "Francis Ford Coppola",
@@ -197,11 +212,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Apocalypse+Now",
   },
   {
-    id:10,
+    id:16,
     name: "Sunset Blvd.",
     slug: "sunset-boulevard-1950",
     year: 1950,
     categories: ["Drama", "Film-Noir"],
+    active:true,
     description:
       "A screenwriter develops a dangerous relationship with a faded film star determined to make a triumphant return.",
     director: "Billy Wilder",
@@ -210,11 +226,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Sunset+Blvd",
   },
   {
-    id:10,
+    id:17,
     name: "One Flew Over the Cuckoo's Nest",
     slug: "cuckoos-nest-1975",
     year: 1975,
     categories: ["Drama"],
+    active:true,
     description:
       "A criminal pleads insanity and is admitted to a mental institution, where he rallies up the scared patients against the tyrannical nurse.",
     director: "Milos Forman",
@@ -223,11 +240,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Cuckoos+Nest",
   },
   {
-    id:10,
+    id:18,
     name: "North by Northwest",
     slug: "north-by-northwest-1959",
     year: 1959,
     categories: ["Action", "Adventure", "Mystery"],
+    active:true,
     description:
       "A New York City advertising executive is mistaken for a government agent by a group of foreign spies.",
     director: "Alfred Hitchcock",
@@ -236,11 +254,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=North+By+NW",
   },
   {
-    id:10,
+    id:19,
     name: "Rear Window",
     slug: "rear-window-1954",
     year: 1954,
     categories: ["Mystery", "Thriller"],
+    active:true,
     description:
       "A wheelchair-bound photographer spies on his neighbors from his Greenwich Village courtyard apartment window, and becomes convinced one of them has committed murder.",
     director: "Alfred Hitchcock",
@@ -249,11 +268,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Rear+Window",
   },
   {
-    id:10,
+    id:20,
     name: "Vertigo",
     slug: "vertigo-1958",
     year: 1958,
     categories: ["Mystery", "Romance", "Thriller"],
+    active:true,
     description:
       "A former San Francisco police detective juggles his personal demons with becoming obsessed with a beautiful woman he has been hired to trail.",
     director: "Alfred Hitchcock",
@@ -262,11 +282,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Vertigo",
   },
   {
-    id:10,
+    id:21,
     name: "Taxi Driver",
     slug: "taxi-driver-1976",
     year: 1976,
     categories: ["Crime", "Drama"],
+    active:true,
     description:
       "A mentally unstable veteran works as a nighttime taxi driver in New York City, where the perceived decadence and sleaze fuels his urge for violent action.",
     director: "Martin Scorsese",
@@ -275,11 +296,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Taxi+Driver",
   },
   {
-    id:10,
+    id:22,
     name: "Raging Bull",
     slug: "raging-bull-1980",
     year: 1980,
     categories: ["Biography", "Drama", "Sport"],
+    active:true,
     description:
       "The life of a boxer, whose violence and temper that led him to the top in the ring destroyed his life outside of it.",
     director: "Martin Scorsese",
@@ -288,11 +310,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Raging+Bull",
   },
   {
-    id:10,
+    id:23,
     name: "Double Indemnity",
     slug: "double-indemnity-1944",
     year: 1944,
     categories: ["Crime", "Drama", "Film-Noir"],
+    active:true,
     description:
       "An insurance representative lets himself be talked into a murder/insurance fraud scheme that arouses the suspicion of an insurance investigator.",
     director: "Billy Wilder",
@@ -301,11 +324,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Double+Indemnity",
   },
   {
-    id:10,
+    id:24,
     name: "The Great Dictator",
     slug: "the-great-dictator-1940",
     year: 1940,
     categories: ["Comedy", "Drama", "War"],
+    active:true,
     description:
       "Dictator Adenoid Hynkel tries to expand his empire while a poor Jewish barber tries to avoid persecution from Hynkel's regime.",
     director: "Charles Chaplin",
@@ -314,11 +338,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Great+Dictator",
   },
   {
-    id:10,
+    id:25,
     name: "The Bridge on the River Kwai",
     slug: "bridge-on-river-kwai-1957",
     year: 1957,
     categories: ["Adventure", "Drama", "War"],
+    active:true,
     description:
       "British POWs are forced to build a railway bridge that will help the Japanese army, while their Allies plan to destroy it.",
     director: "David Lean",
@@ -327,11 +352,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Bridge+River+Kwai",
   },
   {
-    id:10,
+    id:26,
     name: "Lawrence of Arabia",
     slug: "lawrence-of-arabia-1962",
     year: 1962,
     categories: ["Adventure", "Biography", "Drama"],
+    active:true,
     description:
       "The story of T.E. Lawrence, the English officer who successfully united and led the diverse, often warring, Arab tribes during World War I.",
     director: "David Lean",
@@ -340,11 +366,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Lawrence+Arabia",
   },
   {
-    id:10,
+    id:27,
     name: "Singin' in the Rain",
     slug: "singin-in-the-rain-1952",
     year: 1952,
     categories: ["Comedy", "Musical", "Romance"],
+    active:true,
     description:
       "A silent film star falls for a chorus girl just as he and his delusionally jealous screen partner are trying to make the difficult transition to talking pictures.",
     director: "Gene Kelly",
@@ -353,11 +380,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Singin+Rain",
   },
   {
-    id:10,
+    id:28,
     name: "All About Eve",
     slug: "all-about-eve-1950",
     year: 1950,
     categories: ["Drama"],
+    active:true,
     description:
       "A seemingly timid but secretly ruthless ingénue insinuates herself into the lives of an aging Broadway star and her circle of theater friends.",
     director: "Joseph L. Mankiewicz",
@@ -366,11 +394,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=All+About+Eve",
   },
   {
-    id:10,
+    id:29,
     name: "The Grapes of Wrath",
     slug: "grapes-of-wrath-1940",
     year: 1940,
     categories: ["Drama"],
+    active:true,
     description:
       "A poor Midwest family is forced off their land. They travel to California, suffering the misfortunes of the homeless in the Great Depression.",
     director: "John Ford",
@@ -379,11 +408,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Grapes+of+Wrath",
   },
   {
-    id:10,
+    id:30,
     name: "On the Waterfront",
     slug: "on-the-waterfront-1954",
     year: 1954,
     categories: ["Crime", "Drama", "Thriller"],
+    active:true,
     description:
       "An ex-prize fighter turned longshoreman struggles to stand up to his corrupt union bosses.",
     director: "Elia Kazan",
@@ -392,11 +422,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=On+Waterfront",
   },
   {
-    id:10,
+    id:31,
     name: "To Kill a Mockingbird",
     slug: "to-kill-a-mockingbird-1962",
     year: 1962,
     categories: ["Crime", "Drama"],
+    active:true,
     description:
       "Atticus Finch, a lawyer in the Depression-era South, defends a black man against an undeserved rape charge, and his children against prejudice.",
     director: "Robert Mulligan",
@@ -405,11 +436,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Mockingbird",
   },
   {
-    id:10,
+    id:32,
     name: "The Wizard of Oz",
     slug: "wizard-of-oz-1939",
     year: 1939,
     categories: ["Adventure", "Family", "Fantasy"],
+    active:true,
     description:
       "Dorothy Gale is swept away from a farm in Kansas to a magical land of Oz in a tornado and embarks on a quest with her new friends to see the Wizard.",
     director: "Victor Fleming",
@@ -418,11 +450,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Wizard+of+Oz",
   },
   {
-    id:10,
+    id:33,
     name: "Ben-Hur",
     slug: "ben-hur-1959",
     year: 1959,
     categories: ["Adventure", "Drama", "History"],
+    active:true,
     description:
       "After a Jewish prince is betrayed and sent into slavery by a Roman friend, he regains his freedom and comes back for revenge.",
     director: "William Wyler",
@@ -431,11 +464,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Ben-Hur",
   },
   {
-    id:10,
+    id:34,
     name: "The Sound of Music",
     slug: "sound-of-music-1965",
     year: 1965,
     categories: ["Biography", "Drama", "Family"],
+    active:true,
     description:
       "A woman leaves an Austrian convent to become a governess to the children of a Naval officer widower.",
     director: "Robert Wise",
@@ -444,11 +478,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Sound+of+Music",
   },
   {
-    id:10,
+    id:35,
     name: "The Treasure of the Sierra Madre",
     slug: "treasure-sierra-madre-1948",
     year: 1948,
     categories: ["Adventure", "Drama", "Western"],
+    active:true,
     description:
       "Two Americans searching for work in Mexico convince an old prospector to help them mine for gold in the Sierra Madre Mountains.",
     director: "John Huston",
@@ -457,11 +492,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Sierra+Madre",
   },
   {
-    id:10,
+    id:36,
     name: "Dr. Strangelove",
     slug: "dr-strangelove-1964",
     year: 1964,
     categories: ["Comedy", "War"],
+    active:true,
     description:
       "An insane general triggers a path to nuclear holocaust that a War Room full of politicians and generals frantically tries to stop.",
     director: "Stanley Kubrick",
@@ -470,11 +506,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Dr+Strangelove",
   },
   {
-    id:10,
+    id:37,
     name: "Amadeus",
     slug: "amadeus-1984",
     year: 1984,
     categories: ["Biography", "Drama", "Music"],
+    active:true,
     description:
       "The life, success and troubles of Wolfgang Amadeus Mozart, as told by Antonio Salieri, the contemporary composer who was insanely jealous of his talent.",
     director: "Milos Forman",
@@ -483,11 +520,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Amadeus",
   },
   {
-    id:10,
+    id:38,
     name: "The Deer Hunter",
     slug: "the-deer-hunter-1978",
     year: 1978,
     categories: ["Drama", "War"],
+    active:true,
     description:
       "An in-depth examination of the ways in which the U.S. Vietnam War impacts and disrupts the lives of people in a small industrial town in Pennsylvania.",
     director: "Michael Cimino",
@@ -496,11 +534,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Deer+Hunter",
   },
   {
-    id:10,
+    id:39,
     name: "Rocky",
     slug: "rocky-1976",
     year: 1976,
     categories: ["Drama", "Sport"],
+    active:true,
     description:
       "A small-time boxer gets a supremely rare chance to fight a heavy-weight champion in a bout in which he strives to go the distance for his self-respect.",
     director: "John G. Avildsen",
@@ -509,11 +548,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Rocky",
   },
   {
-    id:10,
+    id:40,
     name: "M",
     slug: "m-1931",
     year: 1931,
     categories: ["Crime", "Mystery", "Thriller"],
+    active:true,
     description:
       "When the police in a German city are unable to catch a child-murderer, other criminals join in the manhunt.",
     director: "Fritz Lang",
@@ -522,11 +562,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=M+1931",
   },
   {
-    id:10,
+    id:41,
     name: "The Third Man",
     slug: "the-third-man-1949",
     year: 1949,
     categories: ["Film-Noir", "Mystery", "Thriller"],
+    active:true,
     description:
       "Pulp novelist Holly Martins travels to shadowy, postwar Vienna, only to find himself investigating the mysterious death of an old friend, Harry Lime.",
     director: "Carol Reed",
@@ -535,11 +576,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Third+Man",
   },
   {
-    id:10,
+    id:42,
     name: "Cinema Paradiso",
     slug: "cinema-paradiso-1988",
     year: 1988,
     categories: ["Drama", "Romance"],
+    active:true,
     description:
       "A filmmaker recalls his childhood when falling in love with the pictures at the village movie theater and forms a deep friendship with the theater's projectionist.",
     director: "Giuseppe Tornatore",
@@ -548,11 +590,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Cinema+Paradiso",
   },
   {
-    id:10,
+    id:43,
     name: "Bicycle Thieves",
     slug: "bicycle-thieves-1948",
     year: 1948,
     categories: ["Drama"],
+    active:true,
     description:
       "In post-war Italy, a working-class man's bicycle is stolen, endangering his efforts to support his family. He and his son set out to find it.",
     director: "Vittorio De Sica",
@@ -561,11 +604,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Bicycle+Thieves",
   },
   {
-    id:10,
+    id:44,
     name: "Paths of Glory",
     slug: "paths-of-glory-1957",
     year: 1957,
     categories: ["Drama", "War"],
+    active:true,
     description:
       "After refusing to attack an enemy bastion, a French regiment is accused of cowardice, and their commanding officer must defend them in a court martial.",
     director: "Stanley Kubrick",
@@ -574,11 +618,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Paths+of+Glory",
   },
   {
-    id:10,
+    id:45,
     name: "A Clockwork Orange",
     slug: "clockwork-orange-1971",
     year: 1971,
     categories: ["Crime", "Sci-Fi"],
+    active:true,
     description:
       "In the future, a sadistic gang leader is imprisoned and volunteers for a conduct-aversion therapy experiment, but it doesn't go as planned.",
     director: "Stanley Kubrick",
@@ -587,11 +632,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Clockwork+Orange",
   },
   {
-    id:10,
+    id:46,
     name: "Alien",
     slug: "alien-1979",
     year: 1979,
     categories: ["Horror", "Sci-Fi"],
+    active:true,
     description:
       "After a space merchant vessel receives an unknown transmission as a distress call, one of the crew is attacked by a mysterious life form.",
     director: "Ridley Scott",
@@ -600,11 +646,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Alien",
   },
   {
-    id:10,
+    id:47,
     name: "Aliens",
     slug: "aliens-1986",
     year: 1986,
     categories: ["Action", "Adventure", "Sci-Fi"],
+    active:true,
     description:
       "Fifty-seven years after surviving an apocalyptic attack aboard her space vessel, Ellen Ripley is awakened and sent back to the planet LV-426.",
     director: "James Cameron",
@@ -613,11 +660,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Aliens",
   },
   {
-    id:10,
+    id:48,
     name: "The Terminator",
     slug: "the-terminator-1984",
     year: 1984,
     categories: ["Action", "Sci-Fi"],
+    active:true,
     description:
       "A human soldier is sent from 2029 to 1984 to stop an almost indestructible cyborg killing machine, sent from the same year.",
     director: "James Cameron",
@@ -626,11 +674,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Terminator",
   },
   {
-    id:10,
+    id:49,
     name: "Terminator 2: Judgment Day",
     slug: "terminator-2-1991",
     year: 1991,
     categories: ["Action", "Sci-Fi"],
+    active:true,
     description:
       "A cyborg, identical to the one who failed to kill Sarah Connor, must now protect her ten-year-old son John from a more advanced and powerful cyborg.",
     director: "James Cameron",
@@ -639,11 +688,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Terminator+2",
   },
   {
-    id:10,
+    id:50,
     name: "The Exorcist",
     slug: "the-exorcist-1973",
     year: 1973,
     categories: ["Horror"],
+    active:true,
     description:
       "When a 12-year-old girl is possessed by a mysterious entity, her mother seeks the help of two priests to save her.",
     director: "William Friedkin",
@@ -652,11 +702,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Exorcist",
   },
   {
-    id:10,
+    id:51,
     name: "Raiders of the Lost Ark",
     slug: "raiders-lost-ark-1981",
     year: 1981,
     categories: ["Action", "Adventure"],
+    active:true,
     description:
       "In 1936, archaeologist and adventurer Indiana Jones is hired by the U.S. government to find the Ark of the Covenant before Adolf Hitler's Nazis can.",
     director: "Steven Spielberg",
@@ -665,11 +716,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Raiders+Lost+Ark",
   },
   {
-    id:10,
+    id:52,
     name: "Gladiator",
     slug: "gladiator-2000",
     year: 2000,
     categories: ["Action", "Adventure", "Drama"],
+    active:true,
     description:
       "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
     director: "Ridley Scott",
@@ -678,11 +730,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Gladiator",
   },
   {
-    id:10,
+    id:53,
     name: "Braveheart",
     slug: "braveheart-1995",
     year: 1995,
     categories: ["Biography", "Drama", "History"],
+    active:true,
     description:
       "Scottish warrior William Wallace leads his countrymen in a rebellion to free his homeland from the tyranny of King Edward I of England.",
     director: "Mel Gibson",
@@ -691,11 +744,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Braveheart",
   },
   {
-    id:10,
+    id:54,
     name: "Unforgiven",
     slug: "unforgiven-1992",
     year: 1992,
     categories: ["Drama", "Western"],
+    active:true,
     description:
       "Retired Old West gunslinger William Munny reluctantly takes on one last job, with the help of his old partner Ned Logan and a young man.",
     director: "Clint Eastwood",
@@ -704,11 +758,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Unforgiven",
   },
   {
-    id:10,
+    id:55,
     name: "Gran Torino",
     slug: "gran-torino-2008",
     year: 2008,
     categories: ["Drama"],
+    active:true,
     description:
       "Disgruntled Korean War veteran Walt Kowalski sets out to reform his neighbor, a Hmong teenager who tried to steal his prized 1972 Gran Torino.",
     director: "Clint Eastwood",
@@ -717,11 +772,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Gran+Torino",
   },
   {
-    id:10,
+    id:56,
     name: "Million Dollar Baby",
     slug: "million-dollar-baby-2004",
     year: 2004,
     categories: ["Drama", "Sport"],
+    active:true,
     description:
       "A determined woman works with a hardened boxing trainer to become a professional.",
     director: "Clint Eastwood",
@@ -730,11 +786,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Million+Dollar+Baby",
   },
   {
-    id:10,
+    id:57,
     name: "The Lion King",
     slug: "the-lion-king-1994",
     year: 1994,
     categories: ["Animation", "Adventure", "Drama"],
+    active:true,
     description:
       "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
     director: "Roger Allers",
@@ -743,11 +800,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Lion+King",
   },
   {
-    id:10,
+    id:58,
     name: "Toy Story",
     slug: "toy-story-1995",
     year: 1995,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "A cowboy doll is profoundly threatened and jealous when a new spaceman figure supplants him as top toy in a boy's room.",
     director: "John Lasseter",
@@ -756,11 +814,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Toy+Story",
   },
   {
-    id:10,
+    id:59,
     name: "Finding Nemo",
     slug: "finding-nemo-2003",
     year: 2003,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "After his son is captured in the Great Barrier Reef and taken to Sydney, a timid clownfish sets out on a journey to bring him home.",
     director: "Andrew Stanton",
@@ -769,11 +828,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Finding+Nemo",
   },
   {
-    id:10,
+    id:60,
     name: "WALL-E",
     slug: "wall-e-2008",
     year: 2008,
     categories: ["Animation", "Adventure", "Family"],
+    active:true,
     description:
       "In the distant future, a small waste-collecting robot inadvertently embarks on a space journey that will ultimately decide the fate of mankind.",
     director: "Andrew Stanton",
@@ -782,11 +842,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=WALL-E",
   },
   {
-    id:10,
+    id:61,
     name: "Up",
     slug: "up-2009",
     year: 2009,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "78-year-old Carl Fredricksen travels to Paradise Falls in his house equipped with balloons, inadvertently taking a young stowaway.",
     director: "Pete Docter",
@@ -795,11 +856,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Up+Movie",
   },
   {
-    id:10,
+    id:62,
     name: "The Incredibles",
     slug: "the-incredibles-2004",
     year: 2004,
     categories: ["Animation", "Action", "Adventure"],
+    active:true,
     description:
       "While trying to lead the quiet suburban life, a family of undercover superheroes are forced into action to save the world.",
     director: "Brad Bird",
@@ -808,11 +870,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Incredibles",
   },
   {
-    id:10,
+    id:63,
     name: "Ratatouille",
     slug: "ratatouille-2007",
     year: 2007,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "A rat who can cook makes an unusual alliance with a young kitchen worker at a famous Paris restaurant.",
     director: "Brad Bird",
@@ -821,11 +884,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Ratatouille",
   },
   {
-    id:10,
+    id:64,
     name: "Coco",
     slug: "coco-2017",
     year: 2017,
     categories: ["Animation", "Adventure", "Family"],
+    active:true,
     description:
       "Aspiring musician Miguel, confronted with his family's ancestral ban on music, enters the Land of the Dead to find his great-great-grandfather.",
     director: "Lee Unkrich",
@@ -834,11 +898,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Coco",
   },
   {
-    id:10,
+    id:65,
     name: "Inside Out",
     slug: "inside-out-2015",
     year: 2015,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "After young Riley is uprooted from her Midwest life and moved to San Francisco, her emotions - Joy, Fear, Anger, Disgust and Sadness - conflict on how best to navigate a new city.",
     director: "Pete Docter",
@@ -847,11 +912,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Inside+Out",
   },
   {
-    id:10,
+    id:66,
     name: "Spider-Man: Into the Spider-Verse",
     slug: "into-the-spider-verse-2018",
     year: 2018,
     categories: ["Animation", "Action", "Adventure"],
+    active:true,
     description:
       "Teen Miles Morales becomes the Spider-Man of his universe, and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.",
     director: "Bob Persichetti",
@@ -860,11 +926,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Spider-Verse",
   },
   {
-    id:10,
+    id:67,
     name: "How to Train Your Dragon",
     slug: "how-to-train-your-dragon-2010",
     year: 2010,
     categories: ["Animation", "Action", "Adventure"],
+    active:true,
     description:
       "A hapless young Viking who aspires to hunt dragons becomes the unlikely friend of a young dragon himself, and learns there may be more to the creatures than he assumed.",
     director: "Dean DeBlois",
@@ -873,11 +940,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Train+Your+Dragon",
   },
   {
-    id:10,
+    id:68,
     name: "Shrek",
     slug: "shrek-2001",
     year: 2001,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "A mean-spirited ogre agrees to rescue a princess for a villainous lord in order to get his swamp back.",
     director: "Andrew Adamson",
@@ -886,11 +954,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Shrek",
   },
   {
-    id:10,
+    id:69,
     name: "Monsters, Inc.",
     slug: "monsters-inc-2001",
     year: 2001,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "In order to power the city, monsters have to scare children so that they scream. However, the children are toxic to the monsters, and after a child gets through, 2 monsters realize things may not be what they think.",
     director: "Pete Docter",
@@ -899,11 +968,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Monsters+Inc",
   },
   {
-    id:10,
+    id:70,
     name: "The Iron Giant",
     slug: "the-iron-giant-1999",
     year: 1999,
     categories: ["Animation", "Action", "Adventure"],
+    active:true,
     description:
       "A young boy befriends a giant robot from outer space that a paranoid government agent wants to destroy.",
     director: "Brad Bird",
@@ -912,11 +982,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Iron+Giant",
   },
   {
-    id:10,
+    id:71,
     name: "Beauty and the Beast",
     slug: "beauty-and-the-beast-1991",
     year: 1991,
     categories: ["Animation", "Family", "Fantasy"],
+    active:true,
     description:
       "A prince cursed to spend his days as a hideous monster sets out to regain his humanity by earning a young woman's love.",
     director: "Gary Trousdale",
@@ -925,11 +996,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Beauty+Beast",
   },
   {
-    id:10,
+    id:72,
     name: "Aladdin",
     slug: "aladdin-1992",
     year: 1992,
     categories: ["Animation", "Adventure", "Comedy"],
+    active:true,
     description:
       "A kindhearted street urchin and a power-hungry Grand Vizier vie for a magic lamp that has the power to make their deepest wishes come true.",
     director: "Ron Clements",
@@ -938,11 +1010,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Aladdin",
   },
   {
-    id:10,
+    id:73,
     name: "Spirited Away",
     slug: "spirited-away-2001",
     year: 2001,
     categories: ["Animation", "Adventure", "Family"],
+    active:true,
     description:
       "During her family's move to the suburbs, a sullen 10-year-old girl wanders into a world ruled by gods, witches, and spirits; a world where humans are changed into beasts.",
     director: "Hayao Miyazaki",
@@ -951,11 +1024,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Spirited+Away",
   },
   {
-    id:10,
+    id:74,
     name: "Princess Mononoke",
     slug: "princess-mononoke-1997",
     year: 1997,
     categories: ["Animation", "Action", "Adventure"],
+    active:true,
     description:
       "On a journey to find the cure for a Tatarigami's curse, Ashitaka finds himself in the middle of a war between the forest gods and Tatara, a mining colony.",
     director: "Hayao Miyazaki",
@@ -964,11 +1038,12 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Mononoke",
   },
   {
-    id:10,
+    id:75,
     name: "My Neighbor Totoro",
     slug: "my-neighbor-totoro-1988",
     year: 1988,
     categories: ["Animation", "Family", "Fantasy"],
+    active:true,
     description:
       "When two girls move to the country to be near their ailing mother, they have adventures with the wondrous forest spirits who live nearby.",
     director: "Hayao Miyazaki",

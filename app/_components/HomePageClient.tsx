@@ -1,103 +1,111 @@
 "use client";
 
+import { useMemo, useState } from "react";
 import { Header } from "@/components/header";
+import { Hero } from "@/components/hero";
 import Movies from "./Movies";
 import Quotes from "./Quotes";
-import { useMemo, useState } from "react";
 import { MOVIES } from "@/database/movies";
 import { QUOTES } from "@/database/dbQuotes";
-import { Hero } from "@/components/hero";
+import { filterBySearchAndCategory } from "@/api/movie";
+import Toolbar from "@/components/Toolbar";
+
+type ViewType = "movies" | "quotes";
 
 const HomePageClient = () => {
+  const [activeView, setActiveView] = useState<ViewType>("movies");
+  const [activeCategory, setActiveCategory] = useState<string>("All");
   const [searchQuery, setSearchQuery] = useState("");
-  const [activeCategory, setActiveCategory] = useState("All");
-  
-  // New state to track which tab is active
-  const [activeView, setActiveView] = useState<"movies" | "quotes">("movies");
+  const [searchOpen, setSearchOpen] = useState(false);
 
-  const filteredMovies = useMemo(() => {
-    return MOVIES.filter((movie) => {
-      const q = searchQuery.toLowerCase();
+  const resetCategory = () => setActiveCategory("All");
 
-      const matchesSearch =
-        movie.name.toLowerCase().includes(q) ||
-        movie.director.toLowerCase().includes(q) ||
-        movie.description.toLowerCase().includes(q);
+  const filteredMovies = useMemo(
+    () =>
+      filterBySearchAndCategory({
+        items: MOVIES,
+        searchQuery,
+        activeCategory,
+        searchFields: ["name", "director", "description"],
+        getCategories: (movie) => movie.categories,
+      }),
+    [searchQuery, activeCategory]
+  );
 
-      const matchesCategory =
-        activeCategory === "All" ||
-        movie.categories.some((cat) => cat === activeCategory);
-
-      return matchesSearch && matchesCategory;
-    });
-  }, [searchQuery, activeCategory]);
-
-  const filteredQuotes = useMemo(() => {
-    return QUOTES.filter((quote) => {
-      const matchesSearch =
-        quote.quote.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        quote.movie.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (quote.character?.toLowerCase().includes(searchQuery.toLowerCase()) ??
-          false);
-
-      const matchesCategory =
-        activeCategory === "All" || quote.category === activeCategory;
-
-      return matchesSearch && matchesCategory;
-    });
-  }, [searchQuery, activeCategory]);
+  const filteredQuotes = useMemo(
+    () =>
+      filterBySearchAndCategory({
+        items: QUOTES,
+        searchQuery,
+        activeCategory,
+        searchFields: ["quote", "movie", "character"],
+        getCategories: (quote) => [quote.category],
+      }),
+    [searchQuery, activeCategory]
+  );
 
   return (
     <div>
-      <Header
-        allowSearch={true}
-        onSearch={setSearchQuery}
-        onCategoryChange={setActiveCategory}
-        activeCategory={activeCategory}
-      />
-
+      <Header />
       <Hero />
-      
-      {/* NEW: Toggle Button UI */}
-      <div className="flex justify-center my-20">
-        <div className="bg-gray-200 p-1 rounded-lg inline-flex">
-          <button
-            onClick={() => {
-              setActiveView("movies");
-              setActiveCategory("All"); // Reset category when switching views
-            }}
-            className={`px-6 py-2 rounded-md text-sm font-medium transition-all ${
-              activeView === "movies"
-                ? "bg-white text-gray-900 shadow-sm"
-                : "text-gray-600 hover:text-gray-900"
-            }`}
-          >
-            Movies
-          </button>
-          <button
-            onClick={() => {
-              setActiveView("quotes");
-              setActiveCategory("All"); // Reset category when switching views
-            }}
-            className={`px-6 py-2 rounded-md text-sm font-medium transition-all ${
-              activeView === "quotes"
-                ? "bg-white text-gray-900 shadow-sm"
-                : "text-gray-600 hover:text-gray-900"
-            }`}
-          >
-            Quotes
-          </button>
-        </div>
-      </div>
 
-      {/* Conditional Rendering based on Toggle */}
-      {activeView === "movies" ? (
-        <Movies filteredMovies={filteredMovies} />
-      ) : (
-        <Quotes filteredQuotes={filteredQuotes} />
-      )}
+      <section className="max-w-7xl mx-auto pb-16">
+        <Toolbar
+          activeView={activeView}
+          setActiveView={(view) => {
+            setActiveView(view);
+            resetCategory();
+          }}
+          searchOpen={searchOpen}
+          setSearchOpen={setSearchOpen}
+          onSearch={setSearchQuery}
+          activeCategory={activeCategory}
+          onCategoryChange={setActiveCategory}
+        />
+
+        {activeView === "movies" ? (
+          <Movies filteredMovies={filteredMovies} />
+        ) : (
+          <Quotes filteredQuotes={filteredQuotes} />
+        )}
+      </section>
     </div>
   );
 };
 
 export default HomePageClient;
+
+
+
+
+// const filteredMovies = useMemo(() => {
+//   return MOVIES.filter((movie) => {
+//     const q = searchQuery.toLowerCase();
+
+//     const matchesSearch =
+//       movie.name.toLowerCase().includes(q) ||
+//       movie.director.toLowerCase().includes(q) ||
+//       movie.description.toLowerCase().includes(q);
+
+//     const matchesCategory =
+//       activeCategory === "All" ||
+//       movie.categories.some((cat) => cat === activeCategory);
+
+//     return matchesSearch && matchesCategory;
+//   });
+// }, [searchQuery, activeCategory]);
+
+// const filteredQuotes = useMemo(() => {
+//   return QUOTES.filter((quote) => {
+//     const matchesSearch =
+//       quote.quote.toLowerCase().includes(searchQuery.toLowerCase()) ||
+//       quote.movie.toLowerCase().includes(searchQuery.toLowerCase()) ||
+//       (quote.character?.toLowerCase().includes(searchQuery.toLowerCase()) ??
+//         false);
+
+//     const matchesCategory =
+//       activeCategory === "All" || quote.category === activeCategory;
+
+//     return matchesSearch && matchesCategory;
+//   });
+// }, [searchQuery, activeCategory]);

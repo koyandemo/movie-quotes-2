@@ -1,3 +1,4 @@
+import { QuoteT } from '@/types/quote.type';
 import { clsx, type ClassValue } from 'clsx'
 import { twMerge } from 'tailwind-merge'
 
@@ -5,6 +6,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
+export const CATEGORIES = ["All", "Classic", "Action", "Drama", "Sci-Fi", "Romance"] as const;
 
 export function shuffleArray(array:QuoteT[]) {
   const newArray = [...array]; // don't mutate original

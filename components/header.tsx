@@ -1,28 +1,12 @@
 "use client";
 
-import { Search, ChevronDown, Check, Heart } from "lucide-react";
-import { useState } from "react";
-import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
+import {Heart } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 
-interface HeaderProps {
-  allowSearch: boolean;
-  onSearch?: (query: string) => void;
-  onCategoryChange?: (category: string) => void;
-  activeCategory?: string;
-}
 
-const categories = ["All", "Classic", "Action", "Drama", "Sci-Fi", "Romance"];
-
-export function Header({
-  allowSearch,
-  onSearch,
-  onCategoryChange,
-  activeCategory,
-}: HeaderProps) {
-  const [searchOpen, setSearchOpen] = useState(false);
-
+export function Header() {
+  
   return (
     <header className="sticky top-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
       <div className="max-w-7xl mx-auto px-4 py-4">
@@ -55,9 +39,8 @@ export function Header({
                 Privacy
               </Link>
             </div>
-            {allowSearch && (
+            {/* {allowSearch && (
               <div className="flex items-center gap-2 md:gap-4">
-                {/* Search Bar */}
                 <div
                   className={`relative transition-all duration-300 ${
                     searchOpen ? "w-64" : "w-10"
@@ -81,8 +64,6 @@ export function Header({
                     </button>
                   )}
                 </div>
-
-                {/* Category Dropdown */}
                 <DropdownMenu.Root>
                   <DropdownMenu.Trigger asChild>
                     <button className="inline-flex items-center justify-center whitespace-nowrap rounded-md text-sm font-medium ring-offset-background transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 border border-input bg-background hover:bg-accent hover:text-accent-foreground h-10 px-4 py-2 gap-2">
@@ -115,7 +96,7 @@ export function Header({
                   </DropdownMenu.Portal>
                 </DropdownMenu.Root>
               </div>
-            )}
+            )} */}
           </div>
         </div>
       </div>

@@ -3,6 +3,7 @@ import { MOVIES } from "@/database/movies";
 import { Header } from "@/components/header";
 import Quotes from "@/app/_components/Quotes";
 import { QUOTES } from "@/database/dbQuotes";
+import { getQuotesByMovie } from "@/api/movie";
 
 interface MovieDetailProps {
   params: {
@@ -27,9 +28,11 @@ const MovieDetail = async ({ params }: MovieDetailProps) => {
     );
   }
 
+  const filteredQuotes = getQuotesByMovie(movie.id);
+
   return (
     <main className="min-h-screen bg-background">
-      <Header allowSearch={true} />
+      <Header />
       <section className="max-w-7xl mx-auto px-4 pb-16">
         <div className="mt-10 relative z-10">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -109,7 +112,7 @@ const MovieDetail = async ({ params }: MovieDetailProps) => {
           </div>
         </div>
         <div className="mt-30">
-          <Quotes filteredQuotes={QUOTES} />
+          <Quotes filteredQuotes={filteredQuotes} />
         </div>
       </section>
     </main>

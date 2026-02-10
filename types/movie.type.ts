@@ -8,5 +8,6 @@ export type MovieT = {
     description:string;
     production:string;
     banner:string;
+    active:boolean;
     poster:string;
 }
