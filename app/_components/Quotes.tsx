@@ -1,19 +1,14 @@
 "use client"
 
-import { useState, useMemo, useEffect, useRef, useCallback } from "react"
-import { Header } from "@/components/header"
-import { Hero } from "@/components/hero"
+import { useState,  useEffect, useRef, useCallback } from "react"
 import { QuoteCard } from "@/components/quote-card"
 import { QuotesGridSkeleton } from "@/components/quote-skeleton"
 import { Loader2 } from "lucide-react"
-import { QUOTES } from "@/database/dbQuotes"
 import { QuoteT } from "@/types/quote.type"
 
 const QUOTES_PER_PAGE = 9
 
-export default function HomePageClient() {
-  const [searchQuery, setSearchQuery] = useState("")
-  const [activeCategory, setActiveCategory] = useState("All")
+export default function Quotes({filteredQuotes}: {filteredQuotes: QuoteT[]}) {
   const [displayedQuotes, setDisplayedQuotes] = useState<QuoteT[]>([])
   const [isLoading, setIsLoading] = useState(true)
   const [isLoadingMore, setIsLoadingMore] = useState(false)
@@ -21,19 +16,7 @@ export default function HomePageClient() {
   const [hasMore, setHasMore] = useState(true)
   const loaderRef = useRef<HTMLDivElement>(null)
 
-  const filteredQuotes = useMemo(() => {
-    return QUOTES.filter((quote) => {
-      const matchesSearch =
-        quote.quote.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        quote.movie.toLowerCase().includes(searchQuery.toLowerCase()) ||
-        (quote.character?.toLowerCase().includes(searchQuery.toLowerCase()) ?? false)
-
-      const matchesCategory =
-        activeCategory === "All" || quote.category === activeCategory
-
-      return matchesSearch && matchesCategory
-    })
-  }, [searchQuery, activeCategory])
+  
 
   // Initial load with skeleton
   useEffect(() => {
@@ -93,21 +76,15 @@ export default function HomePageClient() {
 
   return (
     <main className="min-h-screen bg-background">
-      <Header
-        onSearch={setSearchQuery}
-        onCategoryChange={setActiveCategory}
-        activeCategory={activeCategory}
-      />
-      <Hero />
-      <section className="max-w-7xl mx-auto px-4 pb-16">
-        <div className="flex items-center justify-between mb-8">
+      <section className="max-w-7xl mx-auto  pb-16">
+        {/* <div className="flex items-center justify-between mb-8">
           <h3 className="font-serif text-2xl text-foreground">
             {activeCategory === "All" ? "All Quotes" : activeCategory}
           </h3>
           <p className="text-muted-foreground text-sm">
             {filteredQuotes.length} quotes
           </p>
-        </div>
+        </div> */}
         
         {isLoading ? (
           <QuotesGridSkeleton count={QUOTES_PER_PAGE} />
@@ -127,8 +104,7 @@ export default function HomePageClient() {
                 />
               ))}
             </div>
-
-            {/* Infinite scroll loader */}
+            
             <div ref={loaderRef} className="flex justify-center py-12">
               {isLoadingMore && (
                 <div className="flex items-center gap-3 text-muted-foreground">

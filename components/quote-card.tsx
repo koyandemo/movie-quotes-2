@@ -1,13 +1,12 @@
 "use client"
 
-import { useState } from "react"
+
 import { useRouter } from "next/navigation"
-import { Quote, Heart, Share2, Play } from "lucide-react"
-import { cn } from "@/lib/utils"
+import { Quote, Share2, Play } from "lucide-react"
 import { BookmarkButton } from "@/components/bookmark-button"
 import { QuoteT } from "@/types/quote.type";
 
-interface QuoteCardProps {
+interface Props {
   id: number
   quote: string
   movie: string
@@ -16,17 +15,16 @@ interface QuoteCardProps {
   image?: string
 }
 
-export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCardProps) {
+export function QuoteCard({ id, quote, movie, year, character, image }: Props) {
   const router = useRouter()
   
-  // Get the full quote object to pass to bookmark button
   const fullQuote = {
     id,
     quote,
     movie,
     year,
     character: character || '',
-    category: 'General', // Default category
+    category: 'General', 
     image
   } as QuoteT;
 
@@ -83,8 +81,6 @@ export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCar
       className="group relative overflow-hidden aspect-[4/5] rounded-lg bg-card border border-border p-6 hover:border-primary/50 transition-all duration-300 cursor-pointer"
       onClick={openReels}
     >
-      {/* Play indicator on hover */}
-      {/* <div className="absolute inset-0 flex flex-col justify-end p-6"> */}
       <div className="absolute top-4 right-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
         <div className="p-2 rounded-full bg-primary/90">
           <Play className="w-4 h-4 text-primary-foreground fill-primary-foreground" />
@@ -111,6 +107,5 @@ export function QuoteCard({ id, quote, movie, year, character, image }: QuoteCar
         </div>
       </div>
     </div>
-    // </div>
   )
 }

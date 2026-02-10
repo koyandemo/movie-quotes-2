@@ -1,4 +1,3 @@
-import { shuffleArray } from "@/lib/utils";
 
 export const D_QUOTES = [
   {

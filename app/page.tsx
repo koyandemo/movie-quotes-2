@@ -1,4 +1,4 @@
-import HomePageClient from "./client";
+import HomePageClient from "./_components/HomePageClient";
 
 export async function generateMetadata() {
   return {
