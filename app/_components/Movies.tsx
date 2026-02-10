@@ -79,15 +79,6 @@ export default function Movies({
   return (
     <main className="min-h-screen bg-background">
       <section className="max-w-7xl mx-auto pb-16">
-        {/* <div className="flex items-center justify-between mb-8">
-          <h3 className="font-serif text-2xl text-foreground">
-            {activeCategory === "All" ? "All Movies" : activeCategory}
-          </h3>
-          <p className="text-muted-foreground text-sm">
-            {filteredMovies.length} movies
-          </p>
-        </div> */}
-
         {isLoading ? (
           <QuotesGridSkeleton count={MOVIES_PER_PAGE} />
         ) : (
@@ -99,6 +90,7 @@ export default function Movies({
                   id={movie.id}
                   name={movie.name}
                   year={movie.year}
+                  active={movie.active}
                   director={movie.director}
                   poster={movie.poster}
                   banner={movie.banner}

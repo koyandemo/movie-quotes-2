@@ -77,15 +77,6 @@ export default function Quotes({filteredQuotes}: {filteredQuotes: QuoteT[]}) {
   return (
     <main className="min-h-screen bg-background">
       <section className="max-w-7xl mx-auto  pb-16">
-        {/* <div className="flex items-center justify-between mb-8">
-          <h3 className="font-serif text-2xl text-foreground">
-            {activeCategory === "All" ? "All Quotes" : activeCategory}
-          </h3>
-          <p className="text-muted-foreground text-sm">
-            {filteredQuotes.length} quotes
-          </p>
-        </div> */}
-        
         {isLoading ? (
           <QuotesGridSkeleton count={QUOTES_PER_PAGE} />
         ) : (
@@ -97,6 +88,7 @@ export default function Quotes({filteredQuotes}: {filteredQuotes: QuoteT[]}) {
                   id={quote.id}
                   quote={quote.quote}
                   movie={quote.movie}
+                  movieId={quote.movieId || 0}
                   year={quote.year}
                   character={quote.character}
                   image={""}

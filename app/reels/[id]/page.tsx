@@ -34,7 +34,6 @@ export async function generateMetadata(
   };
 }
 
-// ✅ FIX 2 — Page must be async too
 export default async function ReelsPage(
   { params }: { params: Promise<{ id: string }> }
 ) {

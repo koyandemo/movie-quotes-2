@@ -1,40 +1,52 @@
-"use client"
+"use client";
 
-
-import { useRouter } from "next/navigation"
-import { Quote, Share2, Play } from "lucide-react"
-import { BookmarkButton } from "@/components/bookmark-button"
+import { useRouter } from "next/navigation";
+import { Quote, Share2, Play } from "lucide-react";
+import { BookmarkButton } from "@/components/bookmark-button";
 import { QuoteT } from "@/types/quote.type";
 
 interface Props {
-  id: number
-  quote: string
-  movie: string
-  year: number
-  character?: string
-  image?: string
+  id: number;
+  quote: string;
+  movie: string;
+  year: number;
+  movieId: number;
+  character?: string;
+  image?: string;
 }
 
-export function QuoteCard({ id, quote, movie, year, character, image }: Props) {
-  const router = useRouter()
-  
+export function QuoteCard({
+  id,
+  quote,
+  movie,
+  year,
+  movieId,
+  character,
+  image,
+}: Props) {
+  const router = useRouter();
+
   const fullQuote = {
     id,
     quote,
     movie,
     year,
-    character: character || '',
-    category: 'General', 
-    image
+    character: character || "",
+    category: "General",
+    image,
   } as QuoteT;
 
   const openReels = () => {
-    router.push(`/reels/${id}`)
-  }
+    if (movieId) {
+      router.push(`/movies/${movieId}/reels/${id}`);
+    } else {
+      router.push(`/reels/${id}`);
+    }
+  };
 
   if (image) {
     return (
-      <div 
+      <div
         className="group relative overflow-hidden rounded-lg aspect-[4/5] cursor-pointer"
         onClick={openReels}
       >
@@ -53,12 +65,16 @@ export function QuoteCard({ id, quote, movie, year, character, image }: Props) {
         <div className="absolute inset-0 flex flex-col justify-end p-6">
           <Quote className="w-8 h-8 text-primary mb-4 opacity-80" />
           <p className="font-serif text-xl md:text-2xl text-foreground leading-relaxed mb-4 text-balance">
-            {'"'}{quote}{'"'}
+            {'"'}
+            {quote}
+            {'"'}
           </p>
           <div className="flex items-center justify-between">
             <div>
               {character && (
-                <p className="text-muted-foreground text-sm mb-1">— {character}</p>
+                <p className="text-muted-foreground text-sm mb-1">
+                  — {character}
+                </p>
               )}
               <p className="text-primary font-medium">
                 {movie} <span className="text-muted-foreground">({year})</span>
@@ -73,11 +89,11 @@ export function QuoteCard({ id, quote, movie, year, character, image }: Props) {
           </div>
         </div>
       </div>
-    )
+    );
   }
 
   return (
-    <div 
+    <div
       className="group relative overflow-hidden aspect-[4/5] rounded-lg bg-card border border-border p-6 hover:border-primary/50 transition-all duration-300 cursor-pointer"
       onClick={openReels}
     >
@@ -88,7 +104,9 @@ export function QuoteCard({ id, quote, movie, year, character, image }: Props) {
       </div>
       <Quote className="w-8 h-8 text-primary mb-4 opacity-60" />
       <p className="font-serif text-xl md:text-2xl text-foreground leading-relaxed mb-6 text-balance">
-        {'"'}{quote}{'"'}
+        {'"'}
+        {quote}
+        {'"'}
       </p>
       <div className="flex items-center justify-between">
         <div>
@@ -107,5 +125,5 @@ export function QuoteCard({ id, quote, movie, year, character, image }: Props) {
         </div>
       </div>
     </div>
-  )
+  );
 }

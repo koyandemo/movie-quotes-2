@@ -42,12 +42,6 @@ export function MovieCard({name,slug,year,director,categories,description,produc
                 — {production}
               </p>
             )}
-            {/* <p className="text-primary font-medium text-sm mb-2">
-              <span className="text-gray-10">{categories.join(",")}</span>
-            </p> */}
-            {/* <p className="text-primary font-medium text-sm mb-2">
-              <span className="text-gray-50">({description})</span>
-            </p> */}
             <p className="text-primary font-medium mb-2">
               {director} <span className="text-muted-foreground">({year})</span>
             </p>
