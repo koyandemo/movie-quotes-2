@@ -169,22 +169,22 @@ export const MOVIES:MovieT[] = [
     banner: "https://picsum.photos/id/21/1200/400",
     poster: "https://placehold.co/600x900?text=Saving+Private+Ryan",
   },
+  // {
+  //   id:13,
+  //   name: "Star Wars: Episode V - The Empire Strikes Back",
+  //   slug: "empire-strikes-back-1980",
+  //   year: 1980,
+  //   categories: ["Action", "Adventure", "Fantasy"],
+  //   active:true,
+  //   description:
+  //     "After the Rebels are brutally overpowered by the Empire on the ice planet Hoth, Luke Skywalker begins Jedi training with Yoda.",
+  //   director: "Irvin Kershner",
+  //   production: "Lucasfilm",
+  //   banner: "https://picsum.photos/id/22/1200/400",
+  //   poster: "https://placehold.co/600x900?text=Empire+Strikes+Back",
+  // },
   {
     id:13,
-    name: "Star Wars: Episode V - The Empire Strikes Back",
-    slug: "empire-strikes-back-1980",
-    year: 1980,
-    categories: ["Action", "Adventure", "Fantasy"],
-    active:true,
-    description:
-      "After the Rebels are brutally overpowered by the Empire on the ice planet Hoth, Luke Skywalker begins Jedi training with Yoda.",
-    director: "Irvin Kershner",
-    production: "Lucasfilm",
-    banner: "https://picsum.photos/id/22/1200/400",
-    poster: "https://placehold.co/600x900?text=Empire+Strikes+Back",
-  },
-  {
-    id:14,
     name: "The Apartment",
     slug: "the-apartment-1960",
     year: 1960,
@@ -198,7 +198,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Apartment",
   },
   {
-    id:15,
+    id:14,
     name: "Apocalypse Now",
     slug: "apocalypse-now-1979",
     year: 1979,
@@ -212,7 +212,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Apocalypse+Now",
   },
   {
-    id:16,
+    id:15,
     name: "Sunset Blvd.",
     slug: "sunset-boulevard-1950",
     year: 1950,
@@ -226,7 +226,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Sunset+Blvd",
   },
   {
-    id:17,
+    id:16,
     name: "One Flew Over the Cuckoo's Nest",
     slug: "cuckoos-nest-1975",
     year: 1975,
@@ -240,7 +240,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Cuckoos+Nest",
   },
   {
-    id:18,
+    id:17,
     name: "North by Northwest",
     slug: "north-by-northwest-1959",
     year: 1959,
@@ -254,7 +254,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=North+By+NW",
   },
   {
-    id:19,
+    id:18,
     name: "Rear Window",
     slug: "rear-window-1954",
     year: 1954,
@@ -268,7 +268,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Rear+Window",
   },
   {
-    id:20,
+    id:19,
     name: "Vertigo",
     slug: "vertigo-1958",
     year: 1958,
@@ -282,7 +282,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Vertigo",
   },
   {
-    id:21,
+    id:20,
     name: "Taxi Driver",
     slug: "taxi-driver-1976",
     year: 1976,
@@ -296,7 +296,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Taxi+Driver",
   },
   {
-    id:22,
+    id:21,
     name: "Raging Bull",
     slug: "raging-bull-1980",
     year: 1980,
@@ -310,7 +310,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Raging+Bull",
   },
   {
-    id:23,
+    id:22,
     name: "Double Indemnity",
     slug: "double-indemnity-1944",
     year: 1944,
@@ -324,7 +324,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Double+Indemnity",
   },
   {
-    id:24,
+    id:23,
     name: "The Great Dictator",
     slug: "the-great-dictator-1940",
     year: 1940,
@@ -338,7 +338,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Great+Dictator",
   },
   {
-    id:25,
+    id:24,
     name: "The Bridge on the River Kwai",
     slug: "bridge-on-river-kwai-1957",
     year: 1957,
@@ -352,7 +352,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Bridge+River+Kwai",
   },
   {
-    id:26,
+    id:25,
     name: "Lawrence of Arabia",
     slug: "lawrence-of-arabia-1962",
     year: 1962,
@@ -366,7 +366,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Lawrence+Arabia",
   },
   {
-    id:27,
+    id:26,
     name: "Singin' in the Rain",
     slug: "singin-in-the-rain-1952",
     year: 1952,
@@ -380,7 +380,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Singin+Rain",
   },
   {
-    id:28,
+    id:27,
     name: "All About Eve",
     slug: "all-about-eve-1950",
     year: 1950,
@@ -394,7 +394,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=All+About+Eve",
   },
   {
-    id:29,
+    id:28,
     name: "The Grapes of Wrath",
     slug: "grapes-of-wrath-1940",
     year: 1940,
@@ -408,7 +408,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Grapes+of+Wrath",
   },
   {
-    id:30,
+    id:29,
     name: "On the Waterfront",
     slug: "on-the-waterfront-1954",
     year: 1954,
@@ -422,7 +422,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=On+Waterfront",
   },
   {
-    id:31,
+    id:30,
     name: "To Kill a Mockingbird",
     slug: "to-kill-a-mockingbird-1962",
     year: 1962,
@@ -436,7 +436,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Mockingbird",
   },
   {
-    id:32,
+    id:31,
     name: "The Wizard of Oz",
     slug: "wizard-of-oz-1939",
     year: 1939,
@@ -450,7 +450,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Wizard+of+Oz",
   },
   {
-    id:33,
+    id:32,
     name: "Ben-Hur",
     slug: "ben-hur-1959",
     year: 1959,
@@ -464,7 +464,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Ben-Hur",
   },
   {
-    id:34,
+    id:33,
     name: "The Sound of Music",
     slug: "sound-of-music-1965",
     year: 1965,
@@ -478,7 +478,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Sound+of+Music",
   },
   {
-    id:35,
+    id:34,
     name: "The Treasure of the Sierra Madre",
     slug: "treasure-sierra-madre-1948",
     year: 1948,
@@ -492,7 +492,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Sierra+Madre",
   },
   {
-    id:36,
+    id:35,
     name: "Dr. Strangelove",
     slug: "dr-strangelove-1964",
     year: 1964,
@@ -506,7 +506,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Dr+Strangelove",
   },
   {
-    id:37,
+    id:36,
     name: "Amadeus",
     slug: "amadeus-1984",
     year: 1984,
@@ -520,7 +520,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Amadeus",
   },
   {
-    id:38,
+    id:37,
     name: "The Deer Hunter",
     slug: "the-deer-hunter-1978",
     year: 1978,
@@ -534,7 +534,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Deer+Hunter",
   },
   {
-    id:39,
+    id:38,
     name: "Rocky",
     slug: "rocky-1976",
     year: 1976,
@@ -548,7 +548,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Rocky",
   },
   {
-    id:40,
+    id:39,
     name: "M",
     slug: "m-1931",
     year: 1931,
@@ -562,7 +562,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=M+1931",
   },
   {
-    id:41,
+    id:40,
     name: "The Third Man",
     slug: "the-third-man-1949",
     year: 1949,
@@ -576,7 +576,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Third+Man",
   },
   {
-    id:42,
+    id:41,
     name: "Cinema Paradiso",
     slug: "cinema-paradiso-1988",
     year: 1988,
@@ -590,7 +590,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Cinema+Paradiso",
   },
   {
-    id:43,
+    id:42,
     name: "Bicycle Thieves",
     slug: "bicycle-thieves-1948",
     year: 1948,
@@ -604,7 +604,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Bicycle+Thieves",
   },
   {
-    id:44,
+    id:43,
     name: "Paths of Glory",
     slug: "paths-of-glory-1957",
     year: 1957,
@@ -618,7 +618,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Paths+of+Glory",
   },
   {
-    id:45,
+    id:44,
     name: "A Clockwork Orange",
     slug: "clockwork-orange-1971",
     year: 1971,
@@ -632,7 +632,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Clockwork+Orange",
   },
   {
-    id:46,
+    id:45,
     name: "Alien",
     slug: "alien-1979",
     year: 1979,
@@ -646,7 +646,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Alien",
   },
   {
-    id:47,
+    id:46,
     name: "Aliens",
     slug: "aliens-1986",
     year: 1986,
@@ -660,7 +660,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Aliens",
   },
   {
-    id:48,
+    id:47,
     name: "The Terminator",
     slug: "the-terminator-1984",
     year: 1984,
@@ -674,7 +674,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Terminator",
   },
   {
-    id:49,
+    id:48,
     name: "Terminator 2: Judgment Day",
     slug: "terminator-2-1991",
     year: 1991,
@@ -688,7 +688,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Terminator+2",
   },
   {
-    id:50,
+    id:49,
     name: "The Exorcist",
     slug: "the-exorcist-1973",
     year: 1973,
@@ -702,7 +702,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Exorcist",
   },
   {
-    id:51,
+    id:50,
     name: "Raiders of the Lost Ark",
     slug: "raiders-lost-ark-1981",
     year: 1981,
@@ -716,7 +716,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Raiders+Lost+Ark",
   },
   {
-    id:52,
+    id:51,
     name: "Gladiator",
     slug: "gladiator-2000",
     year: 2000,
@@ -730,7 +730,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Gladiator",
   },
   {
-    id:53,
+    id:52,
     name: "Braveheart",
     slug: "braveheart-1995",
     year: 1995,
@@ -744,7 +744,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Braveheart",
   },
   {
-    id:54,
+    id:53,
     name: "Unforgiven",
     slug: "unforgiven-1992",
     year: 1992,
@@ -758,7 +758,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Unforgiven",
   },
   {
-    id:55,
+    id:54,
     name: "Gran Torino",
     slug: "gran-torino-2008",
     year: 2008,
@@ -772,7 +772,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Gran+Torino",
   },
   {
-    id:56,
+    id:55,
     name: "Million Dollar Baby",
     slug: "million-dollar-baby-2004",
     year: 2004,
@@ -786,7 +786,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Million+Dollar+Baby",
   },
   {
-    id:57,
+    id:56,
     name: "The Lion King",
     slug: "the-lion-king-1994",
     year: 1994,
@@ -800,7 +800,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Lion+King",
   },
   {
-    id:58,
+    id:57,
     name: "Toy Story",
     slug: "toy-story-1995",
     year: 1995,
@@ -814,7 +814,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Toy+Story",
   },
   {
-    id:59,
+    id:58,
     name: "Finding Nemo",
     slug: "finding-nemo-2003",
     year: 2003,
@@ -828,7 +828,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Finding+Nemo",
   },
   {
-    id:60,
+    id:59,
     name: "WALL-E",
     slug: "wall-e-2008",
     year: 2008,
@@ -842,7 +842,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=WALL-E",
   },
   {
-    id:61,
+    id:60,
     name: "Up",
     slug: "up-2009",
     year: 2009,
@@ -856,7 +856,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Up+Movie",
   },
   {
-    id:62,
+    id:61,
     name: "The Incredibles",
     slug: "the-incredibles-2004",
     year: 2004,
@@ -870,7 +870,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Incredibles",
   },
   {
-    id:63,
+    id:62,
     name: "Ratatouille",
     slug: "ratatouille-2007",
     year: 2007,
@@ -884,7 +884,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Ratatouille",
   },
   {
-    id:64,
+    id:63,
     name: "Coco",
     slug: "coco-2017",
     year: 2017,
@@ -898,7 +898,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Coco",
   },
   {
-    id:65,
+    id:64,
     name: "Inside Out",
     slug: "inside-out-2015",
     year: 2015,
@@ -912,7 +912,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Inside+Out",
   },
   {
-    id:66,
+    id:65,
     name: "Spider-Man: Into the Spider-Verse",
     slug: "into-the-spider-verse-2018",
     year: 2018,
@@ -926,7 +926,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Spider-Verse",
   },
   {
-    id:67,
+    id:66,
     name: "How to Train Your Dragon",
     slug: "how-to-train-your-dragon-2010",
     year: 2010,
@@ -940,7 +940,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Train+Your+Dragon",
   },
   {
-    id:68,
+    id:67,
     name: "Shrek",
     slug: "shrek-2001",
     year: 2001,
@@ -954,7 +954,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Shrek",
   },
   {
-    id:69,
+    id:68,
     name: "Monsters, Inc.",
     slug: "monsters-inc-2001",
     year: 2001,
@@ -968,7 +968,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Monsters+Inc",
   },
   {
-    id:70,
+    id:69,
     name: "The Iron Giant",
     slug: "the-iron-giant-1999",
     year: 1999,
@@ -982,7 +982,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=The+Iron+Giant",
   },
   {
-    id:71,
+    id:70,
     name: "Beauty and the Beast",
     slug: "beauty-and-the-beast-1991",
     year: 1991,
@@ -996,7 +996,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Beauty+Beast",
   },
   {
-    id:72,
+    id:71,
     name: "Aladdin",
     slug: "aladdin-1992",
     year: 1992,
@@ -1010,7 +1010,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Aladdin",
   },
   {
-    id:73,
+    id:72,
     name: "Spirited Away",
     slug: "spirited-away-2001",
     year: 2001,
@@ -1024,7 +1024,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Spirited+Away",
   },
   {
-    id:74,
+    id:73,
     name: "Princess Mononoke",
     slug: "princess-mononoke-1997",
     year: 1997,
@@ -1038,7 +1038,7 @@ export const MOVIES:MovieT[] = [
     poster: "https://placehold.co/600x900?text=Mononoke",
   },
   {
-    id:75,
+    id:74,
     name: "My Neighbor Totoro",
     slug: "my-neighbor-totoro-1988",
     year: 1988,
