@@ -32,7 +32,18 @@ import { DATA_M } from "./38m";
 import { DATA_THE_THIRD_MAN } from "./39theThirdMan";
 import { DATA_SCHINDLER_LIST } from "./3schindlerList";
 import { DATA_CINEMA_PARADISO } from "./40cinemaParadiso";
+import { DATA_BICYCLE_THIEVES } from "./41bicycleThieves";
+import { DATA_PATHS_OF_GLORY } from "./42pathsOfGlory";
+import { DATA_A_CLOCK_WORK_ORANGE } from "./43aClockworkOrange";
+import { DATA_ALIEN } from "./44alien";
+import { DATA_ALIEN_1986 } from "./45alien-1986";
+import { DATA_THE_TERMINATOR } from "./46theTerminator";
+import { DATA_THE_TERMINATOR_2 } from "./47theTerminator2";
+import { DATA_THE_EXORCIST } from "./48theExorcist";
+import { DATA_RAIDERS_OF_THE_LOST_ARK } from "./49raidersOfTheLostArk";
 import { DATA_12_ANGRY_MEN } from "./4_12AngryMen";
+import { DATA_GLADIATOR } from "./50gladiator-2000";
+import { DATA_BRAVE_HEART } from "./51braveheart";
 import { DATA_2001_SPACE_ODYSSEY } from "./5_2001ASpaceOdyssey";
 import { DATA_CASABLANCA } from "./6casablanca";
 import { DATA_THE_LORD_OF_THE_RINGS } from "./7theLordOfTheRings";
@@ -80,4 +91,15 @@ export const DATA_QUOTES = [
   ...DATA_M,
   ...DATA_THE_THIRD_MAN,
   ...DATA_CINEMA_PARADISO,
+  ...DATA_BICYCLE_THIEVES,
+  ...DATA_PATHS_OF_GLORY,
+  ...DATA_A_CLOCK_WORK_ORANGE,
+  ...DATA_ALIEN,
+  ...DATA_ALIEN_1986,
+  ...DATA_THE_TERMINATOR,
+  ...DATA_THE_TERMINATOR_2,
+  ...DATA_THE_EXORCIST,
+  ...DATA_RAIDERS_OF_THE_LOST_ARK,
+  ...DATA_GLADIATOR,
+  ...DATA_BRAVE_HEART
 ];
