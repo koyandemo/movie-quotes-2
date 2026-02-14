@@ -66,7 +66,7 @@ const HomePageClient = () => {
         {activeView === "movies" ? (
           <Movies filteredMovies={filteredMovies} />
         ) : (
-          <Quotes filteredQuotes={filteredQuotes} />
+          <Quotes movieSlug="" filteredQuotes={filteredQuotes} />
         )}
       </section>
     </div>

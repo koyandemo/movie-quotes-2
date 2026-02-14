@@ -36,9 +36,9 @@ export default async function ReelsPage({
 }) {
   const { slug, id } = await params;
   const idNum = Number(id);
-  const slugNum = Number(slug);
+  const slugNum = slug;
 
-  const movieExists = MOVIES.find((m) => m.id === slugNum);
+  const movieExists = MOVIES.find((m) => m.slug === slugNum);
   if (!movieExists || isNaN(idNum)) notFound();
 
   const quotes = DATA_QUOTES.filter((q) => q.movieId === movieExists.id);

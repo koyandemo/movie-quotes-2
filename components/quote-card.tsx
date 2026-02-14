@@ -6,11 +6,11 @@ import { BookmarkButton } from "@/components/bookmark-button";
 import { QuoteT } from "@/types/quote.type";
 
 interface Props {
-  id: number;
+  id:number;
   quote: string;
   movie: string;
   year: number;
-  movieId: number;
+  movieId: string;
   character?: string;
   image?: string;
 }

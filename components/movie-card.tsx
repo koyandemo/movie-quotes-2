@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { Quote, Share2, Play } from "lucide-react";
 import { MovieT } from "@/types/movie.type";
 
-export function MovieCard({name,slug,year,director,categories,description,production,poster }:MovieT) {
+export function MovieCard({name,slug,year,director,production,poster }:MovieT) {
   const router = useRouter();
 
   const openReels = () => {

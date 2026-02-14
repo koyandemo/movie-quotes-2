@@ -60,7 +60,6 @@ export default function Movies({
     }, 600);
   }, [filteredMovies, hasMore, isLoadingMore, page]);
 
-  // 👀 Intersection Observer
   useEffect(() => {
     const observer = new IntersectionObserver(
       (entries) => {

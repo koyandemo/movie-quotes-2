@@ -112,7 +112,7 @@ const MovieDetail = async ({ params }: MovieDetailProps) => {
           </div>
         </div>
         <div className="mt-30">
-          <Quotes filteredQuotes={filteredQuotes} />
+          <Quotes movieSlug={slug} filteredQuotes={filteredQuotes} />
         </div>
       </section>
     </main>

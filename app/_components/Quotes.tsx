@@ -8,7 +8,7 @@ import { QuoteT } from "@/types/quote.type"
 
 const QUOTES_PER_PAGE = 9
 
-export default function Quotes({filteredQuotes}: {filteredQuotes: QuoteT[]}) {
+export default function Quotes({movieSlug, filteredQuotes}: {movieSlug:string, filteredQuotes: QuoteT[]}) {
   const [displayedQuotes, setDisplayedQuotes] = useState<QuoteT[]>([])
   const [isLoading, setIsLoading] = useState(true)
   const [isLoadingMore, setIsLoadingMore] = useState(false)
@@ -88,7 +88,7 @@ export default function Quotes({filteredQuotes}: {filteredQuotes: QuoteT[]}) {
                   id={quote.id}
                   quote={quote.quote}
                   movie={quote.movie}
-                  movieId={quote.movieId || 0}
+                  movieId={movieSlug}
                   year={quote.year}
                   character={quote.character}
                   image={""}
