@@ -2,9 +2,10 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useParams, useRouter } from "next/navigation";
-import { X, ChevronUp, ChevronDown} from "lucide-react";
+import { X, ChevronUp, ChevronDown } from "lucide-react";
 import ReelCard from "../_components/ReelCard";
 import { QUOTES } from "@/database/dbQuotes";
+import BackBtn from "@/components/back-btn";
 
 interface ReelsPageClientProps {
   startId: number;
@@ -14,22 +15,22 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
   const router = useRouter();
   const containerRef = useRef<HTMLDivElement>(null);
   const isInitialScrollRef = useRef(true);
-  
+
   const [activeIndex, setActiveIndex] = useState(0);
-  
+
   const quotesRef = useRef([...QUOTES]);
 
   useEffect(() => {
-    const idx = quotesRef.current.findIndex(q => q.id === startId);
+    const idx = quotesRef.current.findIndex((q) => q.id === startId);
     if (idx !== -1) {
       setActiveIndex(idx);
-      
+
       setTimeout(() => {
         if (containerRef.current) {
           isInitialScrollRef.current = true;
           containerRef.current.scrollTo({
             top: idx * window.innerHeight,
-            behavior: "instant"
+            behavior: "instant",
           });
           setTimeout(() => {
             isInitialScrollRef.current = false;
@@ -37,7 +38,7 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
         }
       }, 50);
     }
-  }, [startId])
+  }, [startId]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -47,13 +48,21 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
       if (isInitialScrollRef.current) {
         return;
       }
-      
+
       const scrollTop = container.scrollTop;
       const height = window.innerHeight;
       const newIndex = Math.round(scrollTop / height);
-      if (newIndex !== activeIndex && newIndex >= 0 && newIndex < quotesRef.current.length) {
+      if (
+        newIndex !== activeIndex &&
+        newIndex >= 0 &&
+        newIndex < quotesRef.current.length
+      ) {
         setActiveIndex(newIndex);
-        window.history.replaceState(null, '', `/reels/${quotesRef.current[newIndex].id}`);
+        window.history.replaceState(
+          null,
+          "",
+          `/reels/${quotesRef.current[newIndex].id}`
+        );
       }
     };
 
@@ -66,9 +75,13 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
     setActiveIndex(index);
     containerRef.current?.scrollTo({
       top: index * window.innerHeight,
-      behavior: "smooth"
+      behavior: "smooth",
     });
-    window.history.replaceState(null, '', `/reels/${quotesRef.current[index].id}`);
+    window.history.replaceState(
+      null,
+      "",
+      `/reels/${quotesRef.current[index].id}`
+    );
   }, []);
 
   useEffect(() => {
@@ -90,14 +103,7 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
 
   return (
     <div className="fixed inset-0 bg-background z-50">
-      <div className="fixed top-0 left-0 right-0 z-50 p-4 md:p-6 flex items-center justify-between">
-        <button
-          onClick={() => router.push("/")}
-          className="p-2 cursor-pointer rounded-full bg-background/50 backdrop-blur-sm hover:bg-background/70 transition-colors"
-        >
-          <X className="w-6 h-6 text-foreground" />
-        </button>
-      </div>
+      <BackBtn />
 
       <div className="fixed hidden right-4 md:right-8 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-2">
         <button
@@ -123,13 +129,10 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
       >
         {quotesRef.current.map((quote, index) => (
           <div key={quote.id} className="h-screen w-full">
-            <ReelCard
-              quote={quote}
-              isActive={index === activeIndex}
-            />
+            <ReelCard quote={quote} isActive={index === activeIndex} />
           </div>
         ))}
       </div>
     </div>
-  )
+  );
 }

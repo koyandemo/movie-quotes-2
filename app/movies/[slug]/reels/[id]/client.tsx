@@ -6,6 +6,7 @@ import { X, ChevronUp, ChevronDown} from "lucide-react";
 import { QUOTES } from "@/database/dbQuotes";
 import ReelCard from "@/app/reels/_components/ReelCard";
 import { QuoteT } from "@/types/quote.type";
+import BackBtn from "@/components/back-btn";
 
 interface ReelsPageClientProps {
   startId: number;
@@ -92,14 +93,7 @@ export default function ReelsPageClient({ startId,quotes }: ReelsPageClientProps
 
   return (
     <div className="fixed inset-0 bg-background z-50">
-      <div className="fixed top-0 left-0 right-0 z-50 p-4 md:p-6 flex items-center justify-between">
-        <button
-          onClick={() => router.push("/")}
-          className="p-2 cursor-pointer rounded-full bg-background/50 backdrop-blur-sm hover:bg-background/70 transition-colors"
-        >
-          <X className="w-6 h-6 text-foreground" />
-        </button>
-      </div>
+      <BackBtn />
 
       <div className="fixed hidden right-4 md:right-8 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-2">
         <button
