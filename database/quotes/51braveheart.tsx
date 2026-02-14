@@ -1039,15 +1039,4 @@ export const DATA_BRAVE_HEART: QuoteT[] = [
     character: "Narrator",
     category: "Closing Narration",
   },
-//   {
-//     id: 5300,
-//     quote:
-//       "Go back to England and tell them there that Scotland's daughters and her sons are yours no more. Tell them Scotland is free.",
-//     movie: "Braveheart",
-//     movieId: 52,
-//     active: true,
-//     year: 1995,
-//     character: "William Wallace",
-//     category: "Victory",
-//   },
 ];
