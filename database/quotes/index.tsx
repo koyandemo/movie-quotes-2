@@ -44,8 +44,30 @@ import { DATA_RAIDERS_OF_THE_LOST_ARK } from "./49raidersOfTheLostArk";
 import { DATA_12_ANGRY_MEN } from "./4_12AngryMen";
 import { DATA_GLADIATOR } from "./50gladiator-2000";
 import { DATA_BRAVE_HEART } from "./51braveheart";
+import { DATA_UN_FORGIVEN } from "./52unforgiven";
+import { DATA_GRAN_TORINO } from "./53granTorino";
+import { DATA_MILLION_DOLLAR_BABY } from "./54millionDollarBaby";
+import { DATA_THE_LOIN_KING } from "./55theLionKing";
+import { DATA_TOY_STORY } from "./56toyStory";
+import { DATA_FINDING_NEMO } from "./57findingNemo";
+import { DATA_WALL_E } from "./58wallE";
+import { DATA_UP } from "./59up";
 import { DATA_2001_SPACE_ODYSSEY } from "./5_2001ASpaceOdyssey";
+import { DATA_THE_INCREDIBLES } from "./60theIncredibles";
+import { DATA_RATOUILLE } from "./61ratatouille";
+import { DATA_COCO } from "./62coco";
+import { DATA_INSIDE_OUT } from "./63insideOut";
+import { DATA_INTO_THE_SPIDER_VERS } from "./64intoTheSpiderVers";
+import { DATA_SHOW_TO_TRAIN_YOUR_DRAGON } from "./65howToTrainYourDragon";
+import { DATA_SHREK } from "./66shrek";
+import { DATA_MONSTERS } from "./67monsters";
+import { DATA_THE_IRON_GIANT } from "./68theIronGiant";
+import { DATA_BEAUTY_AND_THE_BEAST } from "./69beautyAndTheBeast";
 import { DATA_CASABLANCA } from "./6casablanca";
+import { DATA_ALAD_DIN } from "./70aladdin";
+import { DATA_SPIRITED_AWAY } from "./71spiritedAway";
+import { DATA_PRINCESS_MONONOKE } from "./72princessMononoke";
+import { DATA_MY_NEIGHBOR_TOTORO } from "./73myNeighborTotoro";
 import { DATA_THE_LORD_OF_THE_RINGS } from "./7theLordOfTheRings";
 import { DATA_PSYCHO } from "./8psycho";
 import { DATA_CITY_LIGHTS } from "./9cityLights";
@@ -101,5 +123,27 @@ export const DATA_QUOTES = [
   ...DATA_THE_EXORCIST,
   ...DATA_RAIDERS_OF_THE_LOST_ARK,
   ...DATA_GLADIATOR,
-  ...DATA_BRAVE_HEART
+  ...DATA_BRAVE_HEART,
+  ...DATA_UN_FORGIVEN,
+  ...DATA_GRAN_TORINO,
+  ...DATA_MILLION_DOLLAR_BABY,
+  ...DATA_THE_LOIN_KING,
+  ...DATA_TOY_STORY,
+  ...DATA_FINDING_NEMO,
+  ...DATA_WALL_E,
+  ...DATA_UP,
+  ...DATA_THE_INCREDIBLES,
+  ...DATA_RATOUILLE,
+  ...DATA_COCO,
+  ...DATA_INSIDE_OUT,
+  ...DATA_INTO_THE_SPIDER_VERS,
+  ...DATA_SHOW_TO_TRAIN_YOUR_DRAGON,
+  ...DATA_SHREK,
+  ...DATA_MONSTERS,
+  ...DATA_THE_IRON_GIANT,
+  ...DATA_BEAUTY_AND_THE_BEAST,
+  ...DATA_ALAD_DIN,
+  ...DATA_SPIRITED_AWAY,
+  ...DATA_PRINCESS_MONONOKE,
+  ...DATA_MY_NEIGHBOR_TOTORO,
 ];
