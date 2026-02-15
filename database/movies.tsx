@@ -55,7 +55,7 @@ export const MOVIES:MovieT[] = [
     director: "Sidney Lumet",
     production: "Orion-Nova Productions",
     banner: "https://picsum.photos/id/13/1200/400",
-    poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/12_Angry_Men_%281957_film_poster%29.jpg/960px-12_Angry_Men_%281957_film_poster%29.jpg",
+    poster: "https://res.cloudinary.com/jerrick/image/upload/v1602739143/5f87dbc7f18c4a001c78e43c.jpg",
   },
   {
     id:5,
@@ -125,7 +125,7 @@ export const MOVIES:MovieT[] = [
     director: "Alfred Hitchcock",
     production: "Shamley Productions",
     banner: "https://picsum.photos/id/18/1200/400",
-    poster: "https://placehold.co/600x900?text=Psycho",
+    poster: "https://m.media-amazon.com/images/M/MV5BYjZhMzFiZjItODA3ZC00MmRhLWIzMGYtMmVjOWUwYTA3MTRjXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:10,
@@ -139,7 +139,7 @@ export const MOVIES:MovieT[] = [
     director: "Charles Chaplin",
     production: "United Artists",
     banner: "https://picsum.photos/id/19/1200/400",
-    poster: "https://placehold.co/600x900?text=City+Lights",
+    poster: "https://m.media-amazon.com/images/M/MV5BM2U4NjgzODUtODkyOC00YTE2LTlhNTItYzFlYmM1NTEzZDA2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:11,
@@ -153,7 +153,7 @@ export const MOVIES:MovieT[] = [
     director: "Jonathan Demme",
     production: "Strong Heart Productions",
     banner: "https://picsum.photos/id/20/1200/400",
-    poster: "https://placehold.co/600x900?text=Silence+of+Lambs",
+    poster: "https://m.media-amazon.com/images/M/MV5BNDdhOGJhYzctYzYwZC00YmI2LWI0MjctYjg4ODdlMDExYjBlXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:12,
@@ -167,7 +167,7 @@ export const MOVIES:MovieT[] = [
     director: "Steven Spielberg",
     production: "Dreamworks Pictures",
     banner: "https://picsum.photos/id/21/1200/400",
-    poster: "https://placehold.co/600x900?text=Saving+Private+Ryan",
+    poster: "https://m.media-amazon.com/images/M/MV5BZGZhZGQ1ZWUtZTZjYS00MDJhLWFkYjctN2ZlYjE5NWYwZDM2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   // {
   //   id:13,
@@ -195,7 +195,7 @@ export const MOVIES:MovieT[] = [
     director: "Billy Wilder",
     production: "The Mirisch Corporation",
     banner: "https://picsum.photos/id/23/1200/400",
-    poster: "https://placehold.co/600x900?text=The+Apartment",
+    poster: "https://media-cache.cinematerial.com/p/500x/syg6qfnq/the-apartment-movie-cover.jpg?v=1524059468",
   },
   {
     id:14,
@@ -209,7 +209,7 @@ export const MOVIES:MovieT[] = [
     director: "Francis Ford Coppola",
     production: "Omni Zoetrope",
     banner: "https://picsum.photos/id/24/1200/400",
-    poster: "https://placehold.co/600x900?text=Apocalypse+Now",
+    poster: "https://m.media-amazon.com/images/M/MV5BZDhiMTljYjYtODc1Yy00MmEwLTg2OTYtYmE1YTRmNDE4MmEwXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:15,
@@ -223,7 +223,7 @@ export const MOVIES:MovieT[] = [
     director: "Billy Wilder",
     production: "Paramount Pictures",
     banner: "https://picsum.photos/id/25/1200/400",
-    poster: "https://placehold.co/600x900?text=Sunset+Blvd",
+    poster: "https://upload.wikimedia.org/wikipedia/commons/1/14/Sunset_Boulevard_%281950_poster%29.jpg",
   },
   {
     id:16,
@@ -237,7 +237,7 @@ export const MOVIES:MovieT[] = [
     director: "Milos Forman",
     production: "Fantasy Films",
     banner: "https://picsum.photos/id/26/1200/400",
-    poster: "https://placehold.co/600x900?text=Cuckoos+Nest",
+    poster: "https://m.media-amazon.com/images/M/MV5BYjBkMjgzMzYtNzRiMS00NDc3LWE4YTUtZjYxYjZhNjNhYzhhXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:17,
@@ -251,7 +251,7 @@ export const MOVIES:MovieT[] = [
     director: "Alfred Hitchcock",
     production: "Metro-Goldwyn-Mayer",
     banner: "https://picsum.photos/id/27/1200/400",
-    poster: "https://placehold.co/600x900?text=North+By+NW",
+    poster: "https://m.media-amazon.com/images/M/MV5BZWIzODI2OGItMzM0Ny00OGRmLTlkNmItMDQxMTFmMTk3YmQwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:18,
@@ -265,7 +265,7 @@ export const MOVIES:MovieT[] = [
     director: "Alfred Hitchcock",
     production: "Paramount Pictures",
     banner: "https://picsum.photos/id/28/1200/400",
-    poster: "https://placehold.co/600x900?text=Rear+Window",
+    poster: "https://m.media-amazon.com/images/M/MV5BODZhOWI1ODgtMzdiOS00YjNkLTgwOGUtYmIyZDg5ZmQwMzQ1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:19,
@@ -279,7 +279,7 @@ export const MOVIES:MovieT[] = [
     director: "Alfred Hitchcock",
     production: "Alfred J. Hitchcock Productions",
     banner: "https://picsum.photos/id/29/1200/400",
-    poster: "https://placehold.co/600x900?text=Vertigo",
+    poster: "https://m.media-amazon.com/images/M/MV5BNzEyZTUxMWItMGVhYy00Y2NlLTljYTMtYzBmMzI1YmUyMDBkXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:20,
@@ -293,7 +293,7 @@ export const MOVIES:MovieT[] = [
     director: "Martin Scorsese",
     production: "Columbia Pictures",
     banner: "https://picsum.photos/id/30/1200/400",
-    poster: "https://placehold.co/600x900?text=Taxi+Driver",
+    poster: "https://m.media-amazon.com/images/M/MV5BZDNhMGYwM2UtMTdlZS00MGQ1LWI2YzAtODY5YWI1MjYyNzRmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:21,
@@ -307,7 +307,7 @@ export const MOVIES:MovieT[] = [
     director: "Martin Scorsese",
     production: "Chartoff-Winkler Productions",
     banner: "https://picsum.photos/id/31/1200/400",
-    poster: "https://placehold.co/600x900?text=Raging+Bull",
+    poster: "https://m.media-amazon.com/images/M/MV5BMjlkYmYyZWQtNTZkOS00ZjA0LWEwNWUtNzE2ZGNiYjg0MjA2XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:22,
@@ -321,7 +321,7 @@ export const MOVIES:MovieT[] = [
     director: "Billy Wilder",
     production: "Paramount Pictures",
     banner: "https://picsum.photos/id/32/1200/400",
-    poster: "https://placehold.co/600x900?text=Double+Indemnity",
+    poster: "https://m.media-amazon.com/images/M/MV5BM2YwNjZlZDktNTlmNS00ODQwLWJmNmUtYmE1NTBhYjc1YTY5XkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:23,
@@ -335,7 +335,7 @@ export const MOVIES:MovieT[] = [
     director: "Charles Chaplin",
     production: "Charles Chaplin Productions",
     banner: "https://picsum.photos/id/33/1200/400",
-    poster: "https://placehold.co/600x900?text=Great+Dictator",
+    poster: "https://m.media-amazon.com/images/M/MV5BMjc4ZjEwNDUtMjlmZS00NzQ4LTg2N2MtMGI3ZjMyMmM3ZDM2XkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:24,
@@ -349,7 +349,7 @@ export const MOVIES:MovieT[] = [
     director: "David Lean",
     production: "Horizon Pictures",
     banner: "https://picsum.photos/id/34/1200/400",
-    poster: "https://placehold.co/600x900?text=Bridge+River+Kwai",
+    poster: "https://cdn.posteritati.com/posters/000/000/041/140/the-bridge-on-the-river-kwai-md-web.jpg",
   },
   {
     id:25,
@@ -363,7 +363,7 @@ export const MOVIES:MovieT[] = [
     director: "David Lean",
     production: "Horizon Pictures",
     banner: "https://picsum.photos/id/35/1200/400",
-    poster: "https://placehold.co/600x900?text=Lawrence+Arabia",
+    poster: "https://m.media-amazon.com/images/M/MV5BYjY0YTQ1OTAtYjEyNy00NTQ4LThlMTQtM2QwYTVhYWFhNjU5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:26,
@@ -377,7 +377,7 @@ export const MOVIES:MovieT[] = [
     director: "Gene Kelly",
     production: "Metro-Goldwyn-Mayer",
     banner: "https://picsum.photos/id/36/1200/400",
-    poster: "https://placehold.co/600x900?text=Singin+Rain",
+    poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Singin%27_in_the_Rain_%281952_poster%29.jpg/330px-Singin%27_in_the_Rain_%281952_poster%29.jpg",
   },
   {
     id:27,
@@ -391,7 +391,7 @@ export const MOVIES:MovieT[] = [
     director: "Joseph L. Mankiewicz",
     production: "20th Century Fox",
     banner: "https://picsum.photos/id/37/1200/400",
-    poster: "https://placehold.co/600x900?text=All+About+Eve",
+    poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/All_About_Eve_%281950_poster_-_retouch%29.jpg/330px-All_About_Eve_%281950_poster_-_retouch%29.jpg",
   },
   {
     id:28,
@@ -405,7 +405,7 @@ export const MOVIES:MovieT[] = [
     director: "John Ford",
     production: "20th Century Fox",
     banner: "https://picsum.photos/id/38/1200/400",
-    poster: "https://placehold.co/600x900?text=Grapes+of+Wrath",
+    poster: "https://upload.wikimedia.org/wikipedia/commons/c/c1/The_Grapes_of_Wrath_%281940_poster%29.jpg",
   },
   {
     id:29,
@@ -419,7 +419,7 @@ export const MOVIES:MovieT[] = [
     director: "Elia Kazan",
     production: "Horizon Pictures",
     banner: "https://picsum.photos/id/39/1200/400",
-    poster: "https://placehold.co/600x900?text=On+Waterfront",
+    poster: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/On_the_Waterfront_%281954_poster%29.jpg/500px-On_the_Waterfront_%281954_poster%29.jpg",
   },
   {
     id:30,
@@ -433,7 +433,7 @@ export const MOVIES:MovieT[] = [
     director: "Robert Mulligan",
     production: "Universal International Pictures",
     banner: "https://picsum.photos/id/40/1200/400",
-    poster: "https://placehold.co/600x900?text=Mockingbird",
+    poster: "https://m.media-amazon.com/images/M/MV5BZTlkYWU4MGEtZmQyYi00OWEzLTgzY2EtYzVjOTEzYzAyNTk1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:31,
@@ -447,7 +447,7 @@ export const MOVIES:MovieT[] = [
     director: "Victor Fleming",
     production: "Metro-Goldwyn-Mayer",
     banner: "https://picsum.photos/id/41/1200/400",
-    poster: "https://placehold.co/600x900?text=Wizard+of+Oz",
+    poster: "https://m.media-amazon.com/images/M/MV5BYWRmY2I0MGItYTQ0OC00NWZmLWIwMDktYjJlNDc0MzVhMmViXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:32,
@@ -461,7 +461,7 @@ export const MOVIES:MovieT[] = [
     director: "William Wyler",
     production: "Metro-Goldwyn-Mayer",
     banner: "https://picsum.photos/id/42/1200/400",
-    poster: "https://placehold.co/600x900?text=Ben-Hur",
+    poster: "https://www.originalfilmart.com/cdn/shop/products/ben_hur_1960_finnish_original_film_art_1600x.jpg?v=1572624491",
   },
   {
     id:33,
@@ -475,7 +475,7 @@ export const MOVIES:MovieT[] = [
     director: "Robert Wise",
     production: "Argyle Enterprises",
     banner: "https://picsum.photos/id/43/1200/400",
-    poster: "https://placehold.co/600x900?text=Sound+of+Music",
+    poster: "https://m.media-amazon.com/images/M/MV5BYWJhYmU4MjQtZDJhYi00ZGVjLTlkNTEtNzkzNGVjOWQ3MjcwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:34,
@@ -489,7 +489,7 @@ export const MOVIES:MovieT[] = [
     director: "John Huston",
     production: "Warner Bros.",
     banner: "https://picsum.photos/id/44/1200/400",
-    poster: "https://placehold.co/600x900?text=Sierra+Madre",
+    poster: "https://m.media-amazon.com/images/M/MV5BOWM1YjFmODEtMWNhMC00YmI1LWI0Y2EtYzg0YTBhZWI4ODE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:35,
@@ -503,7 +503,7 @@ export const MOVIES:MovieT[] = [
     director: "Stanley Kubrick",
     production: "Hawk Films",
     banner: "https://picsum.photos/id/45/1200/400",
-    poster: "https://placehold.co/600x900?text=Dr+Strangelove",
+    poster: "https://m.media-amazon.com/images/I/610fl48z4TS._AC_UF894,1000_QL80_.jpg",
   },
   {
     id:36,
@@ -517,7 +517,7 @@ export const MOVIES:MovieT[] = [
     director: "Milos Forman",
     production: "Saul Zaentz Company",
     banner: "https://picsum.photos/id/46/1200/400",
-    poster: "https://placehold.co/600x900?text=Amadeus",
+    poster: "https://m.media-amazon.com/images/M/MV5BMzc2MjM0NTMtOGY4NC00NzY1LWE2ODUtZjMzY2RhNGNkZDAyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:37,
@@ -531,7 +531,7 @@ export const MOVIES:MovieT[] = [
     director: "Michael Cimino",
     production: "EMI Films",
     banner: "https://picsum.photos/id/47/1200/400",
-    poster: "https://placehold.co/600x900?text=Deer+Hunter",
+    poster: "https://m.media-amazon.com/images/M/MV5BZGI4YmVhMzMtMWExMS00MGZiLTg2MmItM2I2MWZjODAyM2U5XkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:38,
@@ -545,7 +545,7 @@ export const MOVIES:MovieT[] = [
     director: "John G. Avildsen",
     production: "Chartoff-Winkler Productions",
     banner: "https://picsum.photos/id/48/1200/400",
-    poster: "https://placehold.co/600x900?text=Rocky",
+    poster: "https://m.media-amazon.com/images/I/61SZsZYtwcL._AC_SL1001_.jpg",
   },
   {
     id:39,
@@ -559,7 +559,7 @@ export const MOVIES:MovieT[] = [
     director: "Fritz Lang",
     production: "Nero-Film AG",
     banner: "https://picsum.photos/id/49/1200/400",
-    poster: "https://placehold.co/600x900?text=M+1931",
+    poster: "https://m.media-amazon.com/images/M/MV5BODA4ODk3OTEzMF5BMl5BanBnXkFtZTgwMTQ2ODMwMzE@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:40,
@@ -573,7 +573,7 @@ export const MOVIES:MovieT[] = [
     director: "Carol Reed",
     production: "London Film Productions",
     banner: "https://picsum.photos/id/50/1200/400",
-    poster: "https://placehold.co/600x900?text=The+Third+Man",
+    poster: "https://assets.mubicdn.net/images/notebook/post_images/19045/images-w1400.jpg?1434921963",
   },
   {
     id:41,
@@ -587,7 +587,7 @@ export const MOVIES:MovieT[] = [
     director: "Giuseppe Tornatore",
     production: "Cristaldifilm",
     banner: "https://picsum.photos/id/51/1200/400",
-    poster: "https://placehold.co/600x900?text=Cinema+Paradiso",
+    poster: "https://m.media-amazon.com/images/M/MV5BMTljNzc4YWEtYTZlMS00ODMyLWIwMTAtNWQxY2VkMDEwYTk5XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:42,
@@ -601,7 +601,7 @@ export const MOVIES:MovieT[] = [
     director: "Vittorio De Sica",
     production: "Produzioni De Sica",
     banner: "https://picsum.photos/id/52/1200/400",
-    poster: "https://placehold.co/600x900?text=Bicycle+Thieves",
+    poster: "https://m.media-amazon.com/images/M/MV5BMjIzMzAyMzg1Nl5BMl5BanBnXkFtZTgwMzMyNzk0MTE@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:43,
@@ -615,7 +615,7 @@ export const MOVIES:MovieT[] = [
     director: "Stanley Kubrick",
     production: "Harris-Kubrick Pictures",
     banner: "https://picsum.photos/id/53/1200/400",
-    poster: "https://placehold.co/600x900?text=Paths+of+Glory",
+    poster: "https://m.media-amazon.com/images/M/MV5BNmQ2NmI2ODYtMDQzNS00NzQyLTkzZjgtZmZlYTQ5MTc1OWU3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:44,
@@ -629,7 +629,7 @@ export const MOVIES:MovieT[] = [
     director: "Stanley Kubrick",
     production: "Warner Bros.",
     banner: "https://picsum.photos/id/54/1200/400",
-    poster: "https://placehold.co/600x900?text=Clockwork+Orange",
+    poster: "https://m.media-amazon.com/images/M/MV5BMTY3MjM1Mzc4N15BMl5BanBnXkFtZTgwODM0NzAxMDE@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:45,
@@ -643,7 +643,7 @@ export const MOVIES:MovieT[] = [
     director: "Ridley Scott",
     production: "20th Century Fox",
     banner: "https://picsum.photos/id/55/1200/400",
-    poster: "https://placehold.co/600x900?text=Alien",
+    poster: "https://alternativemovieposters.com/wp-content/uploads/2020/11/JohnCordero_Alien.jpg",
   },
   {
     id:46,
@@ -657,7 +657,7 @@ export const MOVIES:MovieT[] = [
     director: "James Cameron",
     production: "20th Century Fox",
     banner: "https://picsum.photos/id/56/1200/400",
-    poster: "https://placehold.co/600x900?text=Aliens",
+    poster: "https://m.media-amazon.com/images/M/MV5BZjIyNGJhYzYtN2I1My00OTVhLWEyMzItZTVjNDMzOTVkYWViXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:47,
@@ -671,7 +671,7 @@ export const MOVIES:MovieT[] = [
     director: "James Cameron",
     production: "Hemdale",
     banner: "https://picsum.photos/id/57/1200/400",
-    poster: "https://placehold.co/600x900?text=The+Terminator",
+    poster: "https://m.media-amazon.com/images/M/MV5BZmE0YzIxM2QtMGNlMi00MjRmLWE3MWMtOWQzMGVjMmU0YTFmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:48,
@@ -685,7 +685,7 @@ export const MOVIES:MovieT[] = [
     director: "James Cameron",
     production: "Carolco Pictures",
     banner: "https://picsum.photos/id/58/1200/400",
-    poster: "https://placehold.co/600x900?text=Terminator+2",
+    poster: "https://m.media-amazon.com/images/M/MV5BNGMyMGNkMDUtMjc2Ni00NWFlLTgyODEtZTY2MzBiZTg0OWZiXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:49,
@@ -699,7 +699,7 @@ export const MOVIES:MovieT[] = [
     director: "William Friedkin",
     production: "Warner Bros.",
     banner: "https://picsum.photos/id/59/1200/400",
-    poster: "https://placehold.co/600x900?text=The+Exorcist",
+    poster: "https://m.media-amazon.com/images/M/MV5BZjg3YjE4ZjAtYTdmYS00ZTBkLWE1ZjgtNzAzODUwNzRiYjlmXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:50,
@@ -713,7 +713,7 @@ export const MOVIES:MovieT[] = [
     director: "Steven Spielberg",
     production: "Lucasfilm",
     banner: "https://picsum.photos/id/60/1200/400",
-    poster: "https://placehold.co/600x900?text=Raiders+Lost+Ark",
+    poster: "https://m.media-amazon.com/images/M/MV5BOGNhMjg2ZjgtYzk4Ni00MTViLTg1MmUtYzM2MDZiYjZlMmU3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:51,
@@ -727,7 +727,7 @@ export const MOVIES:MovieT[] = [
     director: "Ridley Scott",
     production: "Dreamworks Pictures",
     banner: "https://picsum.photos/id/61/1200/400",
-    poster: "https://placehold.co/600x900?text=Gladiator",
+    poster: "https://m.media-amazon.com/images/M/MV5BYWQ4YmNjYjEtOWE1Zi00Y2U4LWI4NTAtMTU0MjkxNWQ1ZmJiXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:52,
@@ -741,7 +741,7 @@ export const MOVIES:MovieT[] = [
     director: "Mel Gibson",
     production: "Icon Entertainment",
     banner: "https://picsum.photos/id/62/1200/400",
-    poster: "https://placehold.co/600x900?text=Braveheart",
+    poster: "https://m.media-amazon.com/images/M/MV5BNGMxZDBhNGQtYTZlNi00N2UzLWI4NDEtNmUzNWM2NTdmZDA0XkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:53,
@@ -755,7 +755,7 @@ export const MOVIES:MovieT[] = [
     director: "Clint Eastwood",
     production: "Warner Bros.",
     banner: "https://picsum.photos/id/63/1200/400",
-    poster: "https://placehold.co/600x900?text=Unforgiven",
+    poster: "https://m.media-amazon.com/images/M/MV5BNmZmMzM3YWMtZjg5Yi00M2MxLTg3ZGItNGU4YjQxNDAxM2Q4XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:54,
@@ -769,7 +769,7 @@ export const MOVIES:MovieT[] = [
     director: "Clint Eastwood",
     production: "Warner Bros.",
     banner: "https://picsum.photos/id/64/1200/400",
-    poster: "https://placehold.co/600x900?text=Gran+Torino",
+    poster: "https://m.media-amazon.com/images/M/MV5BMTc5NTk2OTU1Nl5BMl5BanBnXkFtZTcwMDc3NjAwMg@@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:55,
@@ -783,7 +783,7 @@ export const MOVIES:MovieT[] = [
     director: "Clint Eastwood",
     production: "Warner Bros.",
     banner: "https://picsum.photos/id/65/1200/400",
-    poster: "https://placehold.co/600x900?text=Million+Dollar+Baby",
+    poster: "https://m.media-amazon.com/images/M/MV5BMTkxNzA1NDQxOV5BMl5BanBnXkFtZTcwNTkyMTIzMw@@._V1_.jpg",
   },
   {
     id:56,
@@ -797,7 +797,7 @@ export const MOVIES:MovieT[] = [
     director: "Roger Allers",
     production: "Walt Disney Pictures",
     banner: "https://picsum.photos/id/66/1200/400",
-    poster: "https://placehold.co/600x900?text=The+Lion+King",
+    poster: "https://m.media-amazon.com/images/M/MV5BZGRiZDZhZjItM2M3ZC00Y2IyLTk3Y2MtMWY5YjliNDFkZTJlXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:57,
@@ -811,7 +811,7 @@ export const MOVIES:MovieT[] = [
     director: "John Lasseter",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/67/1200/400",
-    poster: "https://placehold.co/600x900?text=Toy+Story",
+    poster: "https://m.media-amazon.com/images/M/MV5BZTA3OWVjOWItNjE1NS00NzZiLWE1MjgtZDZhMWI1ZTlkNzYwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:58,
@@ -825,7 +825,7 @@ export const MOVIES:MovieT[] = [
     director: "Andrew Stanton",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/68/1200/400",
-    poster: "https://placehold.co/600x900?text=Finding+Nemo",
+    poster: "https://image.tmdb.org/t/p/original/eHuGQ10FUzK1mdOY69wF5pGgEf5.jpg",
   },
   {
     id:59,
@@ -839,7 +839,7 @@ export const MOVIES:MovieT[] = [
     director: "Andrew Stanton",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/69/1200/400",
-    poster: "https://placehold.co/600x900?text=WALL-E",
+    poster: "https://m.media-amazon.com/images/M/MV5BMjExMTg5OTU0NF5BMl5BanBnXkFtZTcwMjMxMzMzMw@@._V1_.jpg",
   },
   {
     id:60,
@@ -853,7 +853,7 @@ export const MOVIES:MovieT[] = [
     director: "Pete Docter",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/70/1200/400",
-    poster: "https://placehold.co/600x900?text=Up+Movie",
+    poster: "https://image.tmdb.org/t/p/original/jX6cvQtuHTejs9HZ7IDEgKV3KDr.jpg",
   },
   {
     id:61,
@@ -867,7 +867,7 @@ export const MOVIES:MovieT[] = [
     director: "Brad Bird",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/71/1200/400",
-    poster: "https://placehold.co/600x900?text=The+Incredibles",
+    poster: "https://image.tmdb.org/t/p/original/2UnQ5f7PgHo4jIk6EUuS4xPsG1B.jpg",
   },
   {
     id:62,
@@ -881,7 +881,7 @@ export const MOVIES:MovieT[] = [
     director: "Brad Bird",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/72/1200/400",
-    poster: "https://placehold.co/600x900?text=Ratatouille",
+    poster: "https://image.tmdb.org/t/p/original/npHNjldbeTHdKKw28bJKs7lzqzj.jpg",
   },
   {
     id:63,
@@ -895,7 +895,7 @@ export const MOVIES:MovieT[] = [
     director: "Lee Unkrich",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/73/1200/400",
-    poster: "https://placehold.co/600x900?text=Coco",
+    poster: "https://image.tmdb.org/t/p/original/55UxVUJE3NKNfjrFt2FDdDmpNCd.jpg",
   },
   {
     id:64,
@@ -909,7 +909,7 @@ export const MOVIES:MovieT[] = [
     director: "Pete Docter",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/74/1200/400",
-    poster: "https://placehold.co/600x900?text=Inside+Out",
+    poster: "https://image.tmdb.org/t/p/original/lRHE0vzf3oYJrhbsHXjIkF4Tl5A.jpg",
   },
   {
     id:65,
@@ -923,7 +923,7 @@ export const MOVIES:MovieT[] = [
     director: "Bob Persichetti",
     production: "Sony Pictures Animation",
     banner: "https://picsum.photos/id/75/1200/400",
-    poster: "https://placehold.co/600x900?text=Spider-Verse",
+    poster: "https://media.themoviedb.org/t/p/w220_and_h330_face/uPibLH5heWv9pZ0URKtyhccfOyX.jpg",
   },
   {
     id:66,
@@ -937,7 +937,7 @@ export const MOVIES:MovieT[] = [
     director: "Dean DeBlois",
     production: "DreamWorks Animation",
     banner: "https://picsum.photos/id/76/1200/400",
-    poster: "https://placehold.co/600x900?text=Train+Your+Dragon",
+    poster: "https://m.media-amazon.com/images/M/MV5BMjA5NDQyMjc2NF5BMl5BanBnXkFtZTcwMjg5ODcyMw@@._V1_FMjpg_UX1000_.jpg",
   },
   {
     id:67,
@@ -951,7 +951,7 @@ export const MOVIES:MovieT[] = [
     director: "Andrew Adamson",
     production: "DreamWorks Animation",
     banner: "https://picsum.photos/id/77/1200/400",
-    poster: "https://placehold.co/600x900?text=Shrek",
+    poster: "https://image.tmdb.org/t/p/original/c9fEydIUZ3mnLI7yeUYC7dZ866M.jpg",
   },
   {
     id:68,
@@ -965,7 +965,7 @@ export const MOVIES:MovieT[] = [
     director: "Pete Docter",
     production: "Pixar Animation Studios",
     banner: "https://picsum.photos/id/78/1200/400",
-    poster: "https://placehold.co/600x900?text=Monsters+Inc",
+    poster: "https://image.tmdb.org/t/p/original/wFSpyMsp7H0ttERbxY7Trlv8xry.jpg",
   },
   {
     id:69,
@@ -979,7 +979,7 @@ export const MOVIES:MovieT[] = [
     director: "Brad Bird",
     production: "Warner Bros. Feature Animation",
     banner: "https://picsum.photos/id/79/1200/400",
-    poster: "https://placehold.co/600x900?text=The+Iron+Giant",
+    poster: "https://m.media-amazon.com/images/M/MV5BODM4ZjZjMGEtYmFiMy00MThjLWIzZjUtMDU0ODg1NTI2MzIwXkEyXkFqcGc@._V1_.jpg",
   },
   {
     id:70,
@@ -993,7 +993,7 @@ export const MOVIES:MovieT[] = [
     director: "Gary Trousdale",
     production: "Walt Disney Pictures",
     banner: "https://picsum.photos/id/80/1200/400",
-    poster: "https://placehold.co/600x900?text=Beauty+Beast",
+    poster: "https://image.tmdb.org/t/p/original/7oCAPOphDKpIaxTrnukmDrZ8XKD.jpg",
   },
   {
     id:71,
@@ -1007,7 +1007,7 @@ export const MOVIES:MovieT[] = [
     director: "Ron Clements",
     production: "Walt Disney Pictures",
     banner: "https://picsum.photos/id/81/1200/400",
-    poster: "https://placehold.co/600x900?text=Aladdin",
+    poster: "https://image.tmdb.org/t/p/original/oakAd8syy7jNQ4ZoaAGCQkTqcOV.jpg",
   },
   {
     id:72,
@@ -1021,7 +1021,7 @@ export const MOVIES:MovieT[] = [
     director: "Hayao Miyazaki",
     production: "Studio Ghibli",
     banner: "https://picsum.photos/id/82/1200/400",
-    poster: "https://placehold.co/600x900?text=Spirited+Away",
+    poster: "https://m.media-amazon.com/images/M/MV5BMTQ2MzMxMzI5MF5BMl5BanBnXkFtZTcwNDEzMTUyMQ@@._V1_.jpg",
   },
   {
     id:73,
@@ -1035,7 +1035,7 @@ export const MOVIES:MovieT[] = [
     director: "Hayao Miyazaki",
     production: "Studio Ghibli",
     banner: "https://picsum.photos/id/83/1200/400",
-    poster: "https://placehold.co/600x900?text=Mononoke",
+    poster: "https://image.tmdb.org/t/p/original/pdtzEreKvKAlqa2YEBaGwiA45V8.jpg",
   },
   {
     id:74,
@@ -1049,6 +1049,6 @@ export const MOVIES:MovieT[] = [
     director: "Hayao Miyazaki",
     production: "Studio Ghibli",
     banner: "https://picsum.photos/id/84/1200/400",
-    poster: "https://placehold.co/600x900?text=Totoro",
+    poster: "https://m.media-amazon.com/images/M/MV5BYWM3MDE3YjEtMzIzZC00ODE5LTgxNTItNmUyMTBkM2M2NmNiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
 ];
