@@ -2,9 +2,8 @@
 
 import { useState, useRef, useEffect } from "react";
 import { cn } from "@/lib/utils";
-import { Quote, Share2, Play, Pause, Volume2 } from "lucide-react";
+import { Quote, Share2, Play, Pause, Volume2, ChevronDown } from "lucide-react";
 import { BookmarkButton } from "@/components/bookmark-button";
-
 import { QuoteT } from "@/types/quote.type";
 
 const WaveformVisualizer = ({ isPlaying }: { isPlaying: boolean }) => {
@@ -43,18 +42,20 @@ function ReelCard({
   isActive: boolean;
   audioClip?: string;
 }) {
-  const hasImage = false;
-
   const [isPlaying, setIsPlaying] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
+  // 🔥 Scroll state
+  const quoteRef = useRef<HTMLDivElement | null>(null);
+  const [canScroll, setCanScroll] = useState(false);
+  const [isBottom, setIsBottom] = useState(false);
+
+  // 🎧 Audio setup
   useEffect(() => {
     if (audioClip) {
       audioRef.current = new Audio(audioClip);
-      // Optional: Loop audio for reels
       audioRef.current.loop = true;
 
-      // Cleanup on unmount
       return () => {
         if (audioRef.current) {
           audioRef.current.pause();
@@ -64,7 +65,7 @@ function ReelCard({
     }
   }, [audioClip]);
 
-  // Handle Active State (Pause when scrolling away)
+  // Pause audio when not active
   useEffect(() => {
     if (!isActive && isPlaying && audioRef.current) {
       audioRef.current.pause();
@@ -72,8 +73,32 @@ function ReelCard({
     }
   }, [isActive, isPlaying]);
 
+  // 🔥 Scroll detection (fixed)
+  useEffect(() => {
+    const el = quoteRef.current;
+    if (!el) return;
+
+    const checkScroll = () => {
+      const hasOverflow = el.scrollHeight > el.clientHeight;
+      setCanScroll(hasOverflow);
+
+      const atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
+      setIsBottom(atBottom);
+    };
+
+    // wait for layout
+    const timeout = setTimeout(checkScroll, 100);
+
+    el.addEventListener("scroll", checkScroll);
+
+    return () => {
+      clearTimeout(timeout);
+      el.removeEventListener("scroll", checkScroll);
+    };
+  }, [quote.quote, isActive]);
+
   const togglePlay = (e: React.MouseEvent) => {
-    e.stopPropagation(); // Prevent triggering card clicks
+    e.stopPropagation();
     if (!audioRef.current || !audioClip) return;
 
     if (isPlaying) {
@@ -85,49 +110,83 @@ function ReelCard({
     }
   };
 
+  // 🔥 Scroll button
+  const handleScrollClick = (e: React.MouseEvent) => {
+    e.stopPropagation();
+
+    const el = quoteRef.current;
+    if (!el) return;
+
+    if (isBottom) {
+      el.scrollTo({ top: 0, behavior: "smooth" });
+    } else {
+      el.scrollBy({
+        top: el.clientHeight * 0.8,
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
     <div className="relative w-full h-full snap-start snap-always flex-shrink-0 group">
+      {/* Background */}
       <div className="absolute inset-0">
-        {/* {hasImage ? (
-          <>
-            <img
-              src={quote.image || "/placeholder.svg"}
-              alt={quote.movie}
-              className={cn(
-                "w-full h-full object-cover transition-transform duration-1000",
-                isActive && "scale-105"
-              )}
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-background/30" />
-          </>
-        ) : ( */}
         <div className="w-full h-full bg-card">
           <div className="absolute inset-0 overflow-hidden">
             <div className="absolute -top-1/4 -right-1/4 w-1/2 h-1/2 rounded-full bg-primary/5 blur-3xl" />
             <div className="absolute -bottom-1/4 -left-1/4 w-1/2 h-1/2 rounded-full bg-secondary/10 blur-3xl" />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 rounded-full border border-border/20" />
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] rounded-full border border-border/10" />
+            <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-background/40" />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-background/40" />
         </div>
-        {/* )} */}
       </div>
 
       {audioClip && <WaveformVisualizer isPlaying={isPlaying} />}
 
+      {/* Content */}
       <div className="relative z-10 h-full flex flex-col justify-center items-center p-6 pb-24 md:p-12 md:pb-32">
-        <div className="max-w-2xl">
+        <div className="max-w-2xl w-full">
           <Quote className="w-10 h-10 md:w-14 md:h-14 text-primary mb-4 md:mb-6 opacity-80" />
-          <p
-            className={cn(
-              "font-serif text-xl text-foreground leading-tight mb-6 md:mb-8 text-balance transition-all duration-700",
-              isActive ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
+
+          {/* 🔥 Scrollable Quote */}
+          <div className={`relative ${canScroll ? "h-[45vh]" : "h-auto"} w-full overflow-hidden`}>
+            <div
+              ref={quoteRef}
+              className="h-full overflow-y-auto pr-2 scrollbar-hide"
+            >
+              <p
+                className={cn(
+                  "font-serif text-2xl lg:text-4xl  text-foreground leading-tight mb-6 md:mb-8 whitespace-pre-line transition-all duration-700",
+                  isActive
+                    ? "opacity-100 translate-y-0"
+                    : "opacity-0 translate-y-4"
+                )}
+              >
+                {'"'}
+                {quote.quote}
+                {'"'}
+              </p>
+            </div>
+
+            {/* Fade */}
+            {/* <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-background to-transparent" /> */}
+
+            {/* Scroll Button */}
+            {canScroll && (
+              <button
+                onClick={handleScrollClick}
+                className="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 p-2 rounded-full bg-background/60 backdrop-blur-md border border-white/10 hover:scale-110 transition"
+              >
+                <ChevronDown
+                  className={cn(
+                    "w-5 h-5 text-foreground transition-transform",
+                    isBottom && "rotate-180"
+                  )}
+                />
+              </button>
             )}
-          >
-            {'"'}
-            {quote.quote}
-            {'"'}
-          </p>
+          </div>
+
+          {/* Info */}
           <div
             className={cn(
               "transition-all duration-700 delay-150",
@@ -139,13 +198,16 @@ function ReelCard({
                 — {quote.character}
               </p>
             )}
+
             <p className="text-primary font-medium text-lg md:text-xl">
               {quote.movie}{" "}
               <span className="text-muted-foreground">({quote.year})</span>
             </p>
+
             <span className="inline-block mt-3 px-3 py-1 rounded-full bg-secondary text-secondary-foreground text-sm">
               {quote.category}
             </span>
+
             {audioClip && (
               <div className="flex items-center gap-2 text-muted-foreground text-sm mt-4">
                 <Volume2 className="w-4 h-4" />
@@ -154,17 +216,19 @@ function ReelCard({
             )}
           </div>
         </div>
+
+        {/* Play Button */}
         {audioClip && (
           <div
-            className="pt-3 flex items-center justify-center z-30 transition-opacity duration-300 cursor-pointer"
+            className="pt-3 flex items-center justify-center z-30 cursor-pointer"
             onClick={togglePlay}
           >
             {!isPlaying ? (
-              <div className="p-6 rounded-full bg-background/20 backdrop-blur-md border border-white/10 shadow-2xl animate-in fade-in zoom-in duration-300 hover:scale-105 transition-transform">
+              <div className="p-6 rounded-full bg-background/20 backdrop-blur-md border border-white/10 shadow-2xl hover:scale-105 transition-transform">
                 <Play className="w-12 h-12 md:w-16 md:h-16 text-white fill-white" />
               </div>
             ) : (
-              <div className="p-6 rounded-full bg-black/20 backdrop-blur-sm opacity-0 hover:opacity-100 transition-opacity hover:scale-105 transition-transform">
+              <div className="p-6 rounded-full bg-black/20 backdrop-blur-sm hover:scale-105 transition-transform">
                 <Pause className="w-12 h-12 md:w-16 md:h-16 text-white fill-white" />
               </div>
             )}
@@ -172,21 +236,21 @@ function ReelCard({
         )}
       </div>
 
+      {/* Actions */}
       <div
         className={cn(
           "absolute right-4 z-[1000] md:right-8 bottom-32 md:bottom-40 flex flex-col items-center gap-6 transition-all duration-500",
           isActive ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"
         )}
       >
-        <div className="flex flex-col items-center gap-1 group">
-          <BookmarkButton quote={quote} size="lg" />
-        </div>
-        {/* <button className="flex flex-col items-center gap-1 group">
+        <BookmarkButton quote={quote} size="lg" />
+
+        <button className="flex flex-col items-center gap-1 group">
           <div className="p-3 rounded-full bg-background/50 backdrop-blur-sm group-hover:bg-background/70 transition-colors">
             <Share2 className="w-7 h-7 text-foreground" />
           </div>
           <span className="text-foreground text-sm font-medium">Share</span>
-        </button> */}
+        </button>
       </div>
 
       <style jsx global>{`
@@ -199,6 +263,14 @@ function ReelCard({
             transform: scaleY(1);
             opacity: 1;
           }
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+        }
+        .scrollbar-hide {
+          scrollbar-width: none;
+          -ms-overflow-style: none;
         }
       `}</style>
     </div>
