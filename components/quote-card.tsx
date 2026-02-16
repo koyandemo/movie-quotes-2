@@ -62,7 +62,7 @@ export function QuoteCard({
       {/* Scrollable Quote */}
       <div className="relative flex-1 overflow-hidden">
         <div className="h-full overflow-y-auto pr-2 scrollbar-hide">
-          <p className="font-serif text-xl md:text-2xl text-foreground leading-relaxed text-balance">
+          <p className="font-serif text-xl md:text-3xl text-foreground leading-relaxed text-balance">
             {'"'}
             {quote}
             {'"'}

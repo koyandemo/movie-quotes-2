@@ -2,7 +2,6 @@ import Link from "next/link";
 import { MOVIES } from "@/database/movies";
 import { Header } from "@/components/header";
 import Quotes from "@/app/_components/Quotes";
-import { QUOTES } from "@/database/dbQuotes";
 import { getQuotesByMovie } from "@/api/movie";
 
 interface MovieDetailProps {
@@ -100,14 +99,14 @@ const MovieDetail = async ({ params }: MovieDetailProps) => {
               </div>
 
               {/* Action Buttons */}
-              <div className="mt-8 flex gap-4">
+              {/* <div className="mt-8 flex gap-4">
                 <button className="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-bold transition-colors flex items-center gap-2">
                   <span>▶</span> Watch Trailer
                 </button>
                 <button className="bg-gray-800 hover:bg-gray-700 text-white px-8 py-3 rounded-lg font-bold transition-colors">
                   + Add to List
                 </button>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>

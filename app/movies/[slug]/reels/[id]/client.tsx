@@ -2,8 +2,7 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import { useRouter } from "next/navigation";
-import { X, ChevronUp, ChevronDown} from "lucide-react";
-import { QUOTES } from "@/database/dbQuotes";
+import { ChevronUp, ChevronDown} from "lucide-react";
 import ReelCard from "@/app/reels/_components/ReelCard";
 import { QuoteT } from "@/types/quote.type";
 import BackBtn from "@/components/back-btn";
@@ -92,7 +91,7 @@ export default function ReelsPageClient({ startId,quotes }: ReelsPageClientProps
   }, [activeIndex, router, navigateToIndex]);
 
   return (
-    <div className="fixed inset-0 bg-background z-50">
+    <div className="fixed inset-0 bg-background top-0 z-50">
       <BackBtn />
 
       <div className="fixed hidden right-4 md:right-8 top-1/2 -translate-y-1/2 z-50 flex flex-col gap-2">

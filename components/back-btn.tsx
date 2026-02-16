@@ -2,7 +2,7 @@
 
 import { useRouter } from "next/navigation";
 import { useCallback } from "react";
-import { X } from "lucide-react";
+import { OctagonX} from "lucide-react";
 
 interface BackBtnProps {
   fallbackPath?: string;
@@ -27,9 +27,9 @@ export default function BackBtn({
   return (
     <button
       onClick={handleBack}
-      className={`p-2 cursor-pointer rounded-full bg-background/50 backdrop-blur-sm hover:bg-background/70 transition-colors ${className}`}
+      className={`p-2 cursor-pointer rounded-full ${className}`}
     >
-      <X className="w-6 h-6 text-foreground" />
+      <OctagonX  className="w-6 h-6 text-foreground" />
     </button>
   );
 }
