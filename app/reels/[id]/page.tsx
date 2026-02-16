@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
-import { QUOTES } from "@/database/dbQuotes";
 import ReelsPageClient from "./client";
+import { QUOTES } from "@/database/quotes";
 
 export async function generateMetadata(
   { params }: { params: Promise<{ id: string }> }

@@ -1,5 +1,5 @@
+import { QUOTES } from '@/database/quotes';
 import { MetadataRoute } from 'next';
-import { QUOTES } from '@/database/dbQuotes';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Base URLs for static pages

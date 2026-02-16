@@ -6,9 +6,9 @@ import { Hero } from "@/components/hero";
 import Movies from "./Movies";
 import Quotes from "./Quotes";
 import { MOVIES } from "@/database/movies";
-import { QUOTES } from "@/database/dbQuotes";
 import { filterBySearchAndCategory } from "@/api/movie";
 import Toolbar from "@/components/Toolbar";
+import { QUOTES } from "@/database/quotes";
 
 type ViewType = "movies" | "quotes";
 

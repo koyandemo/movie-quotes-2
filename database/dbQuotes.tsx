@@ -3452,6 +3452,6 @@ export const D_QUOTES = [
   },
 ];
 
-export const QUOTES = D_QUOTES;
+// export const QUOTES = D_QUOTES;
 
 // export const QUOTES = shuffleArray(D_QUOTES);

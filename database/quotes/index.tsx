@@ -1,3 +1,4 @@
+import { shuffleArray } from "@/lib/utils";
 import { DATA_SILENCE_OF_THE_LAMBS } from "./10theSilenceofTheLambs";
 import { DATA_SAVING_PRIVATE_RYAN } from "./11savingPrivateRyan";
 import { DATA_THE_APARTMENT } from "./12theApartment";
@@ -147,3 +148,5 @@ export const DATA_QUOTES = [
   ...DATA_PRINCESS_MONONOKE,
   ...DATA_MY_NEIGHBOR_TOTORO,
 ];
+
+export const QUOTES = shuffleArray(DATA_QUOTES);

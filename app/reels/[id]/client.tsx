@@ -1,11 +1,11 @@
 "use client";
 
 import { useState, useEffect, useRef, useCallback } from "react";
-import { useParams, useRouter } from "next/navigation";
-import { X, ChevronUp, ChevronDown } from "lucide-react";
+import { useRouter } from "next/navigation";
+import { ChevronUp, ChevronDown } from "lucide-react";
 import ReelCard from "../_components/ReelCard";
-import { QUOTES } from "@/database/dbQuotes";
 import BackBtn from "@/components/back-btn";
+import { QUOTES } from "@/database/quotes";
 
 interface ReelsPageClientProps {
   startId: number;
