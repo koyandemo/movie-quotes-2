@@ -5,6 +5,8 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
 import GoogleAnalytics from "./_components/GoogleAnalytics";
+import GoogleTagManager from "./_components/GoogleTagManager";
+import GTMNoScript from "./_components/GTMNoScript";
 
 const _inter = Inter({ subsets: ["latin"] });
 const _playfair = Playfair_Display({ subsets: ["latin"] });
@@ -75,12 +77,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`font-sans antialiased`}>
-        <GoogleAnalytics>
-          {children}
-          <Analytics />
-        </GoogleAnalytics>
+        {children}
+        <GoogleAnalytics />
+        <GoogleTagManager />
+        <GTMNoScript />
+        <Analytics />
       </body>
     </html>
   );
 }
-

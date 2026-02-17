@@ -1,12 +1,10 @@
-import React, { useEffect } from "react";
+"use client";
+
+import { useEffect } from "react";
 
 const GA_ID = "G-Q8LG6FB02";
 
-type Props = {
-  children: React.ReactNode;
-};
-
-const GoogleAnalytics = ({ children }: Props) => {
+const GoogleAnalytics = () => {
   useEffect(() => {
     if (document.getElementById("ga-script")) return;
 
@@ -29,7 +27,7 @@ const GoogleAnalytics = ({ children }: Props) => {
     gtag("config", GA_ID);
   }, []);
 
-  return <div>{children}</div>;
+  return null;
 };
 
 export default GoogleAnalytics;
