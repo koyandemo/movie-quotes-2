@@ -258,12 +258,12 @@ function ReelCard({
       >
         <BookmarkButton quote={quote} size="lg" />
 
-        <button className="flex flex-col items-center gap-1 group">
+        {/* <button className="flex flex-col items-center gap-1 group">
           <div className="p-3 rounded-full bg-background/50 backdrop-blur-sm group-hover:bg-background/70 transition-colors">
             <Share2 className="w-7 h-7 text-foreground" />
           </div>
           <span className="text-foreground text-sm font-medium">Share</span>
-        </button>
+        </button> */}
       </div>
 
       <style jsx global>{`
