@@ -82,6 +82,15 @@ export default function RootLayout({
         <GoogleTagManager />
         <GTMNoScript />
         <Analytics />
+        {/* <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-Q8LG6FB020"
+        ></script>
+        <script>
+          window.dataLayer = window.dataLayer || []; function gtag()
+          {dataLayer?.push(arguments)}
+          gtag('js', new Date()); gtag('config', 'G-Q8LG6FB020');
+        </script> */}
       </body>
     </html>
   );

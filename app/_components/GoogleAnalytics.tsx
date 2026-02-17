@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const GA_ID = "G-Q8LG6FB02";
+const GA_ID = "G-Q8LG6FB020";
 
 const GoogleAnalytics = () => {
   useEffect(() => {
