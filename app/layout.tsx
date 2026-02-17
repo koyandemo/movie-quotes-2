@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     title: `${WEB_SITE_NAME} - Iconic Movie Quotes`,
     description: 'Discover and explore the most memorable quotes from cinema history',
   },
-  metadataBase: new URL(`${WEB_SITE_NAME}`),
+  metadataBase: new URL(`${WEB_SITE_DOMAIN}`),
   icons: {
     icon: [
       {
