@@ -25,8 +25,8 @@ export function Header() {
                 height={30}
                 src={"/logo_white.png"}
               />
-              <h1 className="font-serif text-2xl md:text-3xl text-foreground">
-                Cine<span className="text-primary">Quotes</span>
+              <h1 className="font-serif text-xl text-foreground">
+                Movie<span className="text-primary">QuotesVibes</span>
               </h1>
             </Link>
 
