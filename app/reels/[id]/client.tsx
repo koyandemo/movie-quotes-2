@@ -129,7 +129,7 @@ export default function ReelsPageClient({ startId }: ReelsPageClientProps) {
       >
         {quotesRef.current.map((quote, index) => (
           <div key={quote.id} className="h-screen w-full">
-            <ReelCard quote={quote} isActive={index === activeIndex} />
+            <ReelCard quote={quote} audioClip={quote.audioClip || ""} isActive={index === activeIndex} />
           </div>
         ))}
       </div>

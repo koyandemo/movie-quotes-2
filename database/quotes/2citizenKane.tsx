@@ -10,17 +10,21 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Charles Foster Kane",
     category: "Mystery",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Frosebud.mp3?alt=media",
   },
   {
     id: 102,
     quote:
-      "I don't know how to run a newspaper, Mr. Thatcher; I just try everything I can think of.",
+      "Mr.Thatcher - Your idea of how hard to run newspaper,\nCharles - I don't know how to run a newspaper, Mr. Thatcher; I just try everything I can think of.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
-    character: "Charles Foster Kane",
+    character: "Mr.Thatcher,Charles Foster Kane",
     category: "Ambition",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-don-t-know-how-to-run-a-newspaper-i-try-everything-i-can-think-of.mp3?alt=media",
   },
   {
     id: 103,
@@ -35,13 +39,16 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
   },
   {
     id: 104,
-    quote: "If I hadn't been very rich, I might have been a really great man.",
+    quote:
+      "Charles - You know Mr.Bernstein.if I hadn't been very rich I might have been a really great man.\nMr.Bernstein - Don't you think you are.\nCharles - I think I did pretty well under the circumstances.\nMr.Bernstein What would you like to have been.\nCharles - Everything you hate.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
-    character: "Charles Foster Kane",
+    character: "Mr Bernstein,Charles Foster Kane",
     category: "Regret",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyou-know-mr-bernstein-if-i-hadn-t-been-very-rich-i-might-have-been-a-really-great-man-don-t-you-think-you-are-i-think-i-.mp3?alt=media",
   },
   {
     id: 105,
@@ -65,7 +72,7 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     category: "Power",
   },
   {
-    id:107,
+    id: 107,
     quote:
       "Old age. It's the only disease, Mr. Thompson, that you don't look forward to being cured of.",
     movie: "Citizen Kane",
@@ -74,37 +81,42 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Mr. Bernstein",
     category: "Life",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fjust-old-age-it-s-the-only-disease-that-you-don-t-look-forward-to-being-cured-of.mp3?alt=media",
   },
   {
     id: 108,
     quote:
-      "I expect to lose a million dollars next year! You know, Mr. Thatcher, at the rate of a million dollars a year, I'll have to close this place in 60 years.",
+      "You're right, I did lose a million dollars last year. I expect to lose a million dollars this year. I expect to lose a million dollars next year. You know, Mr. Thatcher, at the rate of a million dollars a year, I'll have to close this place in. 60 years.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Wealth",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyes-i-did-lose-1-million-last-year-i-expect-to-lose-1-million-this-year-i-expect-to-lose-1-million-next-year-at-the-rate.mp3?alt=media"
   },
   {
     id: 109,
-    quote: "You don't love me. You want me to love you.",
+    quote: "You don't love me. You want me to love you. Sure I'm Charles Foster Kane. Whatever you want just name it and it's yours. But you gotta love me. Don't tell me you're sorry.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Susan Alexander Kane",
     category: "Relationships",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyou-don-t-love-me-you-want-me-to-love-you-sure-i-m-charles-foster-kane-whatever-you-want-just-name-it-and-it-s-yours-but.mp3?alt=media"
   },
   {
     id: 110,
-    quote: "If the headline is big enough, it makes the news big enough.",
+    quote: "Mr.Carter, If the headline is big enough, it makes the news big enough.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Media",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fmr-carter-if-the-headline-is-big-enough-it-makes-the-news-big-enough.mp3?alt=media"
   },
   {
     id: 111,
@@ -115,6 +127,7 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Jerry Thompson",
     category: "Legacy",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-don-t-think-any-word-can-explain-a-man-s-life.mp3?alt=media",
   },
   {
     id: 112,
@@ -146,6 +159,7 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Charles Foster Kane",
     category: "Wealth",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-always-gagged-on-that-silver-spoon.mp3?alt=media"
   },
   {
     id: 115,

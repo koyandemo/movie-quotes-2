@@ -50,30 +50,39 @@ function ReelCard({
   const [canScroll, setCanScroll] = useState(false);
   const [isBottom, setIsBottom] = useState(false);
 
-  // 🎧 Audio setup
+  // 🎧 Audio setup (FIXED)
   useEffect(() => {
-    if (audioClip) {
-      audioRef.current = new Audio(audioClip);
-      audioRef.current.loop = true;
+    if (!audioClip) return;
 
-      return () => {
-        if (audioRef.current) {
-          audioRef.current.pause();
-          audioRef.current.src = "";
-        }
-      };
-    }
+    const audio = new Audio(audioClip);
+    audio.loop = false;
+
+    const handleEnded = () => {
+      // 🔥 Reset + update UI
+      audio.currentTime = 0;
+      setIsPlaying(false);
+    };
+
+    audio.addEventListener("ended", handleEnded);
+
+    audioRef.current = audio;
+
+    return () => {
+      audio.removeEventListener("ended", handleEnded);
+      audio.pause();
+      audio.src = "";
+    };
   }, [audioClip]);
 
-  // Pause audio when not active
+  // 🔥 Pause when card inactive
   useEffect(() => {
-    if (!isActive && isPlaying && audioRef.current) {
+    if (!isActive && audioRef.current) {
       audioRef.current.pause();
       setIsPlaying(false);
     }
-  }, [isActive, isPlaying]);
+  }, [isActive]);
 
-  // 🔥 Scroll detection (fixed)
+  // 🔥 Scroll detection
   useEffect(() => {
     const el = quoteRef.current;
     if (!el) return;
@@ -86,7 +95,6 @@ function ReelCard({
       setIsBottom(atBottom);
     };
 
-    // wait for layout
     const timeout = setTimeout(checkScroll, 100);
 
     el.addEventListener("scroll", checkScroll);
@@ -97,16 +105,22 @@ function ReelCard({
     };
   }, [quote.quote, isActive]);
 
-  const togglePlay = (e: React.MouseEvent) => {
+  // 🎧 Toggle play (SAFE)
+  const togglePlay = async (e: React.MouseEvent) => {
     e.stopPropagation();
+
     if (!audioRef.current || !audioClip) return;
 
-    if (isPlaying) {
-      audioRef.current.pause();
-      setIsPlaying(false);
-    } else {
-      audioRef.current.play();
-      setIsPlaying(true);
+    try {
+      if (isPlaying) {
+        audioRef.current.pause();
+        setIsPlaying(false);
+      } else {
+        await audioRef.current.play();
+        setIsPlaying(true);
+      }
+    } catch (err) {
+      console.error("Audio play failed:", err);
     }
   };
 
@@ -147,15 +161,19 @@ function ReelCard({
         <div className="max-w-2xl w-full">
           <Quote className="w-10 h-10 md:w-14 md:h-14 text-primary mb-4 md:mb-6 opacity-80" />
 
-          {/* 🔥 Scrollable Quote */}
-          <div className={`relative ${canScroll ? "h-[45vh]" : "h-auto"} w-full overflow-hidden`}>
+          {/* Scrollable Quote */}
+          <div
+            className={`relative ${
+              canScroll ? "h-[45vh]" : "h-auto"
+            } w-full overflow-hidden`}
+          >
             <div
               ref={quoteRef}
               className="h-full overflow-y-auto pr-2 scrollbar-hide"
             >
               <p
                 className={cn(
-                  "font-serif text-2xl lg:text-4xl  text-foreground leading-tight mb-6 md:mb-8 whitespace-pre-line transition-all duration-700",
+                  "font-serif text-2xl lg:text-4xl text-foreground leading-tight mb-6 md:mb-8 whitespace-pre-line transition-all duration-700",
                   isActive
                     ? "opacity-100 translate-y-0"
                     : "opacity-0 translate-y-4"
@@ -167,10 +185,6 @@ function ReelCard({
               </p>
             </div>
 
-            {/* Fade */}
-            {/* <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-background to-transparent" /> */}
-
-            {/* Scroll Button */}
             {canScroll && (
               <button
                 onClick={handleScrollClick}
@@ -186,7 +200,6 @@ function ReelCard({
             )}
           </div>
 
-          {/* Info */}
           <div
             className={cn(
               "transition-all duration-700 delay-150",

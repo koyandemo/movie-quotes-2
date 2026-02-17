@@ -120,6 +120,7 @@ export default function ReelsPageClient({ startId,quotes }: ReelsPageClientProps
           <div key={quote.id} className="h-screen w-full">
             <ReelCard
               quote={quote}
+              audioClip={quote.audioClip || ""} 
               isActive={index === activeIndex}
             />
           </div>
