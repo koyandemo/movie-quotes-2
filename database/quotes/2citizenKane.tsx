@@ -40,7 +40,7 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
   {
     id: 104,
     quote:
-      "Charles - You know Mr.Bernstein.if I hadn't been very rich I might have been a really great man.\nMr.Bernstein - Don't you think you are.\nCharles - I think I did pretty well under the circumstances.\nMr.Bernstein What would you like to have been.\nCharles - Everything you hate.",
+      "Charles - You know Mr.Bernstein.if I hadn't been very rich I might have been a really great man.\nMr.Bernstein - Don't you think you are.\nCharles - I think I did pretty well under the circumstances.\nMr.Bernstein - What would you like to have been.\nCharles - Everything you hate.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
@@ -53,23 +53,27 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
   {
     id: 105,
     quote:
-      "I can remember everything. That's my curse, young man. It's the greatest curse that's ever been inflicted on the human race: memory.",
+      "I can remember absolutely everything young man. That's my curse. That's one of the greatest curses that's ever been inflicted on the human race: memory.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Jedediah Leland",
     category: "Memory",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fthats-curse.mp3?alt=media",
   },
   {
     id: 106,
-    quote: "You provide the prose poems; I'll provide the war.",
+    quote: "Dear Wheeler, you providethe prose poems, I'll provide the war.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Power",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fdear-wheeler-provide-the-prose-poems-ill-provide-the-war.wav?alt=media",
   },
   {
     id: 107,
@@ -87,36 +91,41 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
   {
     id: 108,
     quote:
-      "You're right, I did lose a million dollars last year. I expect to lose a million dollars this year. I expect to lose a million dollars next year. You know, Mr. Thatcher, at the rate of a million dollars a year, I'll have to close this place in. 60 years.",
+      "You're right Mr.Thatcher, I did lose a million dollars last year. I expect to lose a million dollars this year. I expect to lose a million dollars next year. You know, Mr. Thatcher, at the rate of a million dollars a year, I'll have to close this place in. 60 years.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Wealth",
-    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyes-i-did-lose-1-million-last-year-i-expect-to-lose-1-million-this-year-i-expect-to-lose-1-million-next-year-at-the-rate.mp3?alt=media"
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyes-i-did-lose-1-million-last-year-i-expect-to-lose-1-million-this-year-i-expect-to-lose-1-million-next-year-at-the-rate.mp3?alt=media",
   },
   {
     id: 109,
-    quote: "You don't love me. You want me to love you. Sure I'm Charles Foster Kane. Whatever you want just name it and it's yours. But you gotta love me. Don't tell me you're sorry.",
+    quote:
+      "You don't love me. You want me to love you. Sure I'm Charles Foster Kane. Whatever you want just name it and it's yours. But you gotta love me. Don't tell me you're sorry.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Susan Alexander Kane",
     category: "Relationships",
-    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyou-don-t-love-me-you-want-me-to-love-you-sure-i-m-charles-foster-kane-whatever-you-want-just-name-it-and-it-s-yours-but.mp3?alt=media"
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyou-don-t-love-me-you-want-me-to-love-you-sure-i-m-charles-foster-kane-whatever-you-want-just-name-it-and-it-s-yours-but.mp3?alt=media",
   },
   {
     id: 110,
-    quote: "Mr.Carter, If the headline is big enough, it makes the news big enough.",
+    quote:
+      "Mr.Carter, If the headline is big enough, it makes the news big enough.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Media",
-    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fmr-carter-if-the-headline-is-big-enough-it-makes-the-news-big-enough.mp3?alt=media"
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fmr-carter-if-the-headline-is-big-enough-it-makes-the-news-big-enough.mp3?alt=media",
   },
   {
     id: 111,
@@ -127,7 +136,8 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Jerry Thompson",
     category: "Legacy",
-    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-don-t-think-any-word-can-explain-a-man-s-life.mp3?alt=media",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-don-t-think-any-word-can-explain-a-man-s-life.mp3?alt=media",
   },
   {
     id: 112,
@@ -159,7 +169,8 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Charles Foster Kane",
     category: "Wealth",
-    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-always-gagged-on-that-silver-spoon.mp3?alt=media"
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-always-gagged-on-that-silver-spoon.mp3?alt=media",
   },
   {
     id: 115,
@@ -171,6 +182,8 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Jedediah Leland",
     category: "Politics",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fyou-talk-about-the-people-as-though-you-owned-them.mp3?alt=media",
   },
   {
     id: 116,
@@ -206,24 +219,29 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
   },
   {
     id: 119,
-    quote: "Don't worry about me, Gettys. I'm Charles Foster Kane!",
+    quote:
+      "Don't worry about me, Gettys! Don't worry about me! I'm Charles Foster Kane! I'm no cheap, crooked politican trying to save himself from the consequences of his crime! Gettys! I gonna send you to Sing Sing.Sing Sing Gettys! Sing Sing",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Ego",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fdont-worry-about-me-s6.wav?alt=media",
   },
   {
     id: 120,
     quote:
-      "I'm lonesome. Forty-nine thousand acres of nothing but scenery and statues.",
+      "Forty-nine thousand acres of nothing but scenery and statues. I'm lonesome.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Susan Alexander Kane",
     category: "Isolation",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fim-lonesome.wav?alt=media",
   },
   {
     id: 121,
@@ -235,6 +253,8 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Mr. Bernstein",
     category: "Memory",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fa-fellow-will-remember-a-lot-of-things-you-wouldn-t-think-he-d-remember.mp3?alt=media",
   },
   {
     id: 122,
