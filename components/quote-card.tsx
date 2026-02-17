@@ -87,7 +87,7 @@ export function QuoteCard({
           </p>
         </div>
 
-        <div
+        {/* <div
           className="flex items-center gap-3"
           onClick={(e) => e.stopPropagation()} 
         >
@@ -95,7 +95,7 @@ export function QuoteCard({
           <button className="text-muted-foreground hover:text-primary transition-colors">
             <Share2 className="w-5 h-5" />
           </button>
-        </div>
+        </div> */}
       </div>
     </div>
   );
