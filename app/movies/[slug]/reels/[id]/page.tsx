@@ -2,6 +2,7 @@ import { DATA_QUOTES } from "@/database/quotes";
 import { MOVIES } from "@/database/movies";
 import { notFound } from "next/navigation";
 import ReelsPageClient from "./client";
+import { WEB_SITE_NAME } from "@/lib/utils";
 
 export async function generateMetadata({
   params,
@@ -18,13 +19,13 @@ export async function generateMetadata({
 
   if (!quote) {
     return {
-      title: "Movie Quote Not Found - CineQuotes",
+      title: `Movie Quote Not Found - ${WEB_SITE_NAME}`,
       description: "The requested movie quote could not be found.",
     };
   }
 
   return {
-    title: `${quote.quote} - ${quote.movie} (${quote.year}) | CineQuotes`,
+    title: `${quote.quote} - ${quote.movie} (${quote.year}) | ${WEB_SITE_NAME}`,
     description: `Iconic quote from ${quote.movie}: "${quote.quote}"`,
   };
 }

@@ -1,6 +1,7 @@
 import { notFound } from "next/navigation";
 import ReelsPageClient from "./client";
 import { QUOTES } from "@/database/quotes";
+import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
 
 export async function generateMetadata(
   { params }: { params: Promise<{ id: string }> }
@@ -12,19 +13,19 @@ export async function generateMetadata(
 
   if (!quote) {
     return {
-      title: "Movie Quote Not Found - CineQuotes",
+      title: `Movie Quote Not Found - ${WEB_SITE_NAME}`,
       description: "The requested movie quote could not be found.",
     };
   }
 
   return {
-    title: `${quote.quote} - ${quote.movie} (${quote.year}) | CineQuotes`,
-    description: `View this iconic quote from ${quote.movie} (${quote.year}): "${quote.quote}". Discover more memorable movie quotes at CineQuotes.`,
+    title: `${quote.quote} - ${quote.movie} (${quote.year}) | ${WEB_SITE_NAME}`,
+    description: `View this iconic quote from ${quote.movie} (${quote.year}): "${quote.quote}". Discover more memorable movie quotes at ${WEB_SITE_NAME}.`,
     openGraph: {
       title: `${quote.quote} - ${quote.movie} (${quote.year})`,
       description: `Iconic quote from ${quote.movie}: "${quote.quote}"`,
       type: "video.other",
-      url: `https://www.cinequotes.com/reels/${quote.id}`,
+      url: `${WEB_SITE_DOMAIN}/reels/${quote.id}`,
     },
     twitter: {
       card: "summary",

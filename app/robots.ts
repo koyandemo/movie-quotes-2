@@ -1,3 +1,4 @@
+import { WEB_SITE_DOMAIN } from '@/lib/utils'
 import { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
@@ -7,6 +8,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://www.cinequotes.com/sitemap.xml',
+    sitemap: `${WEB_SITE_DOMAIN}/sitemap.xml`,
   }
 }

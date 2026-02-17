@@ -2,28 +2,14 @@
 
 import Link from "next/link";
 import { Header } from "@/components/header";
-import { useState } from "react";
+import { WEB_SITE_NAME } from "@/lib/utils";
 
 export default function TermsClient() {
-  const [searchQuery, setSearchQuery] = useState("");
-  const [activeCategory, setActiveCategory] = useState("All");
 
-  const handleSearch = (query: string) => {
-    setSearchQuery(query);
-    // Search functionality would be implemented here
-  };
-
-  const handleCategoryChange = (category: string) => {
-    setActiveCategory(category);
-    // Category filtering would be implemented here
-  };
 
   return (
     <div className="min-h-screen bg-background">
       <Header 
-        onSearch={handleSearch}
-        onCategoryChange={handleCategoryChange}
-        activeCategory={activeCategory}
       />
       <main className="container max-w-4xl mx-auto px-4 py-8">
         <div className="mb-12">
@@ -35,11 +21,11 @@ export default function TermsClient() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold mb-4 text-foreground">Copyright Notice & Fair Use Disclaimer</h2>
               <p className="mb-4 text-muted-foreground">
-                All movie quotes featured on CineQuotes are the intellectual property of their respective copyright holders. 
+                All movie quotes featured on {WEB_SITE_NAME} are the intellectual property of their respective copyright holders. 
                 These quotes are used for educational and appreciation purposes under fair use doctrine.
               </p>
               <p className="mb-4 text-muted-foreground">
-                CineQuotes does not claim ownership of any movie quotes, characters, or related intellectual property. 
+                {WEB_SITE_NAME} does not claim ownership of any movie quotes, characters, or related intellectual property. 
                 All content remains the exclusive property of the original copyright holders, including but not limited to 
                 film studios, production companies, screenwriters, and other rights holders.
               </p>
@@ -64,7 +50,7 @@ export default function TermsClient() {
                 <li>All content is provided for informational and educational purposes only</li>
                 <li>The use of movie quotes is intended to promote appreciation for cinema and screenwriting</li>
                 <li>We encourage users to support original content creators by watching the full movies</li>
-                <li>CineQuotes does not monetize content in a way that competes with copyright holders</li>
+                <li>{WEB_SITE_NAME} does not monetize content in a way that competes with copyright holders</li>
                 <li>Any commercial use of the content on this site is strictly prohibited</li>
                 <li>Users may not reproduce, distribute, or commercially exploit the content without permission</li>
               </ul>
@@ -99,7 +85,7 @@ export default function TermsClient() {
             <section className="mb-8">
               <h2 className="text-2xl font-semibold mb-4 text-foreground">DMCA Compliance</h2>
               <p className="mb-4 text-muted-foreground">
-                CineQuotes respects the intellectual property rights of others and complies with the 
+                {WEB_SITE_NAME} respects the intellectual property rights of others and complies with the 
                 Digital Millennium Copyright Act (DMCA). If you believe your copyrighted work has been 
                 improperly reproduced on our site, please contact us immediately with specific details.
               </p>
@@ -134,7 +120,7 @@ export default function TermsClient() {
       <footer className="border-t border-border py-8">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-muted-foreground text-sm">
-            CineQuotes — Celebrating the art of cinema through words
+            {WEB_SITE_NAME} — Celebrating the art of cinema through words
           </p>
         </div>
       </footer>

@@ -1,20 +1,21 @@
+import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
 import PrivacyClient from "./client";
 
 
 export async function generateMetadata() {
   return {
-    title: 'Privacy Policy - CineQuotes',
-    description: 'Read our privacy policy for CineQuotes. Learn how we handle your data and respect your privacy when browsing movie quotes.',
+    title: `Privacy Policy - ${WEB_SITE_NAME}`,
+    description: `Read our privacy policy for ${WEB_SITE_NAME}. Learn how we handle your data and respect your privacy when browsing movie quotes.`,
     openGraph: {
-      title: 'Privacy Policy - CineQuotes',
-      description: 'Privacy policy for CineQuotes',
+      title: `Privacy Policy - ${WEB_SITE_NAME}`,
+      description: `Privacy policy for ${WEB_SITE_NAME}`,
       type: 'website',
-      url: 'https://www.cinequotes.com/privacy',
+      url: `${WEB_SITE_DOMAIN}/privacy`,
     },
     twitter: {
       card: 'summary',
-      title: 'Privacy Policy - CineQuotes',
-      description: 'Privacy policy for CineQuotes',
+      title: `Privacy Policy - ${WEB_SITE_NAME}`,
+      description: `Privacy policy for ${WEB_SITE_NAME}`,
     },
   };
 }

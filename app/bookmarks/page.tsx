@@ -1,20 +1,20 @@
-import Link from "next/link";
-import { Heart, Film } from "lucide-react";
+import { Heart} from "lucide-react";
 import BookmarksPageClient from "./client";
+import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
 
 export async function generateMetadata() {
   return {
-    title: 'My Bookmarks - CineQuotes',
+    title: `My Bookmarks - ${WEB_SITE_NAME}`,
     description: 'View and manage your saved favorite movie quotes. Access your personal collection of iconic cinema moments.',
     openGraph: {
-      title: 'My Bookmarks - CineQuotes',
+      title: `My Bookmarks - ${WEB_SITE_NAME}`,
       description: 'View and manage your saved favorite movie quotes',
       type: 'website',
-      url: 'https://www.cinequotes.com/bookmarks',
+      url: `${WEB_SITE_DOMAIN}/bookmarks`,
     },
     twitter: {
       card: 'summary',
-      title: 'My Bookmarks - CineQuotes',
+      title: `My Bookmarks - ${WEB_SITE_NAME}`,
       description: 'View and manage your saved favorite movie quotes',
     },
   };
@@ -44,7 +44,7 @@ export default function BookmarksPage() {
       <footer className="border-t border-border py-8">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-muted-foreground text-sm">
-            CineQuotes — Celebrating the art of cinema through words
+            {WEB_SITE_NAME} — Celebrating the art of cinema through words
           </p>
           <div className="flex flex-wrap justify-center gap-4 mt-2">
             <a href="/terms" className="text-xs text-muted-foreground hover:text-primary transition-colors">

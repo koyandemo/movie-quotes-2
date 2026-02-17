@@ -3,40 +3,40 @@ import type { Metadata } from 'next'
 import { Inter, Playfair_Display } from 'next/font/google'
 import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
+import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils"
 
 const _inter = Inter({ subsets: ["latin"] });
 const _playfair = Playfair_Display({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: {
-    template: '%s | CineQuotes - Iconic Movie Quotes',
-    default: 'CineQuotes - Iconic Movie Quotes | Cinema History Collection',
+    template: `%s | ${WEB_SITE_NAME} - Iconic Movie Quotes`,
+    default: `${WEB_SITE_NAME} - Iconic Movie Quotes | Cinema History Collection`,
   },
   description: 'Discover and explore the most memorable quotes from cinema history. Browse thousands of iconic movie quotes from classic films to modern blockbusters.',
   keywords: ['movie quotes', 'film quotes', 'cinema quotes', 'iconic quotes', 'classic movies', 'movie dialogues', 'movie lines', 'film history'],
-  authors: [{ name: 'CineQuotes Team' }],
-  creator: 'CineQuotes',
-  publisher: 'CineQuotes',
+  authors: [{ name: `${WEB_SITE_NAME} Team` }],
+  creator: `${WEB_SITE_NAME}`,
+  publisher: `${WEB_SITE_NAME}`,
   formatDetection: {
     email: false,
     address: false,
     telephone: false,
   },
   openGraph: {
-    title: 'CineQuotes - Iconic Movie Quotes',
-    description: 'Discover and explore the most memorable quotes from cinema history',
-    url: 'https://www.cinequotes.com',
-    siteName: 'CineQuotes',
+    title: `${WEB_SITE_NAME} - Iconic Movie Quotes`,
+    description: `Discover and explore the most memorable quotes from cinema history`,
+    url: `${WEB_SITE_DOMAIN}`,
+    siteName: `${WEB_SITE_NAME}`,
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'CineQuotes - Iconic Movie Quotes',
+    title: `${WEB_SITE_NAME} - Iconic Movie Quotes`,
     description: 'Discover and explore the most memorable quotes from cinema history',
   },
-  metadataBase: new URL('https://www.cinequotes.com'),
-  generator: 'v0.app',
+  metadataBase: new URL(`${WEB_SITE_NAME}`),
   icons: {
     icon: [
       {
@@ -47,15 +47,11 @@ export const metadata: Metadata = {
         url: '/logo.png',
         media: '(prefers-color-scheme: dark)',
       },
-      // {
-      //   url: '/icon.svg',
-      //   type: 'image/svg+xml',
-      // },
     ],
     apple: '/logo.png',
   },
   alternates: {
-    canonical: 'https://www.cinequotes.com',
+    canonical: `${WEB_SITE_NAME}`,
   },
 }
 

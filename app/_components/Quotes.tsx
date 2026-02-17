@@ -5,6 +5,7 @@ import { QuoteCard } from "@/components/quote-card"
 import { QuotesGridSkeleton } from "@/components/quote-skeleton"
 import { Loader2 } from "lucide-react"
 import { QuoteT } from "@/types/quote.type"
+import { WEB_SITE_NAME } from "@/lib/utils"
 
 const QUOTES_PER_PAGE = 9
 
@@ -123,7 +124,7 @@ export default function Quotes({movieSlug, filteredQuotes}: {movieSlug:string, f
       <footer className="border-t border-border py-8">
         <div className="max-w-7xl mx-auto px-4 text-center">
           <p className="text-muted-foreground text-sm">
-            CineQuotes — Celebrating the art of cinema through words
+            {WEB_SITE_NAME} — Celebrating the art of cinema through words
           </p>
           <div className="flex flex-wrap justify-center gap-4 mt-2">
             <a href="/terms" className="text-xs text-muted-foreground hover:text-primary transition-colors">

@@ -6,6 +6,9 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
+export const WEB_SITE_NAME="MovieQuotes"
+export const WEB_SITE_DOMAIN="https://www.moviequotesdaily.com"
+
 export const CATEGORIES = ["All", "Classic", "Action", "Drama", "Sci-Fi", "Romance"] as const;
 
 export function shuffleArray(array:QuoteT[]) {

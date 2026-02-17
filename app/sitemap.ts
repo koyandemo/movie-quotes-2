@@ -1,45 +1,43 @@
-import { QUOTES } from '@/database/quotes';
-import { MetadataRoute } from 'next';
+import { QUOTES } from "@/database/quotes";
+import { WEB_SITE_DOMAIN } from "@/lib/utils";
+import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   // Base URLs for static pages
   const staticPages = [
     {
-      url: 'https://www.cinequotes.com/',
+      url: `${WEB_SITE_DOMAIN}/`,
       lastModified: new Date(),
-      changeFrequency: 'daily' as const,
+      changeFrequency: "daily" as const,
       priority: 1,
     },
     {
-      url: 'https://www.cinequotes.com/bookmarks',
+      url: `${WEB_SITE_DOMAIN}/bookmarks`,
       lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
+      changeFrequency: "monthly" as const,
       priority: 0.8,
     },
     {
-      url: 'https://www.cinequotes.com/terms',
+      url: `${WEB_SITE_DOMAIN}/terms`,
       lastModified: new Date(),
-      changeFrequency: 'yearly' as const,
+      changeFrequency: "yearly" as const,
       priority: 0.5,
     },
     {
-      url: 'https://www.cinequotes.com/privacy',
+      url: `${WEB_SITE_DOMAIN}/privacy`,
       lastModified: new Date(),
-      changeFrequency: 'yearly' as const,
+      changeFrequency: "yearly" as const,
       priority: 0.5,
     },
   ];
 
   // Dynamic reel pages for each quote
-  const reelPages = QUOTES.map(quote => ({
-    url: `https://www.cinequotes.com/reels/${quote.id}`,
+  const reelPages = QUOTES.map((quote) => ({
+    url: `${WEB_SITE_DOMAIN}/reels/${quote.id}`,
     lastModified: new Date(),
-    changeFrequency: 'weekly' as const,
+    changeFrequency: "weekly" as const,
     priority: 0.7,
   }));
 
-  return [
-    ...staticPages,
-    ...reelPages
-  ];
+  return [...staticPages, ...reelPages];
 }
