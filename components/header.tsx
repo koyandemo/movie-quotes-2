@@ -26,7 +26,7 @@ export function Header() {
                 src={"/logo_white.png"}
               />
               <h1 className="font-serif text-xl text-foreground">
-                Movie<span className="text-primary">QuotesVibes</span>
+                Movie<span className="text-primary">QuotesVibe</span>
               </h1>
             </Link>
 
