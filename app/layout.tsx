@@ -1,9 +1,10 @@
-import React from "react"
-import type { Metadata } from 'next'
-import { Inter, Playfair_Display } from 'next/font/google'
-import { Analytics } from '@vercel/analytics/next'
-import './globals.css'
-import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils"
+import React from "react";
+import type { Metadata } from "next";
+import { Inter, Playfair_Display } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
+import "./globals.css";
+import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
+import GoogleAnalytics from "./_components/GoogleAnalytics";
 
 const _inter = Inter({ subsets: ["latin"] });
 const _playfair = Playfair_Display({ subsets: ["latin"] });
@@ -13,8 +14,18 @@ export const metadata: Metadata = {
     template: `%s | ${WEB_SITE_NAME} - Iconic Movie Quotes`,
     default: `${WEB_SITE_NAME} - Iconic Movie Quotes | Cinema History Collection`,
   },
-  description: 'Discover and explore the most memorable quotes from cinema history. Browse thousands of iconic movie quotes from classic films to modern blockbusters.',
-  keywords: ['movie quotes', 'film quotes', 'cinema quotes', 'iconic quotes', 'classic movies', 'movie dialogues', 'movie lines', 'film history'],
+  description:
+    "Discover and explore the most memorable quotes from cinema history. Browse thousands of iconic movie quotes from classic films to modern blockbusters.",
+  keywords: [
+    "movie quotes",
+    "film quotes",
+    "cinema quotes",
+    "iconic quotes",
+    "classic movies",
+    "movie dialogues",
+    "movie lines",
+    "film history",
+  ],
   authors: [{ name: `${WEB_SITE_NAME} Team` }],
   creator: `${WEB_SITE_NAME}`,
   publisher: `${WEB_SITE_NAME}`,
@@ -28,44 +39,47 @@ export const metadata: Metadata = {
     description: `Discover and explore the most memorable quotes from cinema history`,
     url: `${WEB_SITE_DOMAIN}`,
     siteName: `${WEB_SITE_NAME}`,
-    locale: 'en_US',
-    type: 'website',
+    locale: "en_US",
+    type: "website",
   },
   twitter: {
-    card: 'summary_large_image',
+    card: "summary_large_image",
     title: `${WEB_SITE_NAME} - Iconic Movie Quotes`,
-    description: 'Discover and explore the most memorable quotes from cinema history',
+    description:
+      "Discover and explore the most memorable quotes from cinema history",
   },
   metadataBase: new URL(`${WEB_SITE_DOMAIN}`),
   icons: {
     icon: [
       {
-        url: '/logo_white.png',
-        media: '(prefers-color-scheme: light)',
+        url: "/logo_white.png",
+        media: "(prefers-color-scheme: light)",
       },
       {
-        url: '/logo.png',
-        media: '(prefers-color-scheme: dark)',
+        url: "/logo.png",
+        media: "(prefers-color-scheme: dark)",
       },
     ],
-    apple: '/logo.png',
+    apple: "/logo.png",
   },
   alternates: {
     canonical: `${WEB_SITE_NAME}`,
   },
-}
+};
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode
+  children: React.ReactNode;
 }>) {
   return (
     <html lang="en">
       <body className={`font-sans antialiased`}>
-        {children}
-        <Analytics />
+        <GoogleAnalytics>
+          {children}
+          <Analytics />
+        </GoogleAnalytics>
       </body>
     </html>
-  )
+  );
 }
