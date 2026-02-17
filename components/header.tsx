@@ -39,7 +39,7 @@ export function Header() {
                 <Heart className="w-4 h-4" />
                 <span>Bookmarks</span>
               </Link>
-              <div className="flex gap-4">
+              {/* <div className="flex gap-4">
                 <Link
                   href="/terms"
                   className="text-sm text-muted-foreground hover:text-primary"
@@ -52,7 +52,7 @@ export function Header() {
                 >
                   Privacy
                 </Link>
-              </div>
+              </div> */}
             </div>
 
             {/* Mobile Hamburger Button (Hidden on desktop) */}
