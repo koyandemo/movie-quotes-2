@@ -37,7 +37,7 @@ export function Header() {
                 className="flex items-center gap-1 text-sm text-muted-foreground hover:text-primary"
               >
                 <Heart className="w-4 h-4" />
-                <span>Bookmarks</span>
+                {/* <span>Bookmarks</span> */}
               </Link>
               {/* <div className="flex gap-4">
                 <Link
