@@ -195,7 +195,7 @@ function ReelCard({
             >
               <p
                 className={cn(
-                  "font-serif text-2xl lg:text-4xl text-foreground leading-tight mb-6 whitespace-pre-line transition-all duration-700",
+                  "font-serif text-2xl lg:text-4xl text-foreground leading-tight mb-6 whitespace-pre-line transition-all duration-700"
                   // isActive
                   //   ? "opacity-100 translate-y-0"
                   //   : "opacity-0 translate-y-4"
@@ -227,8 +227,19 @@ function ReelCard({
           </p>
 
           {audioClip && (
-            <div className="mt-4 cursor-pointer" onClick={togglePlay}>
-              {isPlaying ? <Pause /> : <Play />}
+            <div
+              className="pt-3 flex items-center justify-center z-30 cursor-pointer"
+              onClick={togglePlay}
+            >
+              {!isPlaying ? (
+                <div className="p-6 rounded-full bg-background/20 backdrop-blur-md border border-white/10 shadow-2xl hover:scale-105 transition-transform">
+                  <Play className="w-12 h-12 md:w-16 md:h-16 text-white fill-white" />
+                </div>
+              ) : (
+                <div className="p-6 rounded-full bg-black/20 backdrop-blur-sm hover:scale-105 transition-transform">
+                  <Pause className="w-12 h-12 md:w-16 md:h-16 text-white fill-white" />
+                </div>
+              )}
             </div>
           )}
         </div>
@@ -241,14 +252,31 @@ function ReelCard({
       >
         <BookmarkButton quote={quote} size="lg" />
       </div>
+      <style jsx global>{`
+        @keyframes pulse-wave {
+          0% {
+            transform: scaleY(0.3);
+            opacity: 0.5;
+          }
+          100% {
+            transform: scaleY(1);
+            opacity: 1;
+          }
+        }
+
+        .scrollbar-hide::-webkit-scrollbar {
+          display: none;
+        }
+        .scrollbar-hide {
+          scrollbar-width: none;
+          -ms-overflow-style: none;
+        }
+      `}</style>
     </div>
   );
 }
 
 export default ReelCard;
-
-
-
 
 /**
  * @old_version
