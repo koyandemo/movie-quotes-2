@@ -51,7 +51,6 @@ function ReelCard({
   const [canScroll, setCanScroll] = useState(false);
   const [isBottom, setIsBottom] = useState(false);
 
-  // 🎧 Audio setup
   useEffect(() => {
     if (!audioClip) return;
 
@@ -72,7 +71,6 @@ function ReelCard({
     };
   }, [audioClip]);
 
-  // Pause when inactive
   useEffect(() => {
     if (!isActive && audioRef.current) {
       audioRef.current.pause();
@@ -80,7 +78,6 @@ function ReelCard({
     }
   }, [isActive]);
 
-  // 🔥 Scroll detection
   useEffect(() => {
     const el = quoteRef.current;
     if (!el) return;
@@ -103,7 +100,6 @@ function ReelCard({
     };
   }, [quote.quote, isActive]);
 
-  // 🔥 Prevent parent scroll on mobile
   useEffect(() => {
     const el = quoteRef.current;
     if (!el) return;
@@ -186,8 +182,7 @@ function ReelCard({
       <div className="relative z-10 h-full flex flex-col justify-center items-center p-6 pb-24">
         <div className="max-w-2xl w-full">
           <Quote className="w-10 h-10 text-primary mb-4 opacity-80" />
-
-          {/* Scrollable */}
+          
           <div
             className={cn(
               "relative w-full overflow-hidden",
@@ -251,6 +246,8 @@ function ReelCard({
 }
 
 export default ReelCard;
+
+
 
 
 /**

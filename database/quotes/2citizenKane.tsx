@@ -265,26 +265,31 @@ export const DATA_CITIZEN_KANE: QuoteT[] = [
     year: 1941,
     character: "Charles Foster Kane",
     category: "Work",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fi-run-a-couple-of-newspapers-what-do-you-do.mp3?alt=media",
   },
   {
     id: 123,
-    quote: "What I want them to think.",
+    quote: "A Burmese temple and three Spanish ceilings down the hall.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Influence",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fa-burmese-temple-and-three-spanish-ceilings-down-the-hall.mp3?alt=media",
   },
   {
     id: 124,
-    quote: "We have no secrets from our readers.",
+    quote: "We have no secrets from our readers. Mr.bernstein Mr.Thatcher is one of our devoted readers.",
     movie: "Citizen Kane",
     movieId: 2,
     active: true,
     year: 1941,
     character: "Charles Foster Kane",
     category: "Truth",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fcitizen-kane%2Fwe-have-no-secrets-from-our-readers-thatcher-is-one-of-our-devoted-readers.mp3?alt=media"
   },
   {
     id: 125,
