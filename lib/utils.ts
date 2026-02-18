@@ -11,7 +11,7 @@ export const WEB_SITE_DOMAIN="https://www.moviequotesvibe.com"
 
 export const CATEGORIES = ["All", "Classic", "Action", "Drama", "Sci-Fi", "Romance"] as const;
 
-export function shuffleArray(array:QuoteT[]) {
+export function shuffleArray(array:any[]) {
   const newArray = [...array]; // don't mutate original
 
   for (let i = newArray.length - 1; i > 0; i--) {

@@ -1,6 +1,7 @@
+import { shuffleArray } from "@/lib/utils";
 import { MovieT } from "@/types/movie.type";
 
-export const MOVIES:MovieT[] = [
+export const DB_MOVIES:MovieT[] = [
   {
     id:1,
     name: "The Godfather",
@@ -1052,3 +1053,5 @@ export const MOVIES:MovieT[] = [
     poster: "https://m.media-amazon.com/images/M/MV5BYWM3MDE3YjEtMzIzZC00ODE5LTgxNTItNmUyMTBkM2M2NmNiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
   },
 ];
+
+export const MOVIES = shuffleArray(DB_MOVIES);

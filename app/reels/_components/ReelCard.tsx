@@ -2,7 +2,7 @@
 
 import { useState, useRef, useEffect } from "react";
 import { cn } from "@/lib/utils";
-import { Quote, Share2, Play, Pause, Volume2, ChevronDown } from "lucide-react";
+import { Quote, Play, Pause, Volume2, ChevronDown } from "lucide-react";
 import { BookmarkButton } from "@/components/bookmark-button";
 import { QuoteT } from "@/types/quote.type";
 
@@ -37,34 +37,32 @@ function ReelCard({
   quote,
   isActive,
   audioClip = "",
+  setInnerScrolling,
 }: {
   quote: QuoteT;
   isActive: boolean;
   audioClip?: string;
+  setInnerScrolling?: (v: boolean) => void;
 }) {
   const [isPlaying, setIsPlaying] = useState(false);
   const audioRef = useRef<HTMLAudioElement | null>(null);
 
-  // 🔥 Scroll state
   const quoteRef = useRef<HTMLDivElement | null>(null);
   const [canScroll, setCanScroll] = useState(false);
   const [isBottom, setIsBottom] = useState(false);
 
-  // 🎧 Audio setup (FIXED)
+  // 🎧 Audio setup
   useEffect(() => {
     if (!audioClip) return;
 
     const audio = new Audio(audioClip);
-    audio.loop = false;
 
     const handleEnded = () => {
-      // 🔥 Reset + update UI
       audio.currentTime = 0;
       setIsPlaying(false);
     };
 
     audio.addEventListener("ended", handleEnded);
-
     audioRef.current = audio;
 
     return () => {
@@ -74,7 +72,7 @@ function ReelCard({
     };
   }, [audioClip]);
 
-  // 🔥 Pause when card inactive
+  // Pause when inactive
   useEffect(() => {
     if (!isActive && audioRef.current) {
       audioRef.current.pause();
@@ -91,7 +89,8 @@ function ReelCard({
       const hasOverflow = el.scrollHeight > el.clientHeight;
       setCanScroll(hasOverflow);
 
-      const atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
+      const atBottom =
+        el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
       setIsBottom(atBottom);
     };
 
@@ -105,7 +104,52 @@ function ReelCard({
     };
   }, [quote.quote, isActive]);
 
-  // 🎧 Toggle play (SAFE)
+  // 🔥 Prevent parent scroll on mobile
+  useEffect(() => {
+    const el = quoteRef.current;
+    if (!el) return;
+
+    let startY = 0;
+
+    const onTouchStart = (e: TouchEvent) => {
+      startY = e.touches[0].clientY;
+      setInnerScrolling?.(true);
+    };
+
+    const onTouchEnd = () => {
+      setInnerScrolling?.(false);
+    };
+
+    const onTouchMove = (e: TouchEvent) => {
+      const currentY = e.touches[0].clientY;
+      const diff = startY - currentY;
+
+      const isScrollingDown = diff > 0;
+      const isScrollingUp = diff < 0;
+
+      const atTop = el.scrollTop <= 0;
+      const atBottom =
+        el.scrollTop + el.clientHeight >= el.scrollHeight - 1;
+
+      if (
+        (isScrollingDown && !atBottom) ||
+        (isScrollingUp && !atTop)
+      ) {
+        e.stopPropagation();
+      }
+    };
+
+    el.addEventListener("touchstart", onTouchStart, { passive: true });
+    el.addEventListener("touchend", onTouchEnd);
+    el.addEventListener("touchmove", onTouchMove, { passive: false });
+
+    return () => {
+      el.removeEventListener("touchstart", onTouchStart);
+      el.removeEventListener("touchend", onTouchEnd);
+      el.removeEventListener("touchmove", onTouchMove);
+    };
+  }, []);
+
   const togglePlay = async (e: React.MouseEvent) => {
     e.stopPropagation();
 
@@ -120,11 +164,10 @@ function ReelCard({
         setIsPlaying(true);
       }
     } catch (err) {
-      console.error("Audio play failed:", err);
+      console.error(err);
     }
   };
 
-  // 🔥 Scroll button
   const handleScrollClick = (e: React.MouseEvent) => {
     e.stopPropagation();
 
@@ -143,56 +186,43 @@ function ReelCard({
 
   return (
     <div className="relative w-full h-full snap-start snap-always flex-shrink-0 group">
-      {/* Background */}
-      <div className="absolute inset-0">
-        <div className="w-full h-full bg-card">
-          <div className="absolute inset-0 overflow-hidden">
-            <div className="absolute -top-1/4 -right-1/4 w-1/2 h-1/2 rounded-full bg-primary/5 blur-3xl" />
-            <div className="absolute -bottom-1/4 -left-1/4 w-1/2 h-1/2 rounded-full bg-secondary/10 blur-3xl" />
-            <div className="absolute inset-0 bg-gradient-to-t from-background/80 via-transparent to-background/40" />
-          </div>
-        </div>
-      </div>
-
       {audioClip && <WaveformVisualizer isPlaying={isPlaying} />}
 
-      {/* Content */}
-      <div className="relative z-10 h-full flex flex-col justify-center items-center p-6 pb-24 md:p-12 md:pb-32">
+      <div className="relative z-10 h-full flex flex-col justify-center items-center p-6 pb-24">
         <div className="max-w-2xl w-full">
-          <Quote className="w-10 h-10 md:w-14 md:h-14 text-primary mb-4 md:mb-6 opacity-80" />
+          <Quote className="w-10 h-10 text-primary mb-4 opacity-80" />
 
-          {/* Scrollable Quote */}
+          {/* Scrollable */}
           <div
-            className={`relative ${
+            className={cn(
+              "relative w-full overflow-hidden",
               canScroll ? "h-[45vh]" : "h-auto"
-            } w-full overflow-hidden`}
+            )}
           >
             <div
               ref={quoteRef}
-              className="h-full overflow-y-auto pr-2 scrollbar-hide"
+              className="h-full overflow-y-auto pr-2 scrollbar-hide overscroll-contain"
             >
               <p
                 className={cn(
-                  "font-serif text-2xl lg:text-4xl text-foreground leading-tight mb-6 md:mb-8 whitespace-pre-line transition-all duration-700",
+                  "font-serif text-2xl text-foreground leading-tight mb-6 whitespace-pre-line transition-all duration-700",
                   isActive
                     ? "opacity-100 translate-y-0"
                     : "opacity-0 translate-y-4"
                 )}
               >
-                {'"'}
-                {quote.quote}
-                {'"'}
+                "{quote.quote}"
               </p>
             </div>
 
             {canScroll && (
               <button
                 onClick={handleScrollClick}
-                className="absolute bottom-2 left-1/2 -translate-x-1/2 z-20 p-2 rounded-full bg-background/60 backdrop-blur-md border border-white/10 hover:scale-110 transition"
+                className="absolute bottom-2 left-1/2 -translate-x-1/2 p-2 rounded-full bg-background/60 backdrop-blur-md"
               >
                 <ChevronDown
                   className={cn(
-                    "w-5 h-5 text-foreground transition-transform",
+                    "w-5 h-5 transition-transform",
                     isBottom && "rotate-180"
                   )}
                 />
@@ -200,94 +230,24 @@ function ReelCard({
             )}
           </div>
 
-          <div
-            className={cn(
-              "transition-all duration-700 delay-150",
-              isActive ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
-            )}
-          >
-            {quote.character && (
-              <p className="text-muted-foreground text-base md:text-lg mb-2">
-                — {quote.character}
-              </p>
-            )}
+          <p className="text-muted-foreground mt-4">
+            — {quote.character}
+          </p>
 
-            <p className="text-primary font-medium text-lg md:text-xl">
-              {quote.movie}{" "}
-              <span className="text-muted-foreground">({quote.year})</span>
-            </p>
+          <p className="text-primary">
+            {quote.movie} ({quote.year})
+          </p>
 
-            <span className="inline-block mt-3 px-3 py-1 rounded-full bg-secondary text-secondary-foreground text-sm">
-              {quote.category}
-            </span>
-
-            {audioClip && (
-              <div className="flex items-center gap-2 text-muted-foreground text-sm mt-4">
-                <Volume2 className="w-4 h-4" />
-                <span>Audio Available</span>
-              </div>
-            )}
-          </div>
+          {audioClip && (
+            <div className="mt-4 cursor-pointer" onClick={togglePlay}>
+              {isPlaying ? <Pause /> : <Play />}
+            </div>
+          )}
         </div>
-
-        {/* Play Button */}
-        {audioClip && (
-          <div
-            className="pt-3 flex items-center justify-center z-30 cursor-pointer"
-            onClick={togglePlay}
-          >
-            {!isPlaying ? (
-              <div className="p-6 rounded-full bg-background/20 backdrop-blur-md border border-white/10 shadow-2xl hover:scale-105 transition-transform">
-                <Play className="w-12 h-12 md:w-16 md:h-16 text-white fill-white" />
-              </div>
-            ) : (
-              <div className="p-6 rounded-full bg-black/20 backdrop-blur-sm hover:scale-105 transition-transform">
-                <Pause className="w-12 h-12 md:w-16 md:h-16 text-white fill-white" />
-              </div>
-            )}
-          </div>
-        )}
       </div>
-
-      {/* Actions */}
-      <div
-        className={cn(
-          "absolute right-4 z-[1000] md:right-8 bottom-32 md:bottom-40 flex flex-col items-center gap-6 transition-all duration-500",
-          isActive ? "opacity-100 translate-x-0" : "opacity-0 translate-x-4"
-        )}
-      >
-        <BookmarkButton quote={quote} size="lg" />
-
-        {/* <button className="flex flex-col items-center gap-1 group">
-          <div className="p-3 rounded-full bg-background/50 backdrop-blur-sm group-hover:bg-background/70 transition-colors">
-            <Share2 className="w-7 h-7 text-foreground" />
-          </div>
-          <span className="text-foreground text-sm font-medium">Share</span>
-        </button> */}
-      </div>
-
-      <style jsx global>{`
-        @keyframes pulse-wave {
-          0% {
-            transform: scaleY(0.3);
-            opacity: 0.5;
-          }
-          100% {
-            transform: scaleY(1);
-            opacity: 1;
-          }
-        }
-
-        .scrollbar-hide::-webkit-scrollbar {
-          display: none;
-        }
-        .scrollbar-hide {
-          scrollbar-width: none;
-          -ms-overflow-style: none;
-        }
-      `}</style>
     </div>
   );
 }
 
 export default ReelCard;
+
