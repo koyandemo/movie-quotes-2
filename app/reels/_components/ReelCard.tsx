@@ -175,13 +175,20 @@ function ReelCard({
     }
   };
 
+  // Animation Logic
+  const textTransition = "transition-all duration-700 ease-out";
+  const visibleState = "opacity-100 translate-y-0";
+  const hiddenState = "opacity-0 translate-y-6";
+
   return (
     <div className="relative w-full h-full snap-start snap-always flex-shrink-0 group">
       {audioClip && <WaveformVisualizer isPlaying={isPlaying} />}
 
       <div className="relative z-10 h-full flex flex-col justify-center items-center p-6 pb-24">
         <div className="max-w-2xl w-full">
-          <Quote className="w-10 h-10 text-primary mb-4 opacity-80" />
+          <div className={cn(textTransition, isActive ? visibleState : hiddenState)}>
+             <Quote className="w-10 h-10 text-primary mb-4 opacity-80" />
+          </div>
 
           <div
             className={cn(
@@ -195,10 +202,9 @@ function ReelCard({
             >
               <p
                 className={cn(
-                  "font-serif text-2xl lg:text-4xl text-foreground leading-tight mb-6 whitespace-pre-line transition-all duration-700"
-                  // isActive
-                  //   ? "opacity-100 translate-y-0"
-                  //   : "opacity-0 translate-y-4"
+                  "font-serif text-2xl lg:text-4xl text-foreground leading-tight mb-6 whitespace-pre-line",
+                  textTransition,
+                  isActive ? visibleState : hiddenState
                 )}
               >
                 "{quote.quote}"
@@ -220,9 +226,27 @@ function ReelCard({
             )}
           </div>
 
-          <p className="text-muted-foreground mt-4">— {quote.character}</p>
+          {/* Character Animation with delay-100 */}
+          <p 
+            className={cn(
+              "text-muted-foreground mt-4",
+              textTransition,
+              "delay-100", // Staggered animation
+              isActive ? visibleState : hiddenState
+            )}
+          >
+            — {quote.character}
+          </p>
 
-          <p className="text-primary">
+          {/* Movie/Year Animation with delay-200 */}
+          <p 
+            className={cn(
+              "text-primary",
+              textTransition,
+              "delay-200", // Staggered animation
+              isActive ? visibleState : hiddenState
+            )}
+          >
             {quote.movie} ({quote.year})
           </p>
 
