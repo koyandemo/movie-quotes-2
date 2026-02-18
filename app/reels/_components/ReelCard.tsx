@@ -182,7 +182,7 @@ function ReelCard({
       <div className="relative z-10 h-full flex flex-col justify-center items-center p-6 pb-24">
         <div className="max-w-2xl w-full">
           <Quote className="w-10 h-10 text-primary mb-4 opacity-80" />
-          
+
           <div
             className={cn(
               "relative w-full overflow-hidden",
@@ -196,9 +196,9 @@ function ReelCard({
               <p
                 className={cn(
                   "font-serif text-2xl lg:text-4xl text-foreground leading-tight mb-6 whitespace-pre-line transition-all duration-700",
-                  isActive
-                    ? "opacity-100 translate-y-0"
-                    : "opacity-0 translate-y-4"
+                  // isActive
+                  //   ? "opacity-100 translate-y-0"
+                  //   : "opacity-0 translate-y-4"
                 )}
               >
                 "{quote.quote}"
