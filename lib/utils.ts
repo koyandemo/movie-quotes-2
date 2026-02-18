@@ -6,7 +6,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-export const WEB_SITE_NAME="Movie Quotes Vibe"
+export const WEB_SITE_NAME="Movie Quotes"
 export const WEB_SITE_DOMAIN="https://www.moviequotesvibe.com"
 
 export const CATEGORIES = ["All", "Classic", "Action", "Drama", "Sci-Fi", "Romance"] as const;
