@@ -21,10 +21,9 @@ export default function ReelsPageClient({
 
   const quotesRef = useRef([...quotes]);
 
-  // ✅ Detect mobile
   useEffect(() => {
     const checkMobile = () => {
-      setIsMobile(window.innerWidth < 768); // Tailwind md breakpoint
+      setIsMobile(window.innerWidth < 768); 
     };
 
     checkMobile();
@@ -33,7 +32,6 @@ export default function ReelsPageClient({
     return () => window.removeEventListener("resize", checkMobile);
   }, []);
 
-  // ✅ Initial scroll to selected reel
   useEffect(() => {
     const idx = quotesRef.current.findIndex((q) => q.id === startId);
     if (idx !== -1) {
@@ -52,7 +50,6 @@ export default function ReelsPageClient({
     }
   }, [startId]);
 
-  // ✅ Scroll listener (desktop behavior)
   useEffect(() => {
     const container = containerRef.current;
     if (!container) return;
