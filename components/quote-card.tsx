@@ -1,8 +1,7 @@
 "use client";
 
 import { useRouter } from "next/navigation";
-import { Quote, Share2, Play } from "lucide-react";
-import { BookmarkButton } from "@/components/bookmark-button";
+import { Quote, Play } from "lucide-react";
 import { QuoteT } from "@/types/quote.type";
 
 interface Props {
