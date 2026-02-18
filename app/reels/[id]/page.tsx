@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 import ReelsPageClient from "./client";
 import { QUOTES } from "@/database/quotes";
 import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
+import { getQuotesByMovie } from "@/api/movie";
+import { QuoteT } from "@/types/quote.type";
 
 export async function generateMetadata(
   { params }: { params: Promise<{ id: string }> }
@@ -45,11 +47,13 @@ export default async function ReelsPage(
     notFound();
   }
 
-  const quoteExists = QUOTES.some(q => q.id === idNum);
+  const quoteExists:QuoteT = QUOTES.find(q => q.id === idNum);
+  
 
   if (!quoteExists) {
     notFound();
   }
 
-  return <ReelsPageClient startId={idNum} />;
+  const filterQuotes = getQuotesByMovie(quoteExists.movieId as number)
+  return <ReelsPageClient startId={idNum} quotes={filterQuotes} />;
 }
