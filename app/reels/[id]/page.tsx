@@ -1,9 +1,9 @@
 import { notFound } from "next/navigation";
-import ReelsPageClient from "./client";
 import { QUOTES } from "@/database/quotes";
 import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
 import { getQuotesByMovie } from "@/api/movie";
 import { QuoteT } from "@/types/quote.type";
+import ReelsPageClient from "./client";
 
 export async function generateMetadata(
   { params }: { params: Promise<{ id: string }> }
