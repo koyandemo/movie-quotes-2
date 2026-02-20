@@ -102,7 +102,17 @@ export default function RootLayout({
     <html lang="en">
       <body className={`font-sans antialiased`}>
         {children}
-        <GoogleAnalytics />
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-Q8LG6FB020"
+        ></script>
+        <script>
+          window.dataLayer = window.dataLayer || []; function gtag()
+          {/* @ts-ignore */}
+          {dataLayer?.push(arguments)}
+          gtag('js', new Date()); gtag('config', 'G-Q8LG6FB020');
+        </script>
+        {/* <GoogleAnalytics /> */}
         <GoogleTagManager />
         <GTMNoScript />
         <Analytics />
