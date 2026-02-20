@@ -4,9 +4,9 @@ import { Inter, Playfair_Display } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { WEB_SITE_DOMAIN, WEB_SITE_NAME } from "@/lib/utils";
-import GoogleAnalytics from "./_components/GoogleAnalytics";
 import GoogleTagManager from "./_components/GoogleTagManager";
 import GTMNoScript from "./_components/GTMNoScript";
+import { GoogleAnalysis } from "./_components/GoogleAnalytics";
 
 const _inter = Inter({ subsets: ["latin"] });
 const _playfair = Playfair_Display({ subsets: ["latin"] });
@@ -106,13 +106,7 @@ export default function RootLayout({
           async
           src="https://www.googletagmanager.com/gtag/js?id=G-Q8LG6FB020"
         ></script>
-        <script>
-          window.dataLayer = window.dataLayer || []; function gtag()
-          {/* @ts-ignore */}
-          {dataLayer?.push(arguments)}
-          gtag('js', new Date()); gtag('config', 'G-Q8LG6FB020');
-        </script>
-        {/* <GoogleAnalytics /> */}
+        <GoogleAnalysis id="G-Q8LG6FB020" />
         <GoogleTagManager />
         <GTMNoScript />
         <Analytics />
