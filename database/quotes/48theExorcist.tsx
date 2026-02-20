@@ -10,6 +10,8 @@ export const DATA_THE_EXORCIST: QuoteT[] = [
     year: 1973,
     character: "Demon",
     category: "Possession",
+    audioClip:
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fthe-exorcist%2Fin-demonic-voice-what-an-excellent-day-for-an-exorcism.mp3?alt=media",
   },
   {
     id: 4802,
@@ -20,6 +22,7 @@ export const DATA_THE_EXORCIST: QuoteT[] = [
     year: 1973,
     character: "Demon",
     category: "Profanity",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fthe-exorcist%2Fyour-mother-sucks-cocks-in-hell-karras-you-faithless-slime.mp3?alt=media"
   },
   {
     id: 4803,
@@ -30,6 +33,7 @@ export const DATA_THE_EXORCIST: QuoteT[] = [
     year: 1973,
     character: "Demon",
     category: "Possession",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fthe-exorcist%2Fi-m-not-regan.mp3?alt=media"
   },
   {
     id: 4804,
@@ -40,6 +44,7 @@ export const DATA_THE_EXORCIST: QuoteT[] = [
     year: 1973,
     character: "Father Damien Karras",
     category: "Exorcism",
+    audioClip:"https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fthe-exorcist%2Fwell-then-let-s-introduce-ourselves-i-m-damien-karras.mp3"
   },
   {
     id: 4805,
