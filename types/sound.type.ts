@@ -1,0 +1,20 @@
+export type SoundT = {
+  id: number;
+  updated_at: string;
+  uploaded_at: string;
+  board_id: number;
+  sound_order: number;
+  sound_transcript: string;
+  sound_waveform: boolean;
+  sound_hits: number;
+  sound_downloads: number;
+  sound_duration: number;
+  sound_s3: boolean;
+  sound_rendered: boolean;
+  sound_file_url: string;
+  sound_skip_ms_token: string;
+  sound_file_pitch: number;
+  link: string;
+  sound_waveform_url: string;
+  download_url: string;
+};
