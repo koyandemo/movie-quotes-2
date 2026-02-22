@@ -1,5 +1,6 @@
 export interface QuoteT {
     id: number,
+    slug?:number,
     quote: string,
     movie: string,
     movieId?:number,
