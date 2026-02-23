@@ -9,6 +9,7 @@ export interface QuoteT {
     character: string,
     category: string,
     audioClip?:string;
+    duration?:number;
   }
 
   

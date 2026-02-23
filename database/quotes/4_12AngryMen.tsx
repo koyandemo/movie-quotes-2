@@ -12,8 +12,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "10TH JUROR",
     category: "Testimony Evidence",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fjzagnjw.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1662069878.mp3?alt=media",
     active: true,
+    duration: 3.9183673469387754,
   },
   {
     id: 2,
@@ -25,8 +26,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Dramatic Recreation",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fogypdeb.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1244722539.mp3?alt=media",
     active: true,
+    duration: 3.813877551020408,
   },
   {
     id: 3,
@@ -39,8 +41,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "8TH JUROR",
     category: "Reasonable Doub",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Forzyvel.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F2103482747.mp3?alt=media",
     active: false,
+    duration: 3.996734693877551,
   },
   {
     id: 4,
@@ -52,8 +55,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "9TH JUROR",
     category: "Character Analysis",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fdzpdpbn.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1659037954.mp3?alt=media",
     active: true,
+    duration: 4.25795918367347,
   },
   {
     id: 5,
@@ -65,8 +69,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "FOREMAN",
     category: "Jury Procedure",
     audioClip:
-      "https://hoovers.101soundboards.com/sb/board_sounds/pkdbnlx.mp3?signature=L1lyWGC2dMD_B746CL4ERw&expires=1771610399",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F468049102.mp3?alt=media",
     active: true,
+    duration: 3.9183673469387754,
   },
   {
     id: 6,
@@ -78,8 +83,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "4TH JUROR",
     category: "Evidence Analysis",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fogykney.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1083830050.mp3?alt=media",
     active: true,
+    duration: 2.1681632653061222,
   },
   {
     id: 7,
@@ -92,8 +98,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "10TH JUROR",
     category: "Personal Conflict",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fwawweny.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F806000680.mp3?alt=media",
     active: false,
+    duration: 3.7616326530612243,
   },
   {
     id: 8,
@@ -105,8 +112,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "7TH JUROR",
     category: "Sarcasm",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fykavvyj.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1955464355.mp3?alt=media",
     active: false,
+    duration: 4.101224489795919,
   },
   {
     id: 9,
@@ -118,8 +126,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "12TH JUROR",
     category: "Jury Dynamics",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fvleaykr.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F515319980.mp3?alt=media",
     active: true,
+    duration: 3.082448979591837,
   },
   {
     id: 10,
@@ -131,8 +140,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "9TH JUROR",
     category: "Courtroom Manners",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fwagngza.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F793418365.mp3?alt=media",
     active: true,
+    duration: 2.716734693877551,
   },
   {
     id: 12,
@@ -145,8 +155,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "12TH JUROR",
     category: "Conviction",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fnawrpok.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1017808492.mp3?alt=media",
     active: false,
+    duration: 3.6310204081632653,
   },
   {
     id: 13,
@@ -158,8 +169,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "3RD JUROR",
     category: "Impatience",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fdxjyrxr.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F71129299.mp3?alt=media",
     active: true,
+    duration: 3.5787755102040815,
   },
   {
     id: 14,
@@ -172,8 +184,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "3RD JUROR",
     category: "Timeline Evidence",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fgkjkbax.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1514507616.mp3?alt=media",
     active: true,
+    duration: 4.2057142857142855,
   },
   {
     id: 15,
@@ -185,8 +198,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Casual Dialogue",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Frkbwojw.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1398037131.mp3?alt=media",
     active: true,
+    duration: 2.455510204081633,
   },
   {
     id: 16,
@@ -199,8 +213,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Deliberation Process",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fedrdjln.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1037794533.mp3?alt=media",
     active: true,
+    duration: 3.9706122448979593,
   },
   {
     id: 17,
@@ -213,8 +228,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Logical Deduction",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fgklplxw.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1878960223.mp3?alt=media",
     active: true,
+    duration: 4.6236734693877555,
   },
   {
     id: 19,
@@ -226,8 +242,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Sarcasm",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fldanrlx.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1267931575.mp3?alt=media",
     active: true,
+    duration: 3.1608163265306124,
   },
   {
     id: 20,
@@ -239,8 +256,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Hyperbole",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fxgxdleo.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F575825293.mp3?alt=media",
     active: true,
+    duration: 3.9183673469387754,
   },
   {
     id: 21,
@@ -253,9 +271,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Dismissive",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Frkpoxnp.mp3?alt=media",
-
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1532596481.mp3?alt=media",
     active: true,
+    duration: 4.048979591836734,
   },
   {
     id: 22,
@@ -267,8 +285,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Frustration",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fognjnwo.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F408387484.mp3?alt=media",
     active: true,
+    duration: 3.474285714285714,
   },
   {
     id: 25,
@@ -280,8 +299,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Witness Testimony",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fxgxyybj.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1449257091.mp3?alt=media",
     active: true,
+    duration: 3.239183673469388,
   },
   {
     id: 26,
@@ -293,8 +313,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Personal Values",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fgklzbrp.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1572858838.mp3?alt=media",
     active: true,
+    duration: 5.224489795918367,
   },
   {
     id: 27,
@@ -307,8 +328,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Factual Dispute",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fazkzjwv.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F588984884.mp3?alt=media",
     active: true,
+    duration: 3.6310204081632653,
   },
   {
     id: 28,
@@ -321,8 +343,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Conflicting Testimony",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fognzopz.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1824196568.mp3?alt=media",
     active: true,
+    duration: 3.5787755102040815,
   },
   {
     id: 29,
@@ -334,8 +357,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Physical Evidence",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fbznbnde.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1843392226.mp3?alt=media",
     active: true,
+    duration: 3.5526530612244898,
   },
   {
     id: 30,
@@ -348,8 +372,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Behavior Analysis",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fpxpkzgy.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F816875926.mp3?alt=media",
     active: true,
+    duration: 4.937142857142857,
   },
   {
     id: 31,
@@ -362,8 +387,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Assumption",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fkdowjnp.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1358845061.mp3?alt=media",
     active: true,
+    duration: 5.485714285714286,
   },
   {
     id: 33,
@@ -376,8 +402,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Frustration",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Frklbzek.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1424464587.mp3?alt=media",
     active: true,
+    duration: 4.806530612244898,
   },
   {
     id: 36,
@@ -390,8 +417,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Witness Testimony",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fldxlekb.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1516449277.mp3?alt=media",
     active: true,
+    duration: 3.7616326530612243,
   },
   {
     id: 37,
@@ -403,8 +431,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Case Facts",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Frkpvelw.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F248626538.mp3?alt=media",
     active: true,
+    duration: 2.8212244897959184,
   },
   {
     id: 38,
@@ -417,8 +446,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Personal Anecdote",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Frkldroj.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F2143841693.mp3?alt=media",
     active: true,
+    duration: 3.7877551020408164,
   },
   {
     id: 39,
@@ -431,8 +461,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Justice System Philosophy",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fgavxlvko.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1834145232.mp3?alt=media",
     active: true,
+    duration: 46.053877551020406,
   },
   {
     id: 40,
@@ -445,8 +476,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Legal Strategy",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fvprxgjd.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F796328321.mp3?alt=media",
     active: true,
+    duration: 5.0416326530612245,
   },
   {
     id: 41,
@@ -458,8 +490,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Observation",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fyknjkeg.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1758316420.mp3?alt=media",
     active: true,
+    duration: 3.5526530612244898,
   },
   {
     id: 42,
@@ -471,8 +504,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Fairness",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fxgoeyjv.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1574937774.mp3?alt=media",
     active: true,
+    duration: 3.500408163265306,
   },
   {
     id: 43,
@@ -485,8 +519,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Courtroom Tactics",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fxgoenjo.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1173027597.mp3?alt=media",
     active: true,
+    duration: 3.369795918367347,
   },
   {
     id: 44,
@@ -499,8 +534,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Social Pressure",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fedapoxv.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1787280780.mp3?alt=media",
     active: true,
+    duration: 4.963265306122449,
   },
   {
     id: 45,
@@ -512,8 +548,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Certainty",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fykpgzvl.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1728699033.mp3?alt=media",
     active: true,
+    duration: 4.702040816326531,
   },
   {
     id: 46,
@@ -525,8 +562,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Crime Narrative",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fogywbop.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F889377471.mp3?alt=media",
     active: true,
+    duration: 3.5526530612244898,
   },
   {
     id: 47,
@@ -539,8 +577,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Eyewitness Account",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fpxppyyp.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F1056464948.mp3?alt=media",
     active: true,
+    duration: 5.851428571428571,
   },
   {
     id: 49,
@@ -553,8 +592,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Vote Changing",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fedarjey.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F88385600.mp3?alt=media",
     active: true,
+    duration: 4.963265306122449,
   },
   {
     id: 52,
@@ -567,8 +607,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Jury Instructions",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fznkxvje.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F193861186.mp3?alt=media",
     active: true,
+    duration: 5.433469387755102,
   },
   {
     id: 54,
@@ -580,8 +621,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "Tension",
     category: "General",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fkdgvgzk.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F2070698212.mp3?alt=media",
     active: true,
+    duration: 3.239183673469388,
   },
   {
     id: 55,
@@ -594,8 +636,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "6 JUNOR",
     category: "Moral Judgment",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fnpzonrk.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F793499982.mp3?alt=media",
     active: true,
+    duration: 3.5787755102040815,
   },
   {
     id: 56,
@@ -608,8 +651,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Jury Procedur",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fazngldk.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F123986959.mp3?alt=media",
     active: true,
+    duration: 6.217142857142857,
   },
   {
     id: 58,
@@ -622,8 +666,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Avoiding Responsibility",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fkdoebal.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F171311638.mp3?alt=media",
     active: true,
+    duration: 4.25795918367347,
   },
   {
     id: 60,
@@ -635,8 +680,9 @@ export const DATA_12_ANGRY_MEN: QuoteT[] = [
     character: "",
     category: "Jury Procedure",
     audioClip:
-      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2Fnawbdpd.mp3?alt=media",
+      "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F12-angry-men%2F521859413.mp3?alt=media",
     active: true,
+    duration: 2.7951020408163267,
   },
   {
     id: 301,
