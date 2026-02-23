@@ -60,7 +60,7 @@ export const DATA_2001_SPACE_ODYSSEY: QuoteT[] = [
     movie: "2001: A Space Odyssey",
     movieId: 6,
     year: 1968,
-    character: "Dr. Heywood Floyd",
+    character: "",
     category: "Social",
     audioClip: "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2F2001-a-space-odyssey%2F552603370.mp3?alt=media",
     active: true,
