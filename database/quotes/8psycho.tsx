@@ -592,7 +592,7 @@ export const DATA_PSYCHO: QuoteT[] = [
     movie: "Psycho",
     movieId: 9,
     year: 1960,
-    character: "MRS. Bates",
+    character: "MRS Bates",
     category: "Emotional",
     audioClip:
       "https://firebasestorage.googleapis.com/v0/b/dev-apps-d84cb.appspot.com/o/quotes%2Fpsycho%2F372647549.mp3?alt=media",
